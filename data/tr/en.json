@@ -120,8 +120,6 @@
 "Риторика; сигналом готовности к перемирию не считается.": "Rhetoric; not counted as a signal of readiness for a ceasefire.",
 "ЕС впервые досмотрел танкер теневого флота России в Аравийском море": "EU boards a Russian shadow-fleet tanker in the Arabian Sea for the first time",
 "Давление на нефтяные доходы России; учтено через нефть и бюджет.": "Pressure on Russia's oil revenue; reflected via oil and budget.",
-"Зеленский: Украина расширит дальнобойные удары в ответ на атаку 1 декабря; большой обмен пленными стал ближе": "Zelensky: Ukraine will expand long-range strikes in response to the 1 December attack; a large prisoner exchange has moved closer",
-"Обмен пленными — гуманитарный шаг; входные данные модели не меняет": "Prisoner exchange is a humanitarian step; does not change the model's inputs",
 "Нефть Brent: 90 → 92 $ за баррель (1 декабря: рост на фоне атак на танкеры в Ормузском проливе).": "Brent crude: $90 → $92 a barrel (1 December: rise amid attacks on tankers in the Strait of Hormuz).",
 "Brent в модели: 92 → 95 $ — больше нефтяных доходов России.": "Brent in the model: $92 → $95 — more oil revenue for Russia.",
 "Brent подорожала до ~$95 после подрывов танкеров на минах у Ормузского пролива": "Brent rose to ~$95 after tankers hit mines near the Strait of Hormuz",
@@ -153,5 +151,5 @@
 "Сибига перед Советом Украина–НАТО: главное — ПВО, объёмы перехватчиков не утверждены; нужно в полной мере использовать дипломатию": "Sybiha ahead of the NATO–Ukraine Council: air defence is key, interceptor volumes not approved; diplomacy must be used to the full",
 "Уиткофф и Кушнер столкнулись с критикой сенаторов обеих партий на закрытом брифинге по Украине": "Witkoff and Kushner faced criticism from senators of both parties at a closed-door briefing on Ukraine",
 "Ушаков: закрытые контакты с Европой идут, но о визите или участии европейцев в переговорах договорённостей нет": "Ushakov: closed-door contacts with Europe are under way, but there is no agreement on a visit or European participation in talks",
-"С полудня новых значимых событий, меняющих входные данные, не найдено; медиана без изменений — 07.2029.": "No new significant events changing the model inputs since noon; median unchanged — 07.2029."
+"С 16:00 UTC новых значимых событий, меняющих входные данные, не найдено; медиана без изменений — 07.2029.": "No significant new events altering the model inputs since 16:00 UTC; median unchanged — 07.2029."
 }
