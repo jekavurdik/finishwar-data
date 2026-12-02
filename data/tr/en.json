@@ -141,7 +141,6 @@
 "Ноябрь засчитан как неуспешный месяц для России.": "November counted as an unsuccessful month for Russia.",
 "Оборона и дипломатия; входные данные модели не меняет": "Defence and diplomacy; does not change the model inputs",
 "Переговорный трек не прерван, сроков нет — входные данные без изменений.": "The negotiation track is not broken off, no dates set — model inputs unchanged.",
-"Переговоры не прерваны, сроков нет — входные данные без изменений": "Talks not broken off, no dates set — model inputs unchanged",
 "Песков: в двусторонних отношениях с США «нет никакого движения», санкции не снимаются": "Peskov: there is 'no movement at all' in bilateral relations with the US; sanctions are not being lifted",
 "Песков: в отношениях России и США «нет никакого движения», санкции не снимаются": "Peskov: there is 'no movement at all' in Russia–US relations; sanctions are not being lifted",
 "Позиция ЕС без изменений; покрытие нужд Украины в модели прежнее.": "EU position unchanged; coverage of Ukraine's needs in the model unchanged.",
@@ -154,6 +153,5 @@
 "Сибига перед Советом Украина–НАТО: главное — ПВО, объёмы перехватчиков не утверждены; нужно в полной мере использовать дипломатию": "Sybiha ahead of the NATO–Ukraine Council: air defence is key, interceptor volumes not approved; diplomacy must be used to the full",
 "Уиткофф и Кушнер столкнулись с критикой сенаторов обеих партий на закрытом брифинге по Украине": "Witkoff and Kushner faced criticism from senators of both parties at a closed-door briefing on Ukraine",
 "Ушаков: закрытые контакты с Европой идут, но о визите или участии европейцев в переговорах договорённостей нет": "Ushakov: closed-door contacts with Europe are under way, but there is no agreement on a visit or European participation in talks",
-"Ушаков: закрытые контакты с Европой продолжаются, но договорённостей об участии европейцев в переговорах нет": "Ushakov: closed-door contacts with Europe continue, but there is no agreement on European participation in talks",
-"За сутки существенных сдвигов нет: США и Европа готовят концепции мира, Кремль не видит движения; медиана без изменений — 07.2029.": "No significant shifts over the past day: the US and Europe are drafting peace concepts, the Kremlin sees no movement; median unchanged — 07.2029."
+"С полудня новых значимых событий, меняющих входные данные, не найдено; медиана без изменений — 07.2029.": "No new significant events changing the model inputs since noon; median unchanged — 07.2029."
 }
