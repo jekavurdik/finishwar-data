@@ -1,0 +1,443 @@
+{
+ "asof": "2026-12-01",
+ "war_start": "2022-02-24",
+ "talks_active": true,
+ "ceasefire": {
+  "active": false,
+  "start": null,
+  "comprehensive": false
+ },
+ "us_policy_probs": [
+  0.25,
+  0.65,
+  0.1
+ ],
+ "us_policy_note": "Вероятности состояний политики США: давление на РФ / посредничество / давление на Украину или выход. Закон Грэма даёт рычаг, но сделка о дизеле (09.10.2026) и посредничество Уиткоффа–Кушнера — сигнал нейтральности.",
+ "russia": {
+  "deficit_gdp": 3.2,
+  "nwf_liquid_gdp": 1.5,
+  "deficit_ref": 2.9
+ },
+ "oil": {
+  "brent_usd": 90,
+  "date": "2026-11-13"
+ },
+ "ukraine": {
+  "coverage_low": 0.78,
+  "coverage_high": 0.92
+ },
+ "kremlin_signals": [
+  {
+   "month": "2025-03",
+   "type": "R",
+   "text": "Отказ от безусловного 30-дневного перемирия",
+   "url": "https://en.wikipedia.org/wiki/Peace_negotiations_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
+  },
+  {
+   "month": "2025-08",
+   "type": "R",
+   "text": "Саммит в Анкоридже без перемирия",
+   "url": "https://www.prio.org/comments/1933"
+  },
+  {
+   "month": "2025-11",
+   "type": "P",
+   "text": "План из 28 пунктов принят «как основа»",
+   "url": "https://www.vedomosti.ru/politics/articles/2025/11/26/1158108-kak-skorrektirovannii-mirnii-plan-ssha-i-ukraini-nastigaet-rossiyu"
+  },
+  {
+   "month": "2025-12",
+   "type": "R",
+   "text": "Отказ от энергетического перемирия",
+   "url": "https://odessa-journal.com/public/index.php/isw-kremlin-rejects-ukraines-ceasefire-proposal-vows-to-target-power-grid-this-winter"
+  },
+  {
+   "month": "2025-12",
+   "type": "R",
+   "text": "Отказ от рождественского перемирия",
+   "url": "https://www.yahoo.com/news/articles/kremlin-rejects-christmas-ceasefire-ukraine-131039232.html"
+  },
+  {
+   "month": "2026-01",
+   "type": "P",
+   "text": "Первые трёхсторонние переговоры в Абу-Даби",
+   "url": "https://en.wikipedia.org/wiki/2026_United_States%E2%80%93Ukraine%E2%80%93Russia_meetings_in_Abu_Dhabi"
+  },
+  {
+   "month": "2026-04",
+   "type": "P",
+   "text": "Пасхальное перемирие на 32 часа",
+   "url": "https://en.wikipedia.org/wiki/2026_Russo-Ukrainian_truce"
+  },
+  {
+   "month": "2026-05",
+   "type": "P",
+   "text": "Перемирие 9–11 мая",
+   "url": "https://en.wikipedia.org/wiki/May_2026_Russo-Ukrainian_truce"
+  },
+  {
+   "month": "2026-09",
+   "type": "R",
+   "text": "«Мир, а не перемирие»",
+   "url": "https://english.nv.ua/nation/kremlin-rejects-potential-ceasefire-with-ukraine-50659849.html"
+  },
+  {
+   "month": "2026-10",
+   "type": "R",
+   "text": "Отказ от энергоперемирия, объявленного Трампом",
+   "url": "https://www.kyivpost.com/post/87731"
+  },
+  {
+   "month": "2026-11",
+   "type": "P",
+   "text": "Переговоры в Абу-Даби возобновлены (10–11.11)",
+   "url": "https://www.prio.org/comments/1933"
+  },
+  {
+   "month": "2026-11",
+   "type": "P",
+   "text": "Путин обсуждал перемирие с Совбезом",
+   "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+  },
+  {
+   "month": "2026-11",
+   "type": "R",
+   "text": "Песков: перемирия не будет (16.11)",
+   "url": "https://english.nv.ua/nation/kremlin-rejects-potential-ceasefire-with-ukraine-50659849.html"
+  },
+  {
+   "month": "2026-11",
+   "type": "R",
+   "text": "Идея перемирия снята после удара по Крымскому мосту",
+   "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+  }
+ ],
+ "front_rule": "Месяц «успешен» для РФ, если чистый прирост территории больше 150 км². 2025: в среднем 442 км² в месяц; 2026: 117 км² за январь–октябрь (ISW). Ноябрь 2026 — предварительно, до выхода данных ISW.",
+ "front_months": [
+  {
+   "month": "2025-01",
+   "success": 1
+  },
+  {
+   "month": "2025-02",
+   "success": 1
+  },
+  {
+   "month": "2025-03",
+   "success": 1
+  },
+  {
+   "month": "2025-04",
+   "success": 1
+  },
+  {
+   "month": "2025-05",
+   "success": 1
+  },
+  {
+   "month": "2025-06",
+   "success": 1
+  },
+  {
+   "month": "2025-07",
+   "success": 1
+  },
+  {
+   "month": "2025-08",
+   "success": 1
+  },
+  {
+   "month": "2025-09",
+   "success": 1
+  },
+  {
+   "month": "2025-10",
+   "success": 1
+  },
+  {
+   "month": "2025-11",
+   "success": 1
+  },
+  {
+   "month": "2025-12",
+   "success": 1
+  },
+  {
+   "month": "2026-01",
+   "success": 0
+  },
+  {
+   "month": "2026-02",
+   "success": 0
+  },
+  {
+   "month": "2026-03",
+   "success": 0
+  },
+  {
+   "month": "2026-04",
+   "success": 0
+  },
+  {
+   "month": "2026-05",
+   "success": 0
+  },
+  {
+   "month": "2026-06",
+   "success": 0
+  },
+  {
+   "month": "2026-07",
+   "success": 0
+  },
+  {
+   "month": "2026-08",
+   "success": 0
+  },
+  {
+   "month": "2026-09",
+   "success": 0
+  },
+  {
+   "month": "2026-10",
+   "success": 0
+  },
+  {
+   "month": "2026-11",
+   "success": 0
+  }
+ ],
+ "markets": [
+  {
+   "key": "ceasefire_this_year",
+   "name": "Polymarket: перемирие до 31.12.2026",
+   "p": 0.095,
+   "date": "2026-11-05",
+   "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+  },
+  {
+   "key": "ceasefire_by_mar",
+   "name": "Polymarket: перемирие до 31.03.2027",
+   "p": 0.175,
+   "date": "2026-11-05",
+   "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+  },
+  {
+   "key": "ceasefire_by_next_year",
+   "name": "Polymarket: перемирие до 31.12.2027",
+   "p": 0.44,
+   "date": "2026-11-05",
+   "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+  }
+ ],
+ "facts": [
+  {
+   "group": "Фронт",
+   "label": "Чистый прирост территории РФ, янв–окт 2026",
+   "value": "117 км² (2025: 5 304 км²)",
+   "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold",
+   "src": "ISW / Al Jazeera"
+  },
+  {
+   "group": "Фронт",
+   "label": "Октябрь 2026, нетто для РФ",
+   "value": "−27 км², второй месяц подряд в минус",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-1-2026",
+   "src": "ISW"
+  },
+  {
+   "group": "Потери",
+   "label": "Погибшие военные РФ (оценка)",
+   "value": "более 700 000",
+   "url": "https://en.zona.media/article/2026/11/23/casualties_eng-trl",
+   "src": "Медиазона"
+  },
+  {
+   "group": "Потери",
+   "label": "Набор в армию РФ",
+   "value": "~30 000 в месяц",
+   "url": "https://www.themoscowtimes.com/2026/10/01/should-russia-brace-for-a-new-mobilization",
+   "src": "Moscow Times"
+  },
+  {
+   "group": "Потери",
+   "label": "Мобилизация в Украине",
+   "value": "17–34 тыс. в месяц (оценки расходятся)",
+   "url": "https://sceeus.se/publikationer/the-ukrainian-mobilization-challenge-military-and-society-during-full-scale-war/",
+   "src": "SCEEUS"
+  },
+  {
+   "group": "Экономика РФ",
+   "label": "Дефицит бюджета 2026 (ожидание)",
+   "value": "3,2% ВВП",
+   "url": "https://expert.ru/news/minfin-otsenil-defitsit-byudzheta-za-desyat-mesyatsev-v-523-trln-rubley",
+   "src": "Минфин РФ"
+  },
+  {
+   "group": "Экономика РФ",
+   "label": "Ликвидная часть ФНБ, 01.11.2026",
+   "value": "3,58 трлн ₽ (1,5% ВВП)",
+   "url": "https://www.akm.ru/news/obyem_fnb_na_1_noyabrya_uvelichilsya_do_13_055_trln_rub/",
+   "src": "AK&M / Минфин"
+  },
+  {
+   "group": "Экономика РФ",
+   "label": "ВВП 2026 / ключевая ставка",
+   "value": "+0,5–1,0% / 14%",
+   "url": "https://interfax.com/newsroom/top-stories/119816/",
+   "src": "ЦБ РФ"
+  },
+  {
+   "group": "Нефть",
+   "label": "Brent",
+   "value": "~$87–95 (середина ноября)",
+   "url": "https://www.nationthailand.com/news/world/40073393",
+   "src": "Reuters"
+  },
+  {
+   "group": "Украина",
+   "label": "Внешнее финансирование на 2027",
+   "value": "нужно $52,6 млрд, обеспечено ~$20 млрд",
+   "url": "https://www.kmu.gov.ua/en/news/serhii-koretskyi-obhovoryv-potrebu-v-zovnishnomu-finansuvanni-z-predstavnykamy-svitovoho-banku-mvf-ies-ta-krain-g7",
+   "src": "Кабмин Украины"
+  },
+  {
+   "group": "Украина",
+   "label": "ВВП 2026 / инфляция",
+   "value": "−0,4% / 12,5% (прогноз НБУ)",
+   "url": "https://fakty.com.ua/ua/ukraine/ekonomika/20261029-nbu-rizko-pogirshyv-prognoz-ekonomiky-ukrayiny-na-2026-ta-2027-roky/",
+   "src": "НБУ"
+  },
+  {
+   "group": "США и ЕС",
+   "label": "Закон Грэма о санкциях",
+   "value": "подписан 18.09.2026; пошлины до 100% для покупателей нефти РФ — по решению президента",
+   "url": "https://www.akingump.com/en/insights/alerts/newly-enacted-law-targeting-russia-creates-novel-tariff-authority-over-third-country-imports-while-reinforcing-existing-us-sanctions-framework",
+   "src": "Akin Gump"
+  },
+  {
+   "group": "США и ЕС",
+   "label": "Кредит ЕС Украине",
+   "value": "€90 млрд на 2026–2027",
+   "url": "https://mof.gov.ua/en/news/ministry_of_finance_the_council_of_the_european_union_approved_a_90_billion_ukraine_support_loan_for_20262027-5699",
+   "src": "Минфин Украины"
+  },
+  {
+   "group": "Переговоры",
+   "label": "Последний раунд",
+   "value": "Абу-Даби, 10–11.11.2026: обмен пленными, прорыва нет",
+   "url": "https://www.prio.org/comments/1933",
+   "src": "PRIO"
+  },
+  {
+   "group": "Переговоры",
+   "label": "Позиция Украины",
+   "value": "30.11: готовность к перемирию по линии фронта",
+   "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
+   "src": "Meduza"
+  },
+  {
+   "group": "Общество",
+   "label": "Украинцы за заморозку с гарантиями",
+   "value": "72% (КМИС, дек. 2025)",
+   "url": "https://espreso.tv/suspilstvo-v-ukraini-75-gromadyan-vvazhayut-mirniy-plan-shcho-peredbachae-vivedennya-viysk-z-donbasu-ta-obmezhennya-armii-zovsim-nepriynyatnim",
+   "src": "КМИС"
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2026-12-01",
+   "text": "Первая публикация модели. Учтены возобновление переговоров (Абу-Даби, 10–11.11), предложение Украины о перемирии по линии фронта (30.11) и отказы Кремля от перемирия.",
+   "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+  }
+ ],
+ "news": {
+  "date": "2026-12-01",
+  "items": [
+   {
+    "side": "ua",
+    "date": "2026-11-30",
+    "title": "Зеленский: Украина готова к перемирию по текущей линии фронта и называет это «очень большим компромиссом»",
+    "effect": "Позиция Киева открывает путь к заморозке; главное препятствие — согласие Кремля.",
+    "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+   },
+   {
+    "side": "ua",
+    "date": "2026-11",
+    "title": "Кабмин: на 2027 год нужно $52,6 млрд внешнего финансирования, обеспечено около $20 млрд",
+    "effect": "Покрытие нужд Украины в модели — 78–92%.",
+    "url": "https://www.kmu.gov.ua/en/news/serhii-koretskyi-obhovoryv-potrebu-v-zovnishnomu-finansuvanni-z-predstavnykamy-svitovoho-banku-mvf-ies-ta-krain-g7"
+   },
+   {
+    "side": "ru",
+    "date": "2026-11-16",
+    "title": "Песков: перемирия не будет",
+    "effect": "Сигнал R — отказ. Снижает оценку готовности Кремля заморозить фронт.",
+    "url": "https://english.nv.ua/nation/kremlin-rejects-potential-ceasefire-with-ukraine-50659849.html"
+   },
+   {
+    "side": "ru",
+    "date": "2026-11",
+    "title": "Путин обсуждал вопрос перемирия на Совбезе",
+    "effect": "Сигнал P — шаг к переговорам.",
+    "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+   },
+   {
+    "side": "ru",
+    "date": "2026-11",
+    "title": "Минфин РФ: дефицит бюджета за 10 месяцев — 5,23 трлн ₽",
+    "effect": "Дефицит 2026 года в модели — 3,2% ВВП.",
+    "url": "https://expert.ru/news/minfin-otsenil-defitsit-byudzheta-za-desyat-mesyatsev-v-523-trln-rubley"
+   },
+   {
+    "side": "us",
+    "date": "2026-11-12",
+    "title": "Уиткофф и Кушнер встретились с Путиным в Москве после переговоров в Абу-Даби; прорыва нет",
+    "effect": "Переговоры считаются активными; курс США — посредничество (65%).",
+    "url": "https://www.aljazeera.com/news/2026/11/12/us-envoys-arrive-in-moscow-for-russia-ukraine-talks-with-putin"
+   },
+   {
+    "side": "us",
+    "date": "2026-09-18",
+    "title": "Подписан закон Грэма: пошлины до 100% для покупателей российской нефти — по решению президента",
+    "effect": "Рычаг давления на Россию; курс «давление на РФ» — 25%.",
+    "url": "https://www.akingump.com/en/insights/alerts/newly-enacted-law-targeting-russia-creates-novel-tariff-authority-over-third-country-imports-while-reinforcing-existing-us-sanctions-framework"
+   },
+   {
+    "side": "eu",
+    "date": "2026-11-12",
+    "title": "Уиткофф: европейцы присоединятся к следующему раунду переговоров; в Кремле это не подтвердили",
+    "effect": "Формат переговоров расширяется, но без согласия Москвы.",
+    "url": "https://news.liga.net/en/politics/news/after-meeting-with-putin-witkoff-announced-a-new-meeting-between-ukraine-russia-and-the-united-states-it-is-unclear-with-the-europeans"
+   },
+   {
+    "side": "eu",
+    "date": "",
+    "title": "Совет ЕС утвердил кредит Украине €90 млрд на 2026–2027 годы",
+    "effect": "Основа финансирования Украины в модели.",
+    "url": "https://mof.gov.ua/en/news/ministry_of_finance_the_council_of_the_european_union_approved_a_90_billion_ukraine_support_loan_for_20262027-5699"
+   },
+   {
+    "side": "eu",
+    "date": "2026-07-23",
+    "title": "21-й пакет санкций ЕС: крупнейший список за четыре года, потолок цен на нефть заморожен до июля 2027",
+    "effect": "Давление на доходы России; учтено через нефть и дефицит бюджета.",
+    "url": "https://www.eeas.europa.eu/delegations/ukraine/21st-package-sanctions-eu-hits-russian-energy-financial-services-and-crypto-hard_en"
+   },
+   {
+    "side": "an",
+    "date": "2026-11-01",
+    "title": "ISW: за октябрь чистый результат для России — минус 27 км², второй месяц подряд",
+    "effect": "Месяц засчитан как неуспешный для России.",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-1-2026"
+   },
+   {
+    "side": "an",
+    "date": "2026-11-05",
+    "title": "Polymarket: перемирие до конца 2027 года — 44%",
+    "effect": "Сравнение с моделью — в разделе «Модель и рынки».",
+    "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+   }
+  ]
+ }
+}
