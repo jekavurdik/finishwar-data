@@ -19,8 +19,8 @@
   "deficit_ref": 2.9
  },
  "oil": {
-  "brent_usd": 92,
-  "date": "2026-12-01"
+  "brent_usd": 95,
+  "date": "2026-12-02"
  },
  "ukraine": {
   "coverage_low": 0.78,
@@ -211,23 +211,23 @@
   {
    "key": "ceasefire_this_year",
    "name": "Polymarket: перемирие до 31.12.2026",
-   "p": 0.095,
-   "date": "2026-11-05",
-   "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+   "p": 0.042,
+   "date": "2026-12-02",
+   "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
   },
   {
    "key": "ceasefire_by_mar",
    "name": "Polymarket: перемирие до 31.03.2027",
-   "p": 0.175,
-   "date": "2026-11-05",
-   "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+   "p": 0.16,
+   "date": "2026-12-02",
+   "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
   },
   {
    "key": "ceasefire_by_next_year",
    "name": "Polymarket: перемирие до 31.12.2027",
-   "p": 0.44,
-   "date": "2026-11-05",
-   "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+   "p": 0.4,
+   "date": "2026-12-02",
+   "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
   }
  ],
  "facts": [
@@ -290,9 +290,9 @@
   {
    "group": "Нефть",
    "label": "Brent",
-   "value": "~$92 (1 декабря 2026)",
-   "url": "https://epravda.com.ua/rus/energetika/neft-otreagirovala-na-ataki-na-suda-v-ormuzskom-prolive-828207/",
-   "src": "Reuters / Экономическая правда"
+   "value": "~$95 (2 декабря 2026)",
+   "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855",
+   "src": "Reuters / Arab News"
   },
   {
    "group": "Украина",
@@ -347,6 +347,16 @@
  "changelog": [
   {
    "date": "2026-12-02",
+   "text": "Polymarket: перемирие до 31.12.2027 — 44% → 40%, до 31.03.2027 — 17,5% → 16%, до 31.12.2026 — 9,5% → 4,2%.",
+   "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Нефть Brent: 92 → 95 $ за баррель (2 декабря: подрывы танкеров на минах у Ормузского пролива).",
+   "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855"
+  },
+  {
+   "date": "2026-12-02",
    "text": "Нефть Brent: 90 → 92 $ за баррель (1 декабря: рост на фоне атак на танкеры в Ормузском проливе).",
    "url": "https://epravda.com.ua/rus/energetika/neft-otreagirovala-na-ataki-na-suda-v-ormuzskom-prolive-828207/"
   },
@@ -359,6 +369,13 @@
  "news": {
   "date": "2026-12-02",
   "items": [
+   {
+    "side": "ua",
+    "date": "2026-12-02",
+    "title": "Сибига перед Советом Украина–НАТО: главная тема — ПВО, объёмы поставок перехватчиков до сих пор не утверждены",
+    "effect": "Вопрос обороны и дипломатии; входные данные модели не меняет.",
+    "url": "https://www.eurointegration.com.ua/news/2026/12/2/7251230/"
+   },
    {
     "side": "ua",
     "date": "2026-12-01",
@@ -374,18 +391,18 @@
     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
    },
    {
-    "side": "ua",
-    "date": "2026-11",
-    "title": "Кабмин: на 2027 год нужно $52,6 млрд внешнего финансирования, обеспечено около $20 млрд",
-    "effect": "Покрытие нужд Украины в модели — 78–92%.",
-    "url": "https://www.kmu.gov.ua/en/news/serhii-koretskyi-obhovoryv-potrebu-v-zovnishnomu-finansuvanni-z-predstavnykamy-svitovoho-banku-mvf-ies-ta-krain-g7"
+    "side": "ru",
+    "date": "2026-12-02",
+    "title": "Песков: в отношениях России и США «нет никакого движения», санкции не снимаются",
+    "effect": "Риторика, не сигнал по перемирию; оценка готовности Кремля прежняя.",
+    "url": "https://www.fontanka.ru/2026/12/02/76804994/"
    },
    {
     "side": "ru",
     "date": "2026-12-01",
-    "title": "Песков: точных договорённостей о новом раунде переговоров в Абу-Даби нет",
-    "effect": "Переговоры считаются активными, сроков нет.",
-    "url": "https://news.rambler.ru/politics/57518458-peskov-net-tochnyh-dogovorennostey-po-date-novogo-raunda-peregovorov-v-abu-dabi/"
+    "title": "Ушаков: закрытые контакты с Европой идут, но о визите или участии европейцев в переговорах договорённостей нет",
+    "effect": "Переговорный трек не прерван, сроков нет — входные данные без изменений.",
+    "url": "https://www.bfm.ru/news/625581"
    },
    {
     "side": "ru",
@@ -395,39 +412,32 @@
     "url": "https://english.nv.ua/nation/kremlin-rejects-potential-ceasefire-with-ukraine-50659849.html"
    },
    {
-    "side": "ru",
-    "date": "2026-11",
-    "title": "Путин обсуждал вопрос перемирия на Совбезе",
-    "effect": "Сигнал P — шаг к переговорам.",
-    "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+    "side": "us",
+    "date": "2026-12-01",
+    "title": "Кушнер: США и Европа готовят концепции мира и скоро передадут их России; Рубио: переговоры пока безрезультатны",
+    "effect": "Посредничество США продолжается — курс США в модели прежний (65%).",
+    "url": "https://en.interfax.com.ua/news/general/1245661.html"
    },
    {
     "side": "us",
     "date": "2026-12-01",
-    "title": "Уиткофф и Кушнер провели закрытый брифинг для Сената перед новым раундом переговоров",
-    "effect": "Курс США — посредничество (65%), без изменений.",
-    "url": "https://ca.news.yahoo.com/trump-envoys-classified-us-senate-110320318.html"
+    "title": "Уиткофф и Кушнер столкнулись с критикой сенаторов обеих партий на закрытом брифинге по Украине",
+    "effect": "Давление Конгресса на курс администрации; вероятности курса США не меняет.",
+    "url": "https://euromaidanpress.com/2026/12/02/us-and-europe-work-on-peace-concepts-for-moscow-as-senators-push-back-on-kushner-and-witkoff/"
    },
    {
     "side": "us",
-    "date": "2026-11-12",
-    "title": "Уиткофф и Кушнер встретились с Путиным в Москве после переговоров в Абу-Даби; прорыва нет",
-    "effect": "Переговоры считаются активными; курс США — посредничество (65%).",
-    "url": "https://www.aljazeera.com/news/2026/11/12/us-envoys-arrive-in-moscow-for-russia-ukraine-talks-with-putin"
-   },
-   {
-    "side": "us",
-    "date": "2026-09-18",
-    "title": "Подписан закон Грэма: пошлины до 100% для покупателей российской нефти — по решению президента",
-    "effect": "Рычаг давления на Россию; курс «давление на РФ» — 25%.",
-    "url": "https://www.akingump.com/en/insights/alerts/newly-enacted-law-targeting-russia-creates-novel-tariff-authority-over-third-country-imports-while-reinforcing-existing-us-sanctions-framework"
+    "date": "2026-12-01",
+    "title": "Последний танкер с российским дизелем ушёл от берегов США: сделка Трампа и Путина — без единой поставки",
+    "effect": "Неудача «нейтрального» трека США; курс США в модели прежний.",
+    "url": "https://united24media.com/world/last-tanker-with-russian-diesel-turns-away-from-us-coast-leaving-fuel-deal-with-zero-deliveries-24888"
    },
    {
     "side": "eu",
-    "date": "2026-12-01",
-    "title": "Мелони готова к переговорам с Москвой при реальных сигналах; Кремль приветствовал",
-    "effect": "Риторика; сигналом готовности к перемирию не считается.",
-    "url": "https://www.euronews.com/2026/12/01/russia-welcomes-melonis-openness-to-ukraine-peace-talks"
+    "date": "2026-12-02",
+    "title": "Каллас: архитектура безопасности Европы не подлежит пересмотру; ЕС ищет перехватчики для Киева",
+    "effect": "Позиция ЕС без изменений; покрытие нужд Украины в модели прежнее.",
+    "url": "https://brusselssignal.eu/2026/12/kallas-says-russia-must-pay-a-price-for-every-hybrid-attack/"
    },
    {
     "side": "eu",
@@ -438,38 +448,70 @@
    },
    {
     "side": "eu",
-    "date": "",
-    "title": "Совет ЕС утвердил кредит Украине €90 млрд на 2026–2027 годы",
-    "effect": "Основа финансирования Украины в модели.",
-    "url": "https://mof.gov.ua/en/news/ministry_of_finance_the_council_of_the_european_union_approved_a_90_billion_ukraine_support_loan_for_20262027-5699"
+    "date": "2026-12-01",
+    "title": "Мелони готова к переговорам с Москвой при реальных сигналах; Кремль приветствовал",
+    "effect": "Риторика; сигналом готовности к перемирию не считается.",
+    "url": "https://www.euronews.com/2026/12/01/russia-welcomes-melonis-openness-to-ukraine-peace-talks"
+   },
+   {
+    "side": "an",
+    "date": "2026-12-02",
+    "title": "Brent подорожала до ~$95 после подрывов танкеров на минах у Ормузского пролива",
+    "effect": "Brent в модели: 92 → 95 $ — больше нефтяных доходов России.",
+    "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855"
    },
    {
     "side": "an",
     "date": "2026-12-01",
-    "title": "Brent подорожала до $92–93 на фоне атак на танкеры в Ормузском проливе",
-    "effect": "Brent в модели: 90 → 92 $ — немного больше доходов России.",
-    "url": "https://epravda.com.ua/rus/energetika/neft-otreagirovala-na-ataki-na-suda-v-ormuzskom-prolive-828207/"
+    "title": "ISW: в ноябре Россия не достигла оперативно значимых целей при рекордных за войну потерях",
+    "effect": "Ноябрь засчитан как неуспешный месяц для России.",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026"
    },
    {
     "side": "an",
-    "date": "2026-11-01",
-    "title": "ISW: за октябрь чистый результат для России — минус 27 км², второй месяц подряд",
-    "effect": "Месяц засчитан как неуспешный для России.",
-    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-1-2026"
-   },
-   {
-    "side": "an",
-    "date": "2026-11-05",
-    "title": "Polymarket: перемирие до конца 2027 года — 44%",
+    "date": "2026-12-02",
+    "title": "Polymarket: перемирие до конца 2027 года — 40% (было 44%)",
     "effect": "Сравнение с моделью — в разделе «Модель и рынки».",
-    "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
    }
   ]
  },
  "latest": {
-  "updated": "2026-12-02T02:20:32Z",
-  "summary": "За сутки: массированный удар России, сроков нового раунда переговоров нет, нефть подорожала до $92; медиана без изменений — 07.2029, шанс перемирия до конца 2027 — 22,5%.",
+  "updated": "2026-12-02T10:52:34Z",
+  "summary": "За сутки: США и Европа готовят концепции мира для Москвы, Кремль не видит сдвигов с США, нефть подорожала до $95; медиана без изменений — 07.2029.",
   "items": [
+   {
+    "time": "2026-12-02T09:23Z",
+    "side": "ua",
+    "title": "Сибига перед Советом Украина–НАТО: главное — ПВО, объёмы перехватчиков не утверждены; нужно в полной мере использовать дипломатию",
+    "effect": "Оборона и дипломатия; входные данные модели не меняет",
+    "dir": "flat",
+    "url": "https://www.eurointegration.com.ua/news/2026/12/2/7251230/"
+   },
+   {
+    "time": "2026-12-02T06:18Z",
+    "side": "ru",
+    "title": "Песков: в двусторонних отношениях с США «нет никакого движения», санкции не снимаются",
+    "effect": "Риторика, не сигнал по перемирию — оценка Кремля прежняя",
+    "dir": "flat",
+    "url": "https://www.fontanka.ru/2026/12/02/76804994/"
+   },
+   {
+    "time": "2026-12-02T04:14Z",
+    "side": "an",
+    "title": "Нефть Brent подорожала до ~$95 за баррель после подрывов трёх танкеров на минах у Ормузского пролива",
+    "effect": "Больше нефтяных доходов России: Brent в модели 92 → 95 $",
+    "dir": "down",
+    "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855"
+   },
+   {
+    "time": "2026-12-02T03:00Z",
+    "side": "eu",
+    "title": "Каллас: архитектура безопасности Европы не подлежит пересмотру; ЕС ищет перехватчики для Киева и зовёт использовать активы РФ",
+    "effect": "Позиция ЕС прежняя; финансирование Украины в модели без изменений",
+    "dir": "flat",
+    "url": "https://brusselssignal.eu/2026/12/kallas-says-russia-must-pay-a-price-for-every-hybrid-attack/"
+   },
    {
     "time": "2026-12-01T18:56Z",
     "side": "ua",
@@ -479,52 +521,44 @@
     "url": "https://www.pravda.com.ua/news/2026/12/01/8065566/"
    },
    {
-    "time": "2026-12-01T19:32Z",
-    "side": "eu",
-    "title": "ЕС впервые досмотрел танкер теневого флота России в Аравийском море (операция «Аталанта»)",
-    "effect": "Давление на нефтяные доходы РФ; цифры бюджета РФ в модели пока прежние",
-    "dir": "flat",
-    "url": "https://kyivindependent.com/eu-naval-operation-boards-russian-shadow-fleet-ship-in-arabian-sea-for-first-time/"
-   },
-   {
-    "time": "2026-12-01T14:46Z",
+    "time": "2026-12-01T15:00Z",
     "side": "ru",
-    "title": "Песков: точных договорённостей о дате нового раунда переговоров в Абу-Даби пока нет",
-    "effect": "Переговоры не прерваны, но сроков нет — оценка без изменений",
+    "title": "Ушаков: закрытые контакты с Европой продолжаются, но договорённостей об участии европейцев в переговорах нет",
+    "effect": "Переговоры не прерваны, сроков нет — входные данные без изменений",
     "dir": "flat",
-    "url": "https://news.rambler.ru/politics/57518458-peskov-net-tochnyh-dogovorennostey-po-date-novogo-raunda-peregovorov-v-abu-dabi/"
-   },
-   {
-    "time": "2026-12-01T13:17Z",
-    "side": "an",
-    "title": "Нефть Brent подорожала до $92–93 за баррель на фоне атак на танкеры в Ормузском проливе",
-    "effect": "Больше нефтяных доходов России: Brent в модели 90 → 92 $",
-    "dir": "down",
-    "url": "https://epravda.com.ua/rus/energetika/neft-otreagirovala-na-ataki-na-suda-v-ormuzskom-prolive-828207/"
+    "url": "https://www.bfm.ru/news/625581"
    },
    {
     "time": "2026-12-01",
     "side": "us",
-    "title": "Уиткофф и Кушнер провели закрытый брифинг для комитета Сената по Украине перед новым раундом переговоров",
+    "title": "Кушнер: США и Европа скоро передадут России совместные концепции мира; Рубио: переговоры пока не принесли результата",
     "effect": "Посредничество США продолжается — курс США в модели прежний",
     "dir": "flat",
-    "url": "https://ca.news.yahoo.com/trump-envoys-classified-us-senate-110320318.html"
+    "url": "https://en.interfax.com.ua/news/general/1245661.html"
    },
    {
     "time": "2026-12-01",
-    "side": "eu",
-    "title": "Мелони: Италия готова к переговорам с Москвой, если та даст реальные сигналы; Кремль это приветствовал",
-    "effect": "Риторика, не официальный сигнал готовности к перемирию",
+    "side": "us",
+    "title": "Сенаторы обеих партий жёстко критиковали Уиткоффа и Кушнера на закрытом брифинге по Украине",
+    "effect": "Давление Конгресса; вероятности курса США в модели не меняет",
     "dir": "flat",
-    "url": "https://www.euronews.com/2026/12/01/russia-welcomes-melonis-openness-to-ukraine-peace-talks"
+    "url": "https://euromaidanpress.com/2026/12/02/us-and-europe-work-on-peace-concepts-for-moscow-as-senators-push-back-on-kushner-and-witkoff/"
    },
    {
-    "time": "2026-12-01T10:30Z",
+    "time": "2026-12-01",
     "side": "ru",
-    "title": "Россия нанесла массированный удар по Украине: 40 ракет и около 100 дронов, удары по Киеву, Черкассам, Запорожью",
-    "effect": "Эскалация ударов; напрямую в модели не учитывается",
+    "title": "«Росатом» предложил локальный режим тишины у Запорожской АЭС с 5 декабря для ремонта линии электропередачи",
+    "effect": "Локальная техническая пауза, не перемирие по фронту — модель не меняет",
     "dir": "flat",
-    "url": "https://www.radiosvoboda.org/a/news-zelensky-poperedyv-pro-mozhlyvist-novyh-udariv/33909439.html"
+    "url": "https://ru.euronews.com/2026/12/02/ru-russia-has-proposed-a-ceasefire-to-ukraine-near-the-zaporizhzhia-nuclear-power-station"
+   },
+   {
+    "time": "2026-12-01",
+    "side": "an",
+    "title": "ISW: в ноябре Россия не достигла оперативно значимых целей и понесла самые высокие за войну месячные потери",
+    "effect": "Ноябрь уже засчитан как неуспешный для России — без изменений",
+    "dir": "flat",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026"
    }
   ]
  }
