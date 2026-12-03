@@ -131,7 +131,6 @@
 "Вопрос обороны и дипломатии; входные данные модели не меняет.": "A defence and diplomacy issue; does not change the model inputs.",
 "Давление Конгресса на курс администрации; вероятности курса США не меняет.": "Congressional pressure on the administration's course; does not change the US policy probabilities.",
 "Каллас: архитектура безопасности Европы не подлежит пересмотру; ЕС ищет перехватчики для Киева": "Kallas: Europe's security architecture is not up for renegotiation; the EU is seeking interceptors for Kyiv",
-"Каллас: архитектура безопасности Европы не подлежит пересмотру; ЕС ищет перехватчики для Киева и зовёт использовать активы РФ": "Kallas: Europe's security architecture is not up for renegotiation; the EU seeks interceptors for Kyiv and urges using Russian assets",
 "Кушнер: США и Европа готовят концепции мира и скоро передадут их России; Рубио: переговоры пока безрезультатны": "Kushner: the US and Europe are preparing peace concepts and will soon hand them to Russia; Rubio: talks have been fruitless so far",
 "Неудача «нейтрального» трека США; курс США в модели прежний.": "Setback for the US 'neutral' track; US policy in the model unchanged.",
 "Нефть Brent подорожала до ~$95 за баррель после подрывов трёх танкеров на минах у Ормузского пролива": "Brent crude rose to ~$95 a barrel after three tankers hit mines near the Strait of Hormuz",
@@ -142,7 +141,6 @@
 "Песков: в двусторонних отношениях с США «нет никакого движения», санкции не снимаются": "Peskov: there is 'no movement at all' in bilateral relations with the US; sanctions are not being lifted",
 "Песков: в отношениях России и США «нет никакого движения», санкции не снимаются": "Peskov: there is 'no movement at all' in Russia–US relations; sanctions are not being lifted",
 "Позиция ЕС без изменений; покрытие нужд Украины в модели прежнее.": "EU position unchanged; coverage of Ukraine's needs in the model unchanged.",
-"Позиция ЕС прежняя; финансирование Украины в модели без изменений": "EU position unchanged; Ukraine's financing in the model unchanged",
 "Последний танкер с российским дизелем ушёл от берегов США: сделка Трампа и Путина — без единой поставки": "The last tanker of Russian diesel left the US coast: the Trump–Putin deal ends with zero deliveries",
 "Посредничество США продолжается — курс США в модели прежний (65%).": "US mediation continues — US policy in the model unchanged (65%).",
 "Риторика, не сигнал по перемирию — оценка Кремля прежняя": "Rhetoric, not a ceasefire signal — Kremlin assessment unchanged",
@@ -151,5 +149,5 @@
 "Сибига перед Советом Украина–НАТО: главное — ПВО, объёмы перехватчиков не утверждены; нужно в полной мере использовать дипломатию": "Sybiha ahead of the NATO–Ukraine Council: air defence is key, interceptor volumes not approved; diplomacy must be used to the full",
 "Уиткофф и Кушнер столкнулись с критикой сенаторов обеих партий на закрытом брифинге по Украине": "Witkoff and Kushner faced criticism from senators of both parties at a closed-door briefing on Ukraine",
 "Ушаков: закрытые контакты с Европой идут, но о визите или участии европейцев в переговорах договорённостей нет": "Ushakov: closed-door contacts with Europe are under way, but there is no agreement on a visit or European participation in talks",
-"С 20:00 UTC новых значимых событий, меняющих входные данные, не найдено; медиана без изменений — 07.2029.": "Since 20:00 UTC no significant events changing the inputs were found; median unchanged — 07.2029."
+"За сутки новых подтверждённых событий, меняющих входные данные, нет; медиана без изменений — 07.2029.": "No new confirmed events changing the inputs over the past day; median unchanged — 07.2029."
 }
