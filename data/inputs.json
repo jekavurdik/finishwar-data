@@ -19,8 +19,8 @@
   "deficit_ref": 2.9
  },
  "oil": {
-  "brent_usd": 95,
-  "date": "2026-12-02"
+  "brent_usd": 93,
+  "date": "2026-12-03"
  },
  "ukraine": {
   "coverage_low": 0.78,
@@ -110,9 +110,15 @@
    "type": "R",
    "text": "Идея перемирия снята после удара по Крымскому мосту",
    "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+  },
+  {
+   "month": "2026-12",
+   "type": "R",
+   "text": "МИД РФ (Захарова): отказ от перемирия на Чёрном море — «никакого перемирия не будет»",
+   "url": "https://tass.ru/politika/28377015"
   }
  ],
- "front_rule": "Месяц «успешен» для РФ, если чистый прирост территории больше 150 км². 2025: в среднем 442 км² в месяц; 2026: 117 км² за январь–октябрь (ISW). Ноябрь 2026 — предварительно, до выхода данных ISW.",
+ "front_rule": "Месяц «успешен» для РФ, если чистый прирост территории больше 150 км². 2025: в среднем 442 км² в месяц; 2026: 117 км² за январь–октябрь (ISW), ноябрь — менее 20 км² (AFP по данным ISW).",
  "front_months": [
   {
    "month": "2025-01",
@@ -211,22 +217,22 @@
   {
    "key": "ceasefire_this_year",
    "name": "Polymarket: перемирие до 31.12.2026",
-   "p": 0.042,
-   "date": "2026-12-02",
+   "p": 0.028,
+   "date": "2026-12-03",
    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
   },
   {
    "key": "ceasefire_by_mar",
    "name": "Polymarket: перемирие до 31.03.2027",
-   "p": 0.16,
-   "date": "2026-12-02",
+   "p": 0.14,
+   "date": "2026-12-03",
    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
   },
   {
    "key": "ceasefire_by_next_year",
    "name": "Polymarket: перемирие до 31.12.2027",
-   "p": 0.4,
-   "date": "2026-12-02",
+   "p": 0.39,
+   "date": "2026-12-03",
    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
   }
  ],
@@ -240,10 +246,10 @@
   },
   {
    "group": "Фронт",
-   "label": "Октябрь 2026, нетто для РФ",
-   "value": "−27 км², второй месяц подряд в минус",
-   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-1-2026",
-   "src": "ISW"
+   "label": "Ноябрь 2026, прирост для РФ",
+   "value": "менее 20 км² — после двух месяцев в минус",
+   "url": "https://www.arabnews.pk/world/russian-gains-in-ukraine-restricted-in-november-afp-analysis-of-isw-data-3008803",
+   "src": "AFP / ISW"
   },
   {
    "group": "Потери",
@@ -290,9 +296,9 @@
   {
    "group": "Нефть",
    "label": "Brent",
-   "value": "~$95 (2 декабря 2026)",
-   "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855",
-   "src": "Reuters / Arab News"
+   "value": "~$93 (3 декабря 2026)",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
+   "src": "Oilprice.com"
   },
   {
    "group": "Украина",
@@ -346,6 +352,26 @@
  ],
  "changelog": [
   {
+   "date": "2026-12-03",
+   "text": "Сигнал Кремля R (декабрь 2026): МИД РФ (Захарова, 02.12) отверг перемирие на Чёрном море — «никакого перемирия не будет».",
+   "url": "https://tass.ru/politika/28377015"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Нефть Brent: 95 → 93 $ за баррель (3 декабря: рост запасов нефти в США).",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Polymarket: перемирие до 31.12.2027 — 40% → 39%, до 31.03.2027 — 16% → 14%, до 31.12.2026 — 4,2% → 2,8%.",
+   "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Фронт: ноябрь 2026 подтверждён как неуспешный для РФ — менее 20 км² (AFP по данным ISW); пояснение к правилу обновлено.",
+   "url": "https://www.arabnews.pk/world/russian-gains-in-ukraine-restricted-in-november-afp-analysis-of-isw-data-3008803"
+  },
+  {
    "date": "2026-12-02",
    "text": "Polymarket: перемирие до 31.12.2027 — 44% → 40%, до 31.03.2027 — 17,5% → 16%, до 31.12.2026 — 9,5% → 4,2%.",
    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
@@ -371,10 +397,10 @@
   "items": [
    {
     "side": "ua",
-    "date": "2026-12-02",
-    "title": "Сибига перед Советом Украина–НАТО: главная тема — ПВО, объёмы поставок перехватчиков до сих пор не утверждены",
-    "effect": "Вопрос обороны и дипломатии; входные данные модели не меняет.",
-    "url": "https://www.eurointegration.com.ua/news/2026/12/2/7251230/"
+    "date": "2026-12-03",
+    "title": "Сибига на СМИД ОБСЕ: Украина предложила перечень мест для локального прекращения огня; Москва отвергает мир",
+    "effect": "Позиция Киева прежняя; входные данные модели не меняет.",
+    "url": "https://www.kmu.gov.ua/news/andrii-sybiha-na-radi-ministriv-zakordonnykh-sprav-obsie-ievropeiskyi-bezpekovyi-poriadok-maie-gruntuvatysia-na-syli-tsinnostiakh-ta-iednosti"
    },
    {
     "side": "ua",
@@ -393,9 +419,16 @@
    {
     "side": "ru",
     "date": "2026-12-02",
-    "title": "Песков: в отношениях России и США «нет никакого движения», санкции не снимаются",
+    "title": "Захарова: «никакого перемирия с украинцами не будет» — ответ на предложение Киева о перемирии на Чёрном море",
+    "effect": "Сигнал R — отказ. Снижает оценку готовности Кремля заморозить фронт.",
+    "url": "https://tass.ru/politika/28377015"
+   },
+   {
+    "side": "ru",
+    "date": "2026-12-03",
+    "title": "Песков: перехват Польшей российских ракет над Украиной — конфронтационный шаг, Россия ответит симметрично",
     "effect": "Риторика, не сигнал по перемирию; оценка готовности Кремля прежняя.",
-    "url": "https://www.fontanka.ru/2026/12/02/76804994/"
+    "url": "https://www.fontanka.ru/2026/12/03/76808293/"
    },
    {
     "side": "ru",
@@ -405,11 +438,18 @@
     "url": "https://www.bfm.ru/news/625581"
    },
    {
-    "side": "ru",
-    "date": "2026-11-16",
-    "title": "Песков: перемирия не будет",
-    "effect": "Сигнал R — отказ. Снижает оценку готовности Кремля заморозить фронт.",
-    "url": "https://english.nv.ua/nation/kremlin-rejects-potential-ceasefire-with-ukraine-50659849.html"
+    "side": "us",
+    "date": "2026-12-03",
+    "title": "38 конгрессменов от обеих партий потребовали отстранить Уиткоффа от переговоров по Украине",
+    "effect": "Давление Конгресса на курс администрации; вероятности курса США не меняет.",
+    "url": "https://www.eurointegration.com.ua/news/2026/12/3/7251316/"
+   },
+   {
+    "side": "us",
+    "date": "2026-12-03",
+    "title": "Рубио: война должна закончиться приемлемо и с гарантиями от повторения; процесс идёт дольше ожиданий",
+    "effect": "Посредничество США продолжается — курс США в модели прежний (65%).",
+    "url": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251302/"
    },
    {
     "side": "us",
@@ -419,25 +459,11 @@
     "url": "https://en.interfax.com.ua/news/general/1245661.html"
    },
    {
-    "side": "us",
-    "date": "2026-12-01",
-    "title": "Уиткофф и Кушнер столкнулись с критикой сенаторов обеих партий на закрытом брифинге по Украине",
-    "effect": "Давление Конгресса на курс администрации; вероятности курса США не меняет.",
-    "url": "https://euromaidanpress.com/2026/12/02/us-and-europe-work-on-peace-concepts-for-moscow-as-senators-push-back-on-kushner-and-witkoff/"
-   },
-   {
-    "side": "us",
-    "date": "2026-12-01",
-    "title": "Последний танкер с российским дизелем ушёл от берегов США: сделка Трампа и Путина — без единой поставки",
-    "effect": "Неудача «нейтрального» трека США; курс США в модели прежний.",
-    "url": "https://united24media.com/world/last-tanker-with-russian-diesel-turns-away-from-us-coast-leaving-fuel-deal-with-zero-deliveries-24888"
-   },
-   {
     "side": "eu",
-    "date": "2026-12-02",
-    "title": "Каллас: архитектура безопасности Европы не подлежит пересмотру; ЕС ищет перехватчики для Киева",
+    "date": "2026-12-03",
+    "title": "Каллас перед СМИД ОБСЕ в Лугано: мира не видно, ЕС настаивает сначала на прекращении огня",
     "effect": "Позиция ЕС без изменений; покрытие нужд Украины в модели прежнее.",
-    "url": "https://brusselssignal.eu/2026/12/kallas-says-russia-must-pay-a-price-for-every-hybrid-attack/"
+    "url": "https://glavcom.ua/world/world-politics/miru-v-ukrajini-ne-vidno-navit-na-horizonti-ochilnitsja-diplomatiji-jes-1159742.html"
    },
    {
     "side": "eu",
@@ -455,38 +481,102 @@
    },
    {
     "side": "an",
-    "date": "2026-12-02",
-    "title": "Brent подорожала до ~$95 после подрывов танкеров на минах у Ормузского пролива",
-    "effect": "Brent в модели: 92 → 95 $ — больше нефтяных доходов России.",
-    "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855"
-   },
-   {
-    "side": "an",
-    "date": "2026-12-01",
-    "title": "ISW: в ноябре Россия не достигла оперативно значимых целей при рекордных за войну потерях",
-    "effect": "Ноябрь засчитан как неуспешный месяц для России.",
-    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026"
+    "date": "2026-12-03",
+    "title": "Brent подешевела до ~$93 на росте запасов нефти в США",
+    "effect": "Brent в модели: 95 → 93 $ — меньше нефтяных доходов России.",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html"
    },
    {
     "side": "an",
     "date": "2026-12-02",
-    "title": "Polymarket: перемирие до конца 2027 года — 40% (было 44%)",
+    "title": "AFP по данным ISW: в ноябре Россия заняла менее 20 км² после двух месяцев чистых потерь",
+    "effect": "Ноябрь подтверждён как неуспешный месяц для России.",
+    "url": "https://www.arabnews.pk/world/russian-gains-in-ukraine-restricted-in-november-afp-analysis-of-isw-data-3008803"
+   },
+   {
+    "side": "an",
+    "date": "2026-12-03",
+    "title": "Polymarket: перемирие до конца 2027 года — 39% (было 40%)",
     "effect": "Сравнение с моделью — в разделе «Модель и рынки».",
     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
    }
   ]
  },
  "latest": {
-  "updated": "2026-12-03T07:59:49Z",
-  "summary": "За сутки новых подтверждённых событий, меняющих входные данные, нет; медиана без изменений — 07.2029.",
+  "updated": "2026-12-03T15:59:18Z",
+  "summary": "За последние часы новых значимых событий нет: Кремль по-прежнему отвергает перемирие; медиана без изменений — 08.2029.",
   "items": [
    {
-    "time": "2026-12-02T09:23Z",
-    "side": "ua",
-    "title": "Сибига перед Советом Украина–НАТО: главное — ПВО, объёмы перехватчиков не утверждены; нужно в полной мере использовать дипломатию",
-    "effect": "Оборона и дипломатия; входные данные модели не меняет",
+    "time": "2026-12-03T14:20Z",
+    "side": "an",
+    "title": "Brent подешевела до ~$93 на росте запасов нефти в США",
+    "effect": "Brent в модели: 95 → 93 $ — меньше нефтяных доходов России.",
+    "dir": "up",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html"
+   },
+   {
+    "time": "2026-12-03T11:50Z",
+    "side": "eu",
+    "title": "Каллас перед СМИД ОБСЕ в Лугано: мира не видно, ЕС настаивает сначала на прекращении огня",
+    "effect": "Позиция ЕС без изменений; входные данные модели не меняет.",
     "dir": "flat",
-    "url": "https://www.eurointegration.com.ua/news/2026/12/2/7251230/"
+    "url": "https://glavcom.ua/world/world-politics/miru-v-ukrajini-ne-vidno-navit-na-horizonti-ochilnitsja-diplomatiji-jes-1159742.html"
+   },
+   {
+    "time": "2026-12-03T11:35Z",
+    "side": "ru",
+    "title": "Песков: перехват Польшей российских ракет над Украиной — конфронтационный шаг, Россия ответит симметрично",
+    "effect": "Риторика, не сигнал по перемирию; оценка готовности Кремля прежняя.",
+    "dir": "flat",
+    "url": "https://www.fontanka.ru/2026/12/03/76808293/"
+   },
+   {
+    "time": "2026-12-03",
+    "side": "ru",
+    "title": "Грушко на СМИД ОБСЕ: Россия за мирное решение и не раз демонстрировала готовность к нему",
+    "effect": "Риторика; сигналом готовности к перемирию не считается.",
+    "dir": "flat",
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/03/1417778-mirnoe-reshenie-konflikta"
+   },
+   {
+    "time": "2026-12-03T11:02Z",
+    "side": "ua",
+    "title": "Сибига на СМИД ОБСЕ: Украина предложила перечень мест для локального прекращения огня; Москва отвергает мир",
+    "effect": "Позиция Киева прежняя; входные данные модели не меняет.",
+    "dir": "flat",
+    "url": "https://www.kmu.gov.ua/news/andrii-sybiha-na-radi-ministriv-zakordonnykh-sprav-obsie-ievropeiskyi-bezpekovyi-poriadok-maie-gruntuvatysia-na-syli-tsinnostiakh-ta-iednosti"
+   },
+   {
+    "time": "2026-12-03T09:00Z",
+    "side": "us",
+    "title": "38 конгрессменов от обеих партий потребовали отстранить Уиткоффа от переговоров по Украине",
+    "effect": "Давление Конгресса на курс администрации; вероятности курса США не меняет.",
+    "dir": "flat",
+    "url": "https://www.eurointegration.com.ua/news/2026/12/3/7251316/"
+   },
+   {
+    "time": "2026-12-03",
+    "side": "us",
+    "title": "Рубио: война должна закончиться приемлемо и с гарантиями от повторения; процесс идёт дольше ожиданий",
+    "effect": "Посредничество США продолжается — курс США в модели прежний.",
+    "dir": "flat",
+    "url": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251302/"
+   },
+   {
+    "time": "2026-12-03",
+    "side": "an",
+    "title": "Polymarket: перемирие до конца 2027 года — 39% (было 40%)",
+    "effect": "Рынок — для сравнения с моделью; входные данные не меняет.",
+    "dir": "flat",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
+   },
+   {
+    "time": "2026-12-02T18:49Z",
+    "side": "an",
+    "title": "AFP по данным ISW: в ноябре Россия заняла менее 20 км² после двух месяцев чистых потерь",
+    "effect": "Ноябрь уже учтён как неуспешный месяц для России — фактор фронта без изменений.",
+    "dir": "flat",
+    "url": "https://www.arabnews.pk/world/russian-gains-in-ukraine-restricted-in-november-afp-analysis-of-isw-data-3008803"
    }
   ]
  }
