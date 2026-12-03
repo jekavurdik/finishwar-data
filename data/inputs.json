@@ -503,7 +503,7 @@
   ]
  },
  "latest": {
-  "updated": "2026-12-03T15:59:18Z",
+  "updated": "2026-12-03T19:59:56Z",
   "summary": "За последние часы новых значимых событий нет: Кремль по-прежнему отвергает перемирие; медиана без изменений — 08.2029.",
   "items": [
    {
@@ -569,14 +569,6 @@
     "effect": "Рынок — для сравнения с моделью; входные данные не меняет.",
     "dir": "flat",
     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
-   },
-   {
-    "time": "2026-12-02T18:49Z",
-    "side": "an",
-    "title": "AFP по данным ISW: в ноябре Россия заняла менее 20 км² после двух месяцев чистых потерь",
-    "effect": "Ноябрь уже учтён как неуспешный месяц для России — фактор фронта без изменений.",
-    "dir": "flat",
-    "url": "https://www.arabnews.pk/world/russian-gains-in-ukraine-restricted-in-november-afp-analysis-of-isw-data-3008803"
    }
   ]
  }
