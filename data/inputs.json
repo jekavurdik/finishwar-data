@@ -503,17 +503,8 @@
   ]
  },
  "latest": {
-  "updated": "2026-12-04T11:58:33Z",
+  "updated": "2026-12-04T15:59:21Z",
   "summary": "С утра новых значимых событий не найдено: позиции сторон прежние; медиана без изменений — 08.2029.",
-  "items": [
-   {
-    "time": "2026-12-03T14:20Z",
-    "side": "an",
-    "title": "Brent подешевела до ~$93 на росте запасов нефти в США",
-    "effect": "Brent в модели: 95 → 93 $ — меньше нефтяных доходов России.",
-    "dir": "up",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html"
-   }
-  ]
+  "items": []
  }
 }
