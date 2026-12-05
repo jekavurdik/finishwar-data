@@ -141,11 +141,8 @@
 "Сигнал Кремля R (декабрь 2026): МИД РФ (Захарова, 02.12) отверг перемирие на Чёрном море — «никакого перемирия не будет».": "Kremlin signal R (December 2026): the Russian Foreign Ministry (Zakharova, 02.12) rejected a Black Sea ceasefire — \"there will be no ceasefire\".",
 "Фронт: ноябрь 2026 подтверждён как неуспешный для РФ — менее 20 км² (AFP по данным ISW); пояснение к правилу обновлено.": "Front: November 2026 confirmed as unsuccessful for Russia — less than 20 km² (AFP, based on ISW data); rule note updated.",
 "менее 20 км² — после двух месяцев в минус": "less than 20 km² — after two months in the negative",
-"Brent подешевела до ~$92 на росте запасов нефти в США": "Brent falls to ~$92 as US oil stocks rise",
 "Brent подешевела до ~$92 на росте запасов нефти в США четвёртую неделю подряд": "Brent falls to ~$92 as US oil stocks rise for a fourth week in a row",
-"ISW: 4 декабря продвижения РФ на гуляйпольском направлении не было, ВСУ контратаковали": "ISW: no Russian advance in the Huliaipole direction on 4 December, Ukrainian forces counterattacked",
 "~$92 (4 декабря 2026)": "~$92 (4 December 2026)",
-"Нефть 93 → 92 $: слабее доходы бюджета РФ.": "Oil 93 → 92 $: weaker Russian budget revenue.",
 "Нефть 93 → 92 $; слегка снижает доходы бюджета РФ.": "Oil 93 → 92 $; slightly lowers Russian budget revenue.",
 "Нефть Brent: 93 → 92 $ за баррель (4 декабря: рост запасов нефти в США).": "Brent oil: 93 → 92 $ per barrel (4 December: rise in US oil stocks).",
 "Песков: России не нужны участники переговоров, желающие затянуть их до 2029 года": "Peskov: Russia does not need negotiation participants who want to drag talks out until 2029",
@@ -154,6 +151,12 @@
 "Риторика; сигналов R/P по перемирию нет.": "Rhetoric; no R/P ceasefire signals.",
 "Рубио в НАТО (по данным Reuters): Россия не настроена серьёзно на сделку по Украине; Уиткофф встретился с советниками Британии, Франции, Германии": "Rubio at NATO (per Reuters): Russia is not serious about a deal on Ukraine; Witkoff met advisers from the UK, France and Germany",
 "Рубио в НАТО: Россия не серьёзна в переговорах (Reuters); Уиткофф и Кушнер приняли советников Британии, Франции, Германии": "Rubio at NATO: Russia not serious in talks (Reuters); Witkoff and Kushner hosted advisers from the UK, France and Germany",
-"Фронт: влияние на входные данные нет.": "Front: no effect on model inputs.",
-"За сутки новых значимых сигналов нет: Кремль без новых заявлений о перемирии, Brent ~$92; медиана без изменений — 08.2029.": "No significant new signals over the day: no new Kremlin statements on a ceasefire, Brent ~$92; median unchanged — 08.2029."
+"Brent закрылась около $92 (−0,9%) на росте поставок из США": "Brent closed near $92 (−0.9%) on rising US supply",
+"За сутки: массированный удар по Киеву, Запад зовёт Москву назвать дату переговоров, согласия Кремля нет; медиана без изменений — 08.2029.": "Past 24h: massive strike on Kyiv, the West urges Moscow to name a date for talks, no Kremlin consent; median unchanged — 08.2029.",
+"Массированный удар РФ по Киеву и Канёву: 4 погибших; ПВО сбила 25 ракет (Kyiv Post)": "Massive Russian strike on Kyiv and Kaniv: 4 killed; air defense downed 25 missiles (Kyiv Post)",
+"Нефть 92 $: значение в модели прежнее.": "Oil $92: model value unchanged.",
+"Песков: Путин решит, привлекать ли Европу к переговорам; смысл контактов в нынешнем составе под вопросом": "Peskov: Putin will decide whether to involve Europe in talks; the point of contacts in the current format is in doubt",
+"Подготовка раунда; согласия Кремля нет, входные данные прежние.": "Preparation for a round; no Kremlin consent, inputs unchanged.",
+"США, Украина, ЕС, НАТО и E5 заявили о готовности к переговорам и призвали Москву назвать дату": "US, Ukraine, EU, NATO and E5 declare readiness for talks and urge Moscow to name a date",
+"Эскалация; сигналов R/P по перемирию нет, входные данные не меняются.": "Escalation; no R/P ceasefire signals, model inputs unchanged."
 }

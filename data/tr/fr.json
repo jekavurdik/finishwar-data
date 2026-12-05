@@ -141,11 +141,8 @@
 "Сигнал Кремля R (декабрь 2026): МИД РФ (Захарова, 02.12) отверг перемирие на Чёрном море — «никакого перемирия не будет».": "Signal du Kremlin R (décembre 2026) : le MAE russe (Zakharova, 02.12) a rejeté un cessez-le-feu en mer Noire — « il n'y aura aucun cessez-le-feu ».",
 "Фронт: ноябрь 2026 подтверждён как неуспешный для РФ — менее 20 км² (AFP по данным ISW); пояснение к правилу обновлено.": "Front : novembre 2026 confirmé comme non réussi pour la Russie — moins de 20 km² (AFP d'après les données de l'ISW) ; note de la règle mise à jour.",
 "менее 20 км² — после двух месяцев в минус": "moins de 20 km² — après deux mois dans le négatif",
-"Brent подешевела до ~$92 на росте запасов нефти в США": "Le Brent recule à ~92 $ avec la hausse des stocks de pétrole américains",
 "Brent подешевела до ~$92 на росте запасов нефти в США четвёртую неделю подряд": "Le Brent recule à ~92 $ avec la hausse des stocks de pétrole américains, une quatrième semaine de suite",
-"ISW: 4 декабря продвижения РФ на гуляйпольском направлении не было, ВСУ контратаковали": "ISW : le 4 décembre, pas d'avancée russe vers Houliaïpole, les forces ukrainiennes ont contre-attaqué",
 "~$92 (4 декабря 2026)": "~92 $ (4 décembre 2026)",
-"Нефть 93 → 92 $: слабее доходы бюджета РФ.": "Pétrole 93 → 92 $ : recettes budgétaires russes en baisse.",
 "Нефть 93 → 92 $; слегка снижает доходы бюджета РФ.": "Pétrole 93 → 92 $ ; réduit légèrement les recettes du budget russe.",
 "Нефть Brent: 93 → 92 $ за баррель (4 декабря: рост запасов нефти в США).": "Pétrole Brent : 93 → 92 $ le baril (4 décembre : hausse des stocks de pétrole américains).",
 "Песков: России не нужны участники переговоров, желающие затянуть их до 2029 года": "Peskov : la Russie n'a pas besoin de participants aux négociations qui veulent les faire traîner jusqu'en 2029",
@@ -154,6 +151,12 @@
 "Риторика; сигналов R/P по перемирию нет.": "Rhétorique ; pas de signaux R/P sur le cessez-le-feu.",
 "Рубио в НАТО (по данным Reuters): Россия не настроена серьёзно на сделку по Украине; Уиткофф встретился с советниками Британии, Франции, Германии": "Rubio à l'OTAN (selon Reuters) : la Russie n'est pas sérieuse quant à un accord sur l'Ukraine ; Witkoff a rencontré des conseillers du Royaume-Uni, de France et d'Allemagne",
 "Рубио в НАТО: Россия не серьёзна в переговорах (Reuters); Уиткофф и Кушнер приняли советников Британии, Франции, Германии": "Rubio à l'OTAN : la Russie n'est pas sérieuse dans les pourparlers (Reuters) ; Witkoff et Kushner ont reçu des conseillers du Royaume-Uni, de France et d'Allemagne",
-"Фронт: влияние на входные данные нет.": "Front : aucun effet sur les données d'entrée.",
-"За сутки новых значимых сигналов нет: Кремль без новых заявлений о перемирии, Brent ~$92; медиана без изменений — 08.2029.": "Aucun nouveau signal significatif sur 24 h : pas de nouvelle déclaration du Kremlin sur un cessez-le-feu, Brent ~92 $ ; médiane inchangée — 08.2029."
+"Brent закрылась около $92 (−0,9%) на росте поставок из США": "Le Brent a clôturé autour de 92 $ (−0,9 %) avec la hausse de l'offre américaine",
+"За сутки: массированный удар по Киеву, Запад зовёт Москву назвать дату переговоров, согласия Кремля нет; медиана без изменений — 08.2029.": "Sur 24 h : frappe massive sur Kyiv, l'Occident presse Moscou de fixer une date pour les pourparlers, pas d'accord du Kremlin ; médiane inchangée — 08.2029.",
+"Массированный удар РФ по Киеву и Канёву: 4 погибших; ПВО сбила 25 ракет (Kyiv Post)": "Frappe russe massive sur Kyiv et Kaniv : 4 morts ; la défense aérienne a abattu 25 missiles (Kyiv Post)",
+"Нефть 92 $: значение в модели прежнее.": "Pétrole 92 $ : valeur du modèle inchangée.",
+"Песков: Путин решит, привлекать ли Европу к переговорам; смысл контактов в нынешнем составе под вопросом": "Peskov : Poutine décidera d'associer ou non l'Europe aux pourparlers ; l'intérêt de contacts dans la composition actuelle est mis en doute",
+"Подготовка раунда; согласия Кремля нет, входные данные прежние.": "Préparation d'un cycle ; pas d'accord du Kremlin, données d'entrée inchangées.",
+"США, Украина, ЕС, НАТО и E5 заявили о готовности к переговорам и призвали Москву назвать дату": "États-Unis, Ukraine, UE, OTAN et E5 se disent prêts aux pourparlers et pressent Moscou de fixer une date",
+"Эскалация; сигналов R/P по перемирию нет, входные данные не меняются.": "Escalade ; aucun signal R/P sur le cessez-le-feu, données d'entrée du modèle inchangées."
 }

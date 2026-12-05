@@ -141,11 +141,8 @@
 "Сигнал Кремля R (декабрь 2026): МИД РФ (Захарова, 02.12) отверг перемирие на Чёрном море — «никакого перемирия не будет».": "Sygnał Kremla R (grudzień 2026): MSZ Rosji (Zacharowa, 02.12) odrzuciło rozejm na Morzu Czarnym — „żadnego rozejmu nie będzie”.",
 "Фронт: ноябрь 2026 подтверждён как неуспешный для РФ — менее 20 км² (AFP по данным ISW); пояснение к правилу обновлено.": "Front: listopad 2026 potwierdzony jako nieudany dla Rosji — mniej niż 20 km² (AFP na podstawie danych ISW); objaśnienie reguły zaktualizowane.",
 "менее 20 км² — после двух месяцев в минус": "mniej niż 20 km² — po dwóch miesiącach na minusie",
-"Brent подешевела до ~$92 на росте запасов нефти в США": "Brent tanieje do ~$92 przy wzroście zapasów ropy w USA",
 "Brent подешевела до ~$92 на росте запасов нефти в США четвёртую неделю подряд": "Brent tanieje do ~$92 przy wzroście zapasów ropy w USA czwarty tydzień z rzędu",
-"ISW: 4 декабря продвижения РФ на гуляйпольском направлении не было, ВСУ контратаковали": "ISW: 4 grudnia nie było postępów Rosji na kierunku hulajpolskim, Ukraińcy przeprowadzili kontrataki",
 "~$92 (4 декабря 2026)": "~$92 (4 grudnia 2026)",
-"Нефть 93 → 92 $: слабее доходы бюджета РФ.": "Ropa 93 → 92 $: niższe dochody budżetu Rosji.",
 "Нефть 93 → 92 $; слегка снижает доходы бюджета РФ.": "Ropa 93 → 92 $; nieznacznie obniża dochody budżetu Rosji.",
 "Нефть Brent: 93 → 92 $ за баррель (4 декабря: рост запасов нефти в США).": "Ropa Brent: 93 → 92 $ za baryłkę (4 grudnia: wzrost zapasów ropy w USA).",
 "Песков: России не нужны участники переговоров, желающие затянуть их до 2029 года": "Pieskow: Rosja nie potrzebuje uczestników rozmów, którzy chcą przeciągać je do 2029 roku",
@@ -154,6 +151,12 @@
 "Риторика; сигналов R/P по перемирию нет.": "Retoryka; brak sygnałów R/P w sprawie rozejmu.",
 "Рубио в НАТО (по данным Reuters): Россия не настроена серьёзно на сделку по Украине; Уиткофф встретился с советниками Британии, Франции, Германии": "Rubio w NATO (wg Reuters): Rosja nie jest poważnie nastawiona na umowę ws. Ukrainy; Witkoff spotkał się z doradcami Wielkiej Brytanii, Francji i Niemiec",
 "Рубио в НАТО: Россия не серьёзна в переговорах (Reuters); Уиткофф и Кушнер приняли советников Британии, Франции, Германии": "Rubio w NATO: Rosja niepoważna w rozmowach (Reuters); Witkoff i Kushner przyjęli doradców Wielkiej Brytanii, Francji i Niemiec",
-"Фронт: влияние на входные данные нет.": "Front: brak wpływu na dane wejściowe.",
-"За сутки новых значимых сигналов нет: Кремль без новых заявлений о перемирии, Brent ~$92; медиана без изменений — 08.2029.": "W ciągu doby brak istotnych nowych sygnałów: Kreml bez nowych wypowiedzi o rozejmie, Brent ~$92; mediana bez zmian — 08.2029."
+"Brent закрылась около $92 (−0,9%) на росте поставок из США": "Brent zamknęła się w pobliżu 92 USD (−0,9%) wobec wzrostu dostaw z USA",
+"За сутки: массированный удар по Киеву, Запад зовёт Москву назвать дату переговоров, согласия Кремля нет; медиана без изменений — 08.2029.": "W ciągu doby: zmasowany atak na Kijów, Zachód wzywa Moskwę do wskazania daty rozmów, brak zgody Kremla; mediana bez zmian — 08.2029.",
+"Массированный удар РФ по Киеву и Канёву: 4 погибших; ПВО сбила 25 ракет (Kyiv Post)": "Zmasowany atak Rosji na Kijów i Kaniów: 4 zabitych; obrona przeciwlotnicza zestrzeliła 25 rakiet (Kyiv Post)",
+"Нефть 92 $: значение в модели прежнее.": "Ropa 92 USD: wartość w modelu bez zmian.",
+"Песков: Путин решит, привлекать ли Европу к переговорам; смысл контактов в нынешнем составе под вопросом": "Pieskow: Putin zdecyduje, czy włączyć Europę do rozmów; sens kontaktów w obecnym składzie jest wątpliwy",
+"Подготовка раунда; согласия Кремля нет, входные данные прежние.": "Przygotowanie rundy; brak zgody Kremla, dane wejściowe bez zmian.",
+"США, Украина, ЕС, НАТО и E5 заявили о готовности к переговорам и призвали Москву назвать дату": "USA, Ukraina, UE, NATO i E5 deklarują gotowość do rozmów i wzywają Moskwę do wskazania daty",
+"Эскалация; сигналов R/P по перемирию нет, входные данные не меняются.": "Eskalacja; brak sygnałów R/P w sprawie rozejmu, dane wejściowe modelu bez zmian."
 }
