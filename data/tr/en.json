@@ -145,7 +145,6 @@
 "Brent подешевела до ~$92 на росте запасов нефти в США четвёртую неделю подряд": "Brent falls to ~$92 as US oil stocks rise for a fourth week in a row",
 "ISW: 4 декабря продвижения РФ на гуляйпольском направлении не было, ВСУ контратаковали": "ISW: no Russian advance in the Huliaipole direction on 4 December, Ukrainian forces counterattacked",
 "~$92 (4 декабря 2026)": "~$92 (4 December 2026)",
-"За сутки: Рубио назвал Москву несерьёзной в переговорах, Песков — риторика, нефть подешевела до $92; медиана без изменений — 08.2029.": "Past day: Rubio called Moscow unserious in talks, Peskov — rhetoric, oil fell to $92; median unchanged — 08.2029.",
 "Нефть 93 → 92 $: слабее доходы бюджета РФ.": "Oil 93 → 92 $: weaker Russian budget revenue.",
 "Нефть 93 → 92 $; слегка снижает доходы бюджета РФ.": "Oil 93 → 92 $; slightly lowers Russian budget revenue.",
 "Нефть Brent: 93 → 92 $ за баррель (4 декабря: рост запасов нефти в США).": "Brent oil: 93 → 92 $ per barrel (4 December: rise in US oil stocks).",
@@ -155,5 +154,6 @@
 "Риторика; сигналов R/P по перемирию нет.": "Rhetoric; no R/P ceasefire signals.",
 "Рубио в НАТО (по данным Reuters): Россия не настроена серьёзно на сделку по Украине; Уиткофф встретился с советниками Британии, Франции, Германии": "Rubio at NATO (per Reuters): Russia is not serious about a deal on Ukraine; Witkoff met advisers from the UK, France and Germany",
 "Рубио в НАТО: Россия не серьёзна в переговорах (Reuters); Уиткофф и Кушнер приняли советников Британии, Франции, Германии": "Rubio at NATO: Russia not serious in talks (Reuters); Witkoff and Kushner hosted advisers from the UK, France and Germany",
-"Фронт: влияние на входные данные нет.": "Front: no effect on model inputs."
+"Фронт: влияние на входные данные нет.": "Front: no effect on model inputs.",
+"За сутки новых значимых сигналов нет: Рубио называет Москву несерьёзной, Песков — риторика, Brent ~$92; медиана без изменений — 08.2029.": "Past 24h: no new significant signals — Rubio calls Moscow unserious, Peskov rhetoric only, Brent ~$92; median unchanged — 08.2029."
 }

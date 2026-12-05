@@ -145,7 +145,6 @@
 "Brent подешевела до ~$92 на росте запасов нефти в США четвёртую неделю подряд": "Brent fällt auf ~92 $ wegen steigender US-Ölvorräte in der vierten Woche in Folge",
 "ISW: 4 декабря продвижения РФ на гуляйпольском направлении не было, ВСУ контратаковали": "ISW: Am 4. Dezember kein russischer Vormarsch in Richtung Huljajpole, ukrainische Truppen griffen im Gegenzug an",
 "~$92 (4 декабря 2026)": "~$92 (4. Dezember 2026)",
-"За сутки: Рубио назвал Москву несерьёзной в переговорах, Песков — риторика, нефть подешевела до $92; медиана без изменений — 08.2029.": "In 24 Stunden: Rubio hält Moskau in den Gesprächen für nicht ernsthaft, Peskow — Rhetorik, Öl fiel auf 92 $; Median unverändert — 08.2029.",
 "Нефть 93 → 92 $: слабее доходы бюджета РФ.": "Öl 93 → 92 $: geringere Einnahmen des russischen Haushalts.",
 "Нефть 93 → 92 $; слегка снижает доходы бюджета РФ.": "Öl 93 → 92 $; senkt die Einnahmen des russischen Haushalts leicht.",
 "Нефть Brent: 93 → 92 $ за баррель (4 декабря: рост запасов нефти в США).": "Brent-Öl: 93 → 92 $ pro Barrel (4. Dezember: Anstieg der US-Ölvorräte).",
@@ -155,5 +154,6 @@
 "Риторика; сигналов R/P по перемирию нет.": "Rhetorik; keine R/P-Signale zum Waffenstillstand.",
 "Рубио в НАТО (по данным Reuters): Россия не настроена серьёзно на сделку по Украине; Уиткофф встретился с советниками Британии, Франции, Германии": "Rubio bei der NATO (laut Reuters): Russland meint es mit einem Abkommen zur Ukraine nicht ernst; Witkoff traf Berater aus Großbritannien, Frankreich und Deutschland",
 "Рубио в НАТО: Россия не серьёзна в переговорах (Reuters); Уиткофф и Кушнер приняли советников Британии, Франции, Германии": "Rubio bei der NATO: Russland nicht ernsthaft in den Gesprächen (Reuters); Witkoff und Kushner empfingen Berater aus Großbritannien, Frankreich und Deutschland",
-"Фронт: влияние на входные данные нет.": "Front: kein Einfluss auf die Modelleingaben."
+"Фронт: влияние на входные данные нет.": "Front: kein Einfluss auf die Modelleingaben.",
+"За сутки новых значимых сигналов нет: Рубио называет Москву несерьёзной, Песков — риторика, Brent ~$92; медиана без изменений — 08.2029.": "In den letzten 24 Std. keine neuen wesentlichen Signale: Rubio hält Moskau für unernst, Peskow nur Rhetorik, Brent ~92 $; Median unverändert — 08.2029."
 }
