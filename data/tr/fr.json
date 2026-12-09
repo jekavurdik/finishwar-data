@@ -111,8 +111,6 @@
 "Первая публикация модели. Учтены возобновление переговоров (Абу-Даби, 10–11.11), предложение Украины о перемирии по линии фронта (30.11) и отказы Кремля от перемирия.": "Première publication du modèle. Pris en compte : reprise des négociations (Abou Dhabi, 10–11.11), proposition ukrainienne de cessez-le-feu sur la ligne de front (30.11) et refus du Kremlin.",
 "Зеленский: Украина расширит дальнобойные удары в ответ на массированную атаку 1 декабря; большой обмен пленными ближе": "Zelensky : l'Ukraine va étendre ses frappes à longue portée en réponse à l'attaque massive du 1er décembre ; un grand échange de prisonniers se rapproche",
 "Гуманитарный шаг; входные данные модели не меняет.": "Geste humanitaire ; ne modifie pas les données d'entrée du modèle.",
-"Мелони готова к переговорам с Москвой при реальных сигналах; Кремль приветствовал": "Meloni prête à discuter avec Moscou en cas de vrais signaux ; le Kremlin s'en félicite",
-"Риторика; сигналом готовности к перемирию не считается.": "Rhétorique ; non comptée comme signal de disposition à un cessez-le-feu.",
 "ЕС впервые досмотрел танкер теневого флота России в Аравийском море": "L'UE arraisonne pour la première fois un pétrolier de la flotte fantôme russe en mer d'Arabie",
 "Давление на нефтяные доходы России; учтено через нефть и бюджет.": "Pression sur les revenus pétroliers russes ; prise en compte via le pétrole et le budget.",
 "Нефть Brent: 90 → 92 $ за баррель (1 декабря: рост на фоне атак на танкеры в Ормузском проливе).": "Brent : 90 → 92 $ le baril (1er décembre : hausse après des attaques contre des pétroliers dans le détroit d'Ormuz).",
@@ -132,7 +130,6 @@
 "Нефть Brent: 95 → 93 $ за баррель (3 декабря: рост запасов нефти в США).": "Brent : 95 → 93 $ le baril (3 décembre : hausse des stocks de brut aux États-Unis).",
 "Ноябрь 2026, прирост для РФ": "Novembre 2026, gain pour la Russie",
 "Ноябрь подтверждён как неуспешный месяц для России.": "Novembre confirmé comme mois non réussi pour la Russie.",
-"Песков: перехват Польшей российских ракет над Украиной — конфронтационный шаг, Россия ответит симметрично": "Peskov : l'interception par la Pologne de missiles russes au-dessus de l'Ukraine serait une étape de confrontation, la Russie répondrait symétriquement",
 "Позиция Киева прежняя; входные данные модели не меняет.": "Position de Kyiv inchangée ; ne modifie pas les données d'entrée du modèle.",
 "Рубио: война должна закончиться приемлемо и с гарантиями от повторения; процесс идёт дольше ожиданий": "Rubio : la guerre doit se terminer de manière acceptable, avec des garanties contre sa reprise ; le processus prend plus de temps que prévu",
 "Сибига на СМИД ОБСЕ: Украина предложила перечень мест для локального прекращения огня; Москва отвергает мир": "Sybiha au Conseil ministériel de l'OSCE : l'Ukraine a proposé une liste de lieux pour des cessez-le-feu locaux ; Moscou rejette la paix",
@@ -148,5 +145,8 @@
 "Рубио в НАТО (по данным Reuters): Россия не настроена серьёзно на сделку по Украине; Уиткофф встретился с советниками Британии, Франции, Германии": "Rubio à l'OTAN (selon Reuters) : la Russie n'est pas sérieuse quant à un accord sur l'Ukraine ; Witkoff a rencontré des conseillers du Royaume-Uni, de France et d'Allemagne",
 "ISW сменил методику подсчёта: по новой методике РФ заняла или закрепила 196,5 км² в ноябре (AFP по старой: менее 20 км²)": "L'ISW a changé sa méthode de calcul : selon la nouvelle méthode, la Russie a pris ou consolidé 196,5 km² en novembre (AFP, ancienne méthode : moins de 20 km²)",
 "Источники расходятся — оценка успешности ноября не меняется (0).": "Les sources divergent — l'évaluation de novembre reste inchangée (0).",
-"За сутки новых подтверждённых значимых событий нет, входные данные прежние; медиана без изменений — 08.2029.": "Aucun nouvel événement important confirmé en 24 heures, données d’entrée inchangées ; médiane inchangée — 08.2029."
+"За сутки новых значимых событий нет, входные данные прежние; медиана без изменений — 08.2029.": "Aucun événement notable ces dernières 24 heures, données d'entrée inchangées ; médiane inchangée — 08.2029.",
+"Песков: переговоры с участием Европы могут оказаться «абсолютно бесполезными»; решение о переговорах примет Путин": "Peskov : des pourparlers avec la participation de l'Europe pourraient être « absolument inutiles » ; Poutine décidera des négociations",
+"Позиция ЕС без изменений; входные данные модели не меняет.": "Position de l'UE inchangée ; les données d'entrée du modèle ne changent pas.",
+"Франция, Германия, Италия, Польша, Британия, ЕС, НАТО и Украина предложили Москве начать переговоры с участием США и Европы": "La France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'UE, l'OTAN et l'Ukraine ont proposé à Moscou d'ouvrir des pourparlers avec les États-Unis et l'Europe"
 }

@@ -111,8 +111,6 @@
 "Первая публикация модели. Учтены возобновление переговоров (Абу-Даби, 10–11.11), предложение Украины о перемирии по линии фронта (30.11) и отказы Кремля от перемирия.": "Eerste publicatie van het model. Meegenomen: hervatte gesprekken (Abu Dhabi, 10–11.11), het Oekraïense voorstel voor een staakt-het-vuren langs de frontlinie (30.11) en de afwijzingen door het Kremlin.",
 "Зеленский: Украина расширит дальнобойные удары в ответ на массированную атаку 1 декабря; большой обмен пленными ближе": "Zelensky: Oekraïne breidt langeafstandsaanvallen uit als antwoord op de massale aanval van 1 december; grote gevangenenruil dichterbij",
 "Гуманитарный шаг; входные данные модели не меняет.": "Humanitaire stap; verandert de invoergegevens van het model niet.",
-"Мелони готова к переговорам с Москвой при реальных сигналах; Кремль приветствовал": "Meloni bereid tot gesprekken met Moskou bij echte signalen; het Kremlin verwelkomde dat",
-"Риторика; сигналом готовности к перемирию не считается.": "Retoriek; geldt niet als signaal van bereidheid tot een bestand.",
 "ЕС впервые досмотрел танкер теневого флота России в Аравийском море": "EU entert voor het eerst een tanker van de Russische schaduwvloot in de Arabische Zee",
 "Давление на нефтяные доходы России; учтено через нефть и бюджет.": "Druk op Russische olie-inkomsten; verwerkt via olie en begroting.",
 "Нефть Brent: 90 → 92 $ за баррель (1 декабря: рост на фоне атак на танкеры в Ормузском проливе).": "Brent-olie: 90 → 92 $ per vat (1 december: stijging na aanvallen op tankers in de Straat van Hormuz).",
@@ -132,7 +130,6 @@
 "Нефть Brent: 95 → 93 $ за баррель (3 декабря: рост запасов нефти в США).": "Brent-olie: 95 → 93 $ per vat (3 december: stijgende olievoorraden in de VS).",
 "Ноябрь 2026, прирост для РФ": "November 2026, winst voor Rusland",
 "Ноябрь подтверждён как неуспешный месяц для России.": "November bevestigd als een niet-geslaagde maand voor Rusland.",
-"Песков: перехват Польшей российских ракет над Украиной — конфронтационный шаг, Россия ответит симметрично": "Peskov: het onderscheppen van Russische raketten boven Oekraïne door Polen is een confronterende stap, Rusland zal symmetrisch reageren",
 "Позиция Киева прежняя; входные данные модели не меняет.": "Standpunt van Kyiv ongewijzigd; verandert de invoer van het model niet.",
 "Рубио: война должна закончиться приемлемо и с гарантиями от повторения; процесс идёт дольше ожиданий": "Rubio: de oorlog moet op een aanvaardbare manier eindigen, met garanties tegen herhaling; het proces duurt langer dan verwacht",
 "Сибига на СМИД ОБСЕ: Украина предложила перечень мест для локального прекращения огня; Москва отвергает мир": "Sybiha op de OVSE-ministerraad: Oekraïne stelde een lijst met plaatsen voor lokale staakt-het-vurens voor; Moskou wijst vrede af",
@@ -148,5 +145,8 @@
 "Рубио в НАТО (по данным Reuters): Россия не настроена серьёзно на сделку по Украине; Уиткофф встретился с советниками Британии, Франции, Германии": "Rubio bij de NAVO (volgens Reuters): Rusland is niet serieus over een akkoord over Oekraïne; Witkoff ontmoette adviseurs uit het VK, Frankrijk en Duitsland",
 "ISW сменил методику подсчёта: по новой методике РФ заняла или закрепила 196,5 км² в ноябре (AFP по старой: менее 20 км²)": "ISW heeft de telmethodiek gewijzigd: volgens de nieuwe methode veroverde of consolideerde Rusland in november 196,5 km² (AFP volgens de oude: minder dan 20 km²)",
 "Источники расходятся — оценка успешности ноября не меняется (0).": "Bronnen spreken elkaar tegen — de beoordeling van november blijft ongewijzigd (0).",
-"За сутки новых подтверждённых значимых событий нет, входные данные прежние; медиана без изменений — 08.2029.": "Afgelopen etmaal geen nieuwe bevestigde belangrijke gebeurtenissen, invoerdata ongewijzigd; mediaan ongewijzigd — 08.2029."
+"За сутки новых значимых событий нет, входные данные прежние; медиана без изменений — 08.2029.": "Afgelopen etmaal geen significante nieuwe gebeurtenissen, invoergegevens ongewijzigd; mediaan ongewijzigd — 08.2029.",
+"Песков: переговоры с участием Европы могут оказаться «абсолютно бесполезными»; решение о переговорах примет Путин": "Peskov: gesprekken met Europese deelname kunnen „volkomen nutteloos” zijn; Poetin beslist over onderhandelingen",
+"Позиция ЕС без изменений; входные данные модели не меняет.": "Standpunt van de EU ongewijzigd; invoergegevens van het model blijven gelijk.",
+"Франция, Германия, Италия, Польша, Британия, ЕС, НАТО и Украина предложили Москве начать переговоры с участием США и Европы": "Frankrijk, Duitsland, Italië, Polen, het VK, de EU, de NAVO en Oekraïne stelden Moskou voor gesprekken te beginnen met deelname van de VS en Europa"
 }
