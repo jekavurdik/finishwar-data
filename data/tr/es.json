@@ -140,7 +140,6 @@
 "~$92 (4 декабря 2026)": "~92 $ (4 de diciembre de 2026)",
 "Нефть 93 → 92 $; слегка снижает доходы бюджета РФ.": "Petróleo 93 → 92 $; reduce ligeramente los ingresos del presupuesto ruso.",
 "Нефть Brent: 93 → 92 $ за баррель (4 декабря: рост запасов нефти в США).": "Petróleo Brent: 93 → 92 $ por barril (4 de diciembre: aumento de las reservas de crudo de EE. UU.).",
-"Песков: России не нужны участники переговоров, желающие затянуть их до 2029 года": "Peskov: Rusia no necesita participantes en las negociaciones que quieran alargarlas hasta 2029",
 "Посредничество США продолжается, курс США в модели прежний (65%).": "La mediación de EE. UU. continúa, el rumbo de EE. UU. en el modelo no cambia (65 %).",
 "Рубио в НАТО (по данным Reuters): Россия не настроена серьёзно на сделку по Украине; Уиткофф встретился с советниками Британии, Франции, Германии": "Rubio en la OTAN (según Reuters): Rusia no se toma en serio un acuerdo sobre Ucrania; Witkoff se reunió con asesores de Reino Unido, Francia y Alemania",
 "ISW сменил методику подсчёта: по новой методике РФ заняла или закрепила 196,5 км² в ноябре (AFP по старой: менее 20 км²)": "El ISW cambió su metodología de cálculo: con el nuevo método Rusia tomó o consolidó 196,5 km² en noviembre (AFP, método anterior: menos de 20 km²)",
@@ -148,5 +147,7 @@
 "Песков: переговоры с участием Европы могут оказаться «абсолютно бесполезными»; решение о переговорах примет Путин": "Peskov: las conversaciones con participación de Europa podrían ser «absolutamente inútiles»; Putin decidirá sobre las negociaciones",
 "Позиция ЕС без изменений; входные данные модели не меняет.": "Posición de la UE sin cambios; los datos de entrada del modelo no se modifican.",
 "Франция, Германия, Италия, Польша, Британия, ЕС, НАТО и Украина предложили Москве начать переговоры с участием США и Европы": "Francia, Alemania, Italia, Polonia, el Reino Unido, la UE, la OTAN y Ucrania propusieron a Moscú iniciar conversaciones con participación de EE. UU. y Europa",
-"За сутки новых значимых подтверждённых событий нет, входные данные прежние; медиана без изменений — 08.2029.": "En las últimas 24 horas no hay nuevos hechos significativos confirmados, datos de entrada sin cambios; mediana sin cambios — 08.2029."
+"За сутки новых значимых подтверждённых событий нет, входные данные прежние; медиана без изменений — 08.2029.": "En las últimas 24 horas no hay nuevos hechos significativos confirmados, datos de entrada sin cambios; mediana sin cambios — 08.2029.",
+"Песков: договорённостей о новом раунде переговоров до Нового года нет, но говорить о застое рано": "Peskov: no hay acuerdo sobre una nueva ronda de conversaciones antes de Año Nuevo, pero es pronto para hablar de estancamiento",
+"Риторика, не сигнал по перемирию; talks_active остаётся true.": "Retórica, no una señal de alto el fuego; talks_active sigue en true."
 }
