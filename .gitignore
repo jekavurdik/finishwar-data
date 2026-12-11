@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+model/new_*.json
+model/missing.json
