@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-11",
- "generated_at": "2026-12-11T22:44:34Z",
+ "generated_at": "2026-12-11T22:52:36Z",
  "n_paths": 1000000,
  "war_days": 1751,
  "headline": {
@@ -721,5 +721,5 @@
   2028,
   2030
  ],
- "runtime_sec": 109.1
+ "runtime_sec": 131.2
 }

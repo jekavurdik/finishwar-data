@@ -148,9 +148,9 @@
  "Brent: 7 декабря ниже $90 на ожиданиях избытка предложения, 8 декабря — $90,75 после удара дрона по газовому объекту в Саудовской Аравии": "Brent: am 7. Dezember unter 90 $ wegen erwarteten Angebotsüberschusses, am 8. Dezember 90,75 $ nach einem Drohnenangriff auf eine Gasanlage in Saudi-Arabien",
  "~$91 (8 декабря 2026)": "~91 $ (8. Dezember 2026)",
  "Вероятности состояний политики США: давление на РФ / посредничество / давление на Украину или выход. Закон Грэма даёт рычаг, но сделка о дизеле (09.10.2026) и посредничество Уиткоффа–Кушнера — сигнал нейтральности.": "Wahrscheinlichkeiten der US-Politik: Druck auf Russland / Vermittlung / Druck auf die Ukraine oder Rückzug. Das Graham-Gesetz bietet einen Hebel, doch der Diesel-Deal (09.10.2026) und die Vermittlung von Witkoff–Kushner signalisieren Neutralität.",
- "За сутки новых значимых подтверждённых событий нет; Brent подешевела до $91, модель восстановлена; медиана без изменений — 08.2029.": "Keine neuen bedeutenden bestätigten Ereignisse in den letzten 24 Stunden; Brent fiel auf 91 $, das Modell wurde wiederhergestellt; Median unverändert — 08.2029.",
  "Нефть 92 → 91 $; слегка снижает доходы бюджета РФ.": "Öl 92 → 91 $; senkt die russischen Haushaltseinnahmen leicht.",
  "Нефть Brent: 92 → 91 $ за баррель (7 декабря — ниже $90 на ожиданиях избытка, 8 декабря — $90,75 после удара дрона по газовому объекту в Саудовской Аравии).": "Brent-Öl: 92 → 91 $ pro Barrel (7. Dezember — unter 90 $ wegen Überschusserwartungen, 8. Dezember — 90,75 $ nach einem Drohnenangriff auf eine Gasanlage in Saudi-Arabien).",
  "Скрипт модели восстановлен заново (исходный утрачен вместе с артефактом) и теперь хранится в репозитории; калибровка — по прежним результатам, возможен небольшой сдвиг оценок.": "Das Modellskript wurde neu aufgebaut (das Original ging mit dem Artefakt verloren) und liegt jetzt im Repository; kalibriert an früheren Ergebnissen, Schätzungen können sich leicht verschieben.",
- "неполный год": "unvollständiges Jahr"
+ "неполный год": "unvollständiges Jahr",
+ "За сутки новых значимых подтверждённых событий нет; медиана без изменений — 08.2029.": "In den letzten 24 Stunden keine neuen bedeutenden bestätigten Ereignisse; Median unverändert — 08.2029."
 }
