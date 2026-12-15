@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-15",
  "war_start": "2022-02-24",
  "talks_active": true,
  "ceasefire": {
@@ -19,8 +19,8 @@
   "deficit_ref": 2.9
  },
  "oil": {
-  "brent_usd": 90,
-  "date": "2026-12-09"
+  "brent_usd": 85,
+  "date": "2026-12-11"
  },
  "ukraine": {
   "coverage_low": 0.78,
@@ -302,9 +302,9 @@
   {
    "group": "Нефть",
    "label": "Brent",
-   "value": "~$90 (9 декабря 2026)",
-   "url": "https://www.nationthailand.com/news/world/40074465",
-   "src": "Nation Thailand"
+   "value": "~$85 (11 декабря 2026)",
+   "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+   "src": "EnergyNow"
   },
   {
    "group": "Украина",
@@ -357,6 +357,11 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "text": "Нефть Brent: 90 → 85 $ за баррель (11 декабря — $84,77, минимум с августа на надеждах на деэскалацию с Ираном).",
+   "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+  },
   {
    "date": "2026-12-12",
    "text": "Сигнал Кремля P (декабрь 2026): Путин в разговоре с Трампом 11.12 предложил праздничные перемирия 31.12–02.01 и 06–08.01 и обмен пленными 1702 на 1702 (по Ушакову).",
@@ -424,8 +429,15 @@
   }
  ],
  "news": {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "items": [
+   {
+    "side": "ua",
+    "date": "2026-12-13",
+    "title": "Зеленский призвал партнёров не спешить возвращать Россию на международную арену, пока она бьёт по энергетике",
+    "effect": "Позиция Киева прежняя; входные данные модели не меняет.",
+    "url": "https://www.wcax.com/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-trump-presses-him-make-deal/?outputType=amp"
+   },
    {
     "side": "ua",
     "date": "2026-12-11",
@@ -441,11 +453,11 @@
     "url": "https://www.kmu.gov.ua/news/andrii-sybiha-na-radi-ministriv-zakordonnykh-sprav-obsie-ievropeiskyi-bezpekovyi-poriadok-maie-gruntuvatysia-na-syli-tsinnostiakh-ta-iednosti"
    },
    {
-    "side": "ua",
-    "date": "2026-12-01",
-    "title": "Зеленский: Украина расширит дальнобойные удары в ответ на массированную атаку 1 декабря; большой обмен пленными ближе",
-    "effect": "Гуманитарный шаг; входные данные модели не меняет.",
-    "url": "https://www.pravda.com.ua/news/2026/12/01/8065566/"
+    "side": "ru",
+    "date": "2026-12-14",
+    "title": "Путин выступил на саммите G20 по видеосвязи, назвал условия мира с Киевом",
+    "effect": "Риторика без нового официального решения по перемирию; оценка готовности Кремля прежняя.",
+    "url": "https://www.mk.ru/svo/2026/12/14/putin-sdelal-na-g20-zayavlenie-ob-usloviyakh-mira-s-kievom.html"
    },
    {
     "side": "ru",
@@ -462,11 +474,11 @@
     "url": "https://www.anews.com.tr/diplomacy/2026/12/05/kremlin-says-ukraine-talks-with-eu-participation-could-be-useless"
    },
    {
-    "side": "ru",
-    "date": "2026-12-04",
-    "title": "Песков: России не нужны участники переговоров, желающие затянуть их до 2029 года",
-    "effect": "Риторика, не сигнал по перемирию; оценка готовности Кремля прежняя.",
-    "url": "https://fontanka.ru/2026/12/04/76810279"
+    "side": "us",
+    "date": "2026-12-14",
+    "title": "Трамп на открытии G20: Путин согласился на «полное перемирие» 24–26 декабря в дополнение к новогоднему и рождественскому",
+    "effect": "Краткое праздничное перемирие; данные Кремля и Минобороны РФ о 24–26.12 расходятся — входные данные не меняет.",
+    "url": "https://www.eurointegration.com.ua/rus/news/2026/12/14/7252131/"
    },
    {
     "side": "us",
@@ -483,11 +495,11 @@
     "url": "https://www.eurointegration.com.ua/news/2026/12/3/7251316/"
    },
    {
-    "side": "us",
-    "date": "2026-12-03",
-    "title": "Рубио: война должна закончиться приемлемо и с гарантиями от повторения; процесс идёт дольше ожиданий",
-    "effect": "Посредничество США продолжается — курс США в модели прежний (65%).",
-    "url": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251302/"
+    "side": "eu",
+    "date": "2026-12-14",
+    "title": "Мерц на G20: рождественского перемирия недостаточно, нужны конкретные переговоры с Россией",
+    "effect": "Позиция ЕС без изменений; входные данные модели не меняет.",
+    "url": "https://www.kiprinform.com/news/merc-na-g20-rozhdestvenskogo-peremiriya-nedostatochno-nuzhny-konkretnye-peregovory-s-rossiey/"
    },
    {
     "side": "eu",
@@ -504,11 +516,11 @@
     "url": "https://glavcom.ua/world/world-politics/miru-v-ukrajini-ne-vidno-navit-na-horizonti-ochilnitsja-diplomatiji-jes-1159742.html"
    },
    {
-    "side": "eu",
-    "date": "2026-12-01",
-    "title": "ЕС впервые досмотрел танкер теневого флота России в Аравийском море",
-    "effect": "Давление на нефтяные доходы России; учтено через нефть и бюджет.",
-    "url": "https://kyivindependent.com/eu-naval-operation-boards-russian-shadow-fleet-ship-in-arabian-sea-for-first-time/"
+    "side": "an",
+    "date": "2026-12-11",
+    "title": "Brent 11 декабря упал на 6% до $84,77 — минимум с августа; за неделю −7,5% на надеждах на деэскалацию с Ираном",
+    "effect": "Нефть 90 → 85 $; снижает доходы бюджета РФ.",
+    "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
    },
    {
     "side": "an",
@@ -523,59 +535,44 @@
     "title": "Brent: 7 декабря ниже $90 на ожиданиях избытка предложения, 8 декабря — $90,75 после удара дрона по газовому объекту в Саудовской Аравии",
     "effect": "Нефть 92 → 91 $; слегка снижает доходы бюджета РФ.",
     "url": "https://www.nationthailand.com/news/world/40074425"
-   },
-   {
-    "side": "an",
-    "date": "2026-12-01",
-    "title": "ISW сменил методику подсчёта: по новой методике РФ заняла или закрепила 196,5 км² в ноябре (AFP по старой: менее 20 км²)",
-    "effect": "Источники расходятся — оценка успешности ноября не меняется (0).",
-    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026"
    }
   ]
  },
  "latest": {
-  "updated": "2026-12-12T07:07:00Z",
-  "summary": "За сутки: Путин предложил Трампу праздничные перемирия и крупный обмен пленными, нефть подешевела до $90; медиана 08.2029 → 06.2029",
+  "updated": "2026-12-15T07:07:00Z",
+  "summary": "За сутки: Трамп на G20 объявил перемирие 24–26 декабря, Путин выступил по видео; нефть упала до $85; медиана без изменений — 06.2029",
   "items": [
    {
-    "time": "2026-12-11",
-    "side": "ru",
-    "title": "Ушаков: Путин предложил Трампу перемирия 31.12–02.01 и 06–08.01 и обмен пленными до католического Рождества",
-    "effect": "Новый сигнал Кремля P — повышает оценку готовности к перемирию.",
-    "dir": "up",
-    "url": "https://tass.ru/politika/28409883"
-   },
-   {
-    "time": "2026-12-11",
+    "time": "2026-12-14",
     "side": "us",
-    "title": "Трамп: Путин согласился на два праздничных перемирия и обмен 1702 на 1702; возможна пауза и 24–25 декабря",
-    "effect": "Подтверждает посредничество США; курс США в модели прежний.",
+    "title": "Трамп на открытии G20 в Дорале: Путин согласился на «полное перемирие» 24–26 декабря",
+    "effect": "Краткое праздничное перемирие; подтверждения Кремля разнятся — входные данные не меняет.",
     "dir": "flat",
-    "url": "https://www.lbc.co.uk/article/trump-says-russia-holiday-ceasefire-ukraine-5HjdpKf_2/"
+    "url": "https://www.eurointegration.com.ua/rus/news/2026/12/14/7252131/"
    },
    {
-    "time": "2026-12-11",
-    "side": "ua",
-    "title": "Зеленский поддержал праздничные перемирия, предложил добавить 24–26 декабря; обмен станет крупнейшим за войну",
-    "effect": "Позиция Киева прежняя; входных данных не меняет.",
-    "dir": "flat",
-    "url": "https://www.holosameryky.com/a/8234067.html"
-   },
-   {
-    "time": "2026-12-12",
-    "side": "us",
-    "title": "Axios: в разговоре 11.12 Трамп повышал голос на Зеленского и обвинял его в нежелании завершать войну",
-    "effect": "Отдельный эпизод; вероятности курса США не меняет.",
-    "dir": "flat",
-    "url": "https://unn.ua/news/rozmova-trampa-iz-zelenskym-bula-neprostoiu-axios-rozkrylo-detali"
-   },
-   {
-    "time": "2026-12-11",
+    "time": "2026-12-14",
     "side": "ru",
-    "title": "Лавров возглавит делегацию России на саммите G20 в Майами 14–15 декабря",
-    "effect": "Дипломатический контакт; входных данных модели не меняет.",
+    "title": "Путин выступил на G20 по видеосвязи и назвал условия мира с Киевом; делегацию в Майами возглавил Лавров",
+    "effect": "Риторика, не новый сигнал по перемирию; оценка готовности Кремля прежняя.",
     "dir": "flat",
-    "url": "https://ru.themoscowtimes.com/2026/12/11/putin-pogovoril-s-trampom-obsudil-prazdnichnoe-peremirie-i-obmen-plennymi-a814181"
+    "url": "https://www.mk.ru/svo/2026/12/14/putin-sdelal-na-g20-zayavlenie-ob-usloviyakh-mira-s-kievom.html"
+   },
+   {
+    "time": "2026-12-14",
+    "side": "eu",
+    "title": "Мерц на G20: рождественского перемирия недостаточно, нужны конкретные переговоры с Россией",
+    "effect": "Позиция ЕС без изменений; входные данные не меняет.",
+    "dir": "flat",
+    "url": "https://www.kiprinform.com/news/merc-na-g20-rozhdestvenskogo-peremiriya-nedostatochno-nuzhny-konkretnye-peregovory-s-rossiey/"
+   },
+   {
+    "time": "2026-12-15",
+    "side": "us",
+    "title": "Трамп открыл саммит G20 с акцентом на торговлю; Украина не приглашена, Киев критикует решение",
+    "effect": "Курс посредничества США прежний; вероятности курса США не меняет.",
+    "dir": "flat",
+    "url": "https://www.koreatimes.co.kr/world/20261215/trump-opens-g20-florida-summit-with-trade-push-tensions-over-ukraine"
    }
   ]
  }
