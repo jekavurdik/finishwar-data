@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15",
+ "asof": "2026-12-16",
  "war_start": "2022-02-24",
  "talks_active": true,
  "ceasefire": {
@@ -429,7 +429,7 @@
   }
  ],
  "news": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
    {
     "side": "ua",
@@ -510,10 +510,10 @@
    },
    {
     "side": "eu",
-    "date": "2026-12-04",
-    "title": "Франция, Германия, Италия, Польша, Британия, ЕС, НАТО и Украина предложили Москве начать переговоры с участием США и Европы",
-    "effect": "Позиция ЕС без изменений; входные данные модели не меняет.",
-    "url": "https://novayagazeta.eu/amp/articles/2026/12/05/peskov-nazval-peregovory-s-uchastiem-evropy-potentsialno-bespoleznymi-i-zaiavil-chto-ona-sozdaet-illiuziiu-gotovnosti-k-dialogu-news"
+    "date": "2026-12-14",
+    "title": "Министры иностранных дел ЕС одобрили 22-й пакет санкций против РФ: банки, криптовалюты, энергетика, визы для участников войны",
+    "effect": "Санкционное давление ЕС усиливается постепенно; входные данные модели не меняет.",
+    "url": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/"
    },
    {
     "side": "an",
@@ -539,8 +539,8 @@
   ]
  },
  "latest": {
-  "updated": "2026-12-15T19:07:00Z",
-  "summary": "За сутки: европейские лидеры на G20 потребовали от Путина прекратить войну, новых решений по перемирию нет; медиана без изменений — 06.2029",
+  "updated": "2026-12-16T07:02:00Z",
+  "summary": "За сутки: лидеры Европы на G20 вновь потребовали от Путина прекратить войну, новых решений по перемирию нет; медиана без изменений — 06.2029",
   "items": [
    {
     "time": "2026-12-15",
@@ -565,30 +565,6 @@
     "effect": "Курс посредничества США прежний (65%); вероятности не меняет.",
     "dir": "flat",
     "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
-   },
-   {
-    "time": "2026-12-14",
-    "side": "us",
-    "title": "Трамп на открытии G20 в Дорале: Путин согласился на «полное перемирие» 24–26 декабря",
-    "effect": "Краткое праздничное перемирие; подтверждения Кремля разнятся — входные данные не меняет.",
-    "dir": "flat",
-    "url": "https://www.eurointegration.com.ua/rus/news/2026/12/14/7252131/"
-   },
-   {
-    "time": "2026-12-14",
-    "side": "ru",
-    "title": "Путин выступил на G20 по видеосвязи и назвал условия мира с Киевом; делегацию в Майами возглавил Лавров",
-    "effect": "Риторика, не новый сигнал по перемирию; оценка готовности Кремля прежняя.",
-    "dir": "flat",
-    "url": "https://www.mk.ru/svo/2026/12/14/putin-sdelal-na-g20-zayavlenie-ob-usloviyakh-mira-s-kievom.html"
-   },
-   {
-    "time": "2026-12-14",
-    "side": "eu",
-    "title": "Мерц на G20: рождественского перемирия недостаточно, нужны конкретные переговоры с Россией",
-    "effect": "Позиция ЕС без изменений; входные данные не меняет.",
-    "dir": "flat",
-    "url": "https://www.kiprinform.com/news/merc-na-g20-rozhdestvenskogo-peremiriya-nedostatochno-nuzhny-konkretnye-peregovory-s-rossiey/"
    },
    {
     "time": "2026-12-15",
