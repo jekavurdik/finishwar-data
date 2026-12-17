@@ -138,7 +138,6 @@
  "~$85 (11 декабря 2026)": "~85 $ (11 de diciembre de 2026)",
  "Зеленский призвал партнёров не спешить возвращать Россию на международную арену, пока она бьёт по энергетике": "Zelenski pidió a los socios no apresurarse a devolver a Rusia a la escena internacional mientras ataca la energía",
  "Краткое праздничное перемирие; данные Кремля и Минобороны РФ о 24–26.12 расходятся — входные данные не меняет.": "Breve alto el fuego festivo; los datos del Kremlin y del Ministerio de Defensa ruso sobre el 24–26.12 difieren — no cambia los datos del modelo.",
- "Мерц на G20: рождественского перемирия недостаточно, нужны конкретные переговоры с Россией": "Merz en el G20: una tregua navideña no basta, se necesitan negociaciones concretas con Rusia",
  "Нефть 90 → 85 $; снижает доходы бюджета РФ.": "Petróleo 90 → 85 $; reduce los ingresos presupuestarios de Rusia.",
  "Нефть Brent: 90 → 85 $ за баррель (11 декабря — $84,77, минимум с августа на надеждах на деэскалацию с Ираном).": "Petróleo Brent: 90 → 85 $ por barril (11 de diciembre — 84,77 $, mínimo desde agosto por esperanzas de desescalada con Irán).",
  "Путин выступил на саммите G20 по видеосвязи, назвал условия мира с Киевом": "Putin habló en la cumbre del G20 por vídeo, expuso condiciones de paz con Kiev",
@@ -147,10 +146,8 @@
  "Зеленский поблагодарил лидеров, выступивших на G20 против Путина, и призвал США усилить давление на Кремль": "Zelenski agradeció a los líderes que se enfrentaron a Putin en el G20 e instó a EE. UU. a aumentar la presión sobre el Kremlin",
  "Фон дер Ляйен и лидеры Британии, Италии, Германии на G20 потребовали от Путина немедленно прекратить войну": "Von der Leyen y los líderes de Reino Unido, Italia y Alemania exigieron en el G20 a Putin poner fin a la guerra de inmediato",
  "Brent 15 декабря закрылся на $83,17 (−1,9%) — минимум за четыре месяца на опасениях избытка предложения": "El Brent cerró el 15 de diciembre en 83,17 $ (−1,9 %) — mínimo de cuatro meses por temores de exceso de oferta",
- "За сутки: Зеленский заявил о готовности уйти в отставку ради мира, завершён крупнейший обмен пленными, нефть подешевела; медиана без изменений — 06.2029": "Últimas 24 horas: Zelenski se declaró dispuesto a dimitir por la paz, se completó el mayor intercambio de prisioneros, el petróleo se abarató; mediana sin cambios — 06.2029",
  "Зеленский (Reuters): готов уйти в отставку и не идти на выборы ради мира при гарантиях США; предложил встречу с Путиным и Трампом в Zoom": "Zelenski (Reuters): dispuesto a dimitir y no presentarse a elecciones por la paz con garantías de EE. UU.; propuso una reunión por Zoom con Putin y Trump",
  "Макрон призвал к непрерывному перемирию с 24.12 по 08.01 и пообещал добиваться его превращения в прекращение огня": "Macron pidió una tregua continua del 24.12 al 08.01 y prometió trabajar para convertirla en un alto el fuego",
- "Нефть 85 → 83 $: давление на бюджет РФ немного растёт.": "Petróleo 85 → 83 $: la presión sobre el presupuesto ruso aumenta ligeramente.",
  "Нефть 85 → 83 $; снижает доходы бюджета РФ.": "Petróleo 85 → 83 $; reduce los ingresos del presupuesto ruso.",
  "Нефть Brent: 85 → 83 $ за баррель (15 декабря — $83,17, минимум за четыре месяца на опасениях избытка предложения).": "Petróleo Brent: 85 → 83 $ por barril (15 de diciembre — 83,17 $, mínimo de cuatro meses por temores de exceso de oferta).",
  "Переговоры идут (уже учтено); курс США прежний (65%).": "Las negociaciones siguen (ya considerado); línea de EE. UU. sin cambios (65 %).",
@@ -161,5 +158,9 @@
  "Позиция Киева; входные данные модели не меняет.": "Posición de Kyiv; no cambia los datos de entrada del modelo.",
  "Позиция Киева; официальных решений по перемирию нет — входные данные модели не меняет.": "Posición de Kyiv; sin decisiones oficiales sobre una tregua — no cambia los datos de entrada del modelo.",
  "Риторика, не сигнал по перемирию; готовность Кремля прежняя.": "Retórica, no una señal de tregua; disposición del Kremlin sin cambios.",
- "Уиткофф и Кушнер в Беларуси наблюдали завершение крупнейшего обмена пленными; США хотят сразу провести новый раунд переговоров": "Witkoff y Kushner presenciaron en Bielorrusia la conclusión del mayor intercambio de prisioneros; EE. UU. quiere una nueva ronda de negociaciones inmediata"
+ "Уиткофф и Кушнер в Беларуси наблюдали завершение крупнейшего обмена пленными; США хотят сразу провести новый раунд переговоров": "Witkoff y Kushner presenciaron en Bielorrusia la conclusión del mayor intercambio de prisioneros; EE. UU. quiere una nueva ronda de negociaciones inmediata",
+ "За сутки: саммит ЕС поддержал открытие переговорных кластеров для Украины, Кремль ответил на идею онлайн-встречи приглашением в Москву; медиана без изменений — 06.2029": "Últimas 24 h: la cumbre de la UE respaldó la apertura de grupos de negociación para Ucrania, el Kremlin respondió a la idea de una reunión en línea con una invitación a Moscú; mediana sin cambios — 06.2029",
+ "Политическая поддержка Киева; решений о финансировании нет — входные данные модели не меняет.": "Apoyo político a Kyiv; sin decisiones de financiación — no cambia los datos de entrada del modelo.",
+ "Политическая поддержка Киева; финансирование не меняется — входные данные модели не меняет.": "Apoyo político a Kyiv; financiación sin cambios — no cambia los datos de entrada del modelo.",
+ "Саммит лидеров ЕС по Украине поддержал открытие оставшихся двух переговорных кластеров для Украины и Молдовы до конца 2026 года": "La cumbre de líderes de la UE sobre Ucrania respaldó la apertura de los dos grupos de negociación restantes para Ucrania y Moldavia antes de finales de 2026"
 }
