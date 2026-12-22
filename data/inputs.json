@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-17",
+  "asof": "2026-12-22",
   "war_start": "2022-02-24",
   "talks_active": true,
   "ceasefire": {
@@ -19,8 +19,8 @@
     "deficit_ref": 2.9
   },
   "oil": {
-    "brent_usd": 86,
-    "date": "2026-12-16"
+    "brent_usd": 91,
+    "date": "2026-12-21"
   },
   "ukraine": {
     "coverage_low": 0.78,
@@ -122,6 +122,12 @@
       "type": "P",
       "text": "Путин предложил перемирия 31.12–02.01 и 06–08.01 и обмен 1702 на 1702 (Ушаков, 11.12)",
       "url": "https://tass.ru/politika/28409883"
+    },
+    {
+      "month": "2026-12",
+      "type": "P",
+      "text": "Кремль подтвердил три праздничных перемирия, включая 24–26.12 (Песков, 21.12)",
+      "url": "https://iz.ru/2223185/2026-12-21/v-kremle-vyrazili-nadezhdu-na-prodolzhenie-trekhstoronnikh-peregovorov-posle-prazdnikov"
     }
   ],
   "front_rule": "Месяц «успешен» для РФ, если чистый прирост территории больше 150 км². 2025: в среднем 442 км² в месяц; 2026: 117 км² за январь–октябрь (ISW), ноябрь — менее 20 км² (AFP по данным ISW).",
@@ -358,6 +364,16 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-22",
+      "text": "Сигнал Кремля P (декабрь 2026): Песков 21.12 подтвердил три сессии прекращения огня — 24–26.12, 31.12–02.01 и 06–08.01; прежнее расхождение по 24–26.12 снято.",
+      "url": "https://iz.ru/2223185/2026-12-21/v-kremle-vyrazili-nadezhdu-na-prodolzhenie-trekhstoronnikh-peregovorov-posle-prazdnikov"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Нефть Brent: 86 → 91 $ за баррель (21 декабря — $90,61, четвёртый день роста на фоне атак на танкеры).",
+      "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
+    },
+    {
       "date": "2026-12-17",
       "text": "Нефть Brent: 83 → 86 $ за баррель (16 декабря — $86,18, +3,6% после неожиданного сокращения запасов в США и атак на танкеры в Заливе).",
       "url": "https://globaleye24.com/news/oil-jumps-more-than-3-pct-with-brent-at-86-18-5723"
@@ -439,8 +455,15 @@
     }
   ],
   "news": {
-    "date": "2026-12-17",
+    "date": "2026-12-22",
     "items": [
+      {
+        "side": "ua",
+        "date": "2026-12-21",
+        "title": "Зеленский предупредил о подготовке Россией новых ракетных ударов перед праздничным перемирием",
+        "effect": "Позиция Киева; входные данные модели не меняет.",
+        "url": "https://www.kyivpost.com/post/93606"
+      },
       {
         "side": "ua",
         "date": "2026-12-16",
@@ -456,11 +479,11 @@
         "url": "https://www.ukrinform.net/rubric-polytics/4195226-zelensky-thanks-leaders-who-stood-up-to-putin-and-backed-ukraine-at-g20-summit.html"
       },
       {
-        "side": "ua",
-        "date": "2026-12-13",
-        "title": "Зеленский призвал партнёров не спешить возвращать Россию на международную арену, пока она бьёт по энергетике",
-        "effect": "Позиция Киева прежняя; входные данные модели не меняет.",
-        "url": "https://www.wcax.com/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-trump-presses-him-make-deal/?outputType=amp"
+        "side": "ru",
+        "date": "2026-12-21",
+        "title": "Песков: Кремль исходит из трёх сессий праздничного перемирия (24–26.12, 31.12–02.01, 06–08.01); трёхсторонние переговоры — после Нового года",
+        "effect": "Новый сигнал Кремля P (декабрь) — готовность Кремля в модели немного выше.",
+        "url": "https://iz.ru/2223185/2026-12-21/v-kremle-vyrazili-nadezhdu-na-prodolzhenie-trekhstoronnikh-peregovorov-posle-prazdnikov"
       },
       {
         "side": "ru",
@@ -475,13 +498,6 @@
         "title": "Песков: онлайн-встреча не нужна, Зеленский может приехать в Москву; обмен пленными — «прототип мер доверия»",
         "effect": "Риторика, не сигнал по перемирию; оценка готовности Кремля прежняя.",
         "url": "https://iz.ru/2220630/2026-12-16/peskov-otvetil-na-predlozhenie-ukrainy-provesti-peregovory-onlain"
-      },
-      {
-        "side": "ru",
-        "date": "2026-12-14",
-        "title": "Путин выступил на саммите G20 по видеосвязи, назвал условия мира с Киевом",
-        "effect": "Риторика без нового официального решения по перемирию; оценка готовности Кремля прежняя.",
-        "url": "https://www.mk.ru/svo/2026/12/14/putin-sdelal-na-g20-zayavlenie-ob-usloviyakh-mira-s-kievom.html"
       },
       {
         "side": "us",
@@ -507,6 +523,13 @@
       {
         "side": "eu",
         "date": "2026-12-17",
+        "title": "Совет ЕС принял 22-й пакет санкций против РФ, экономические санкции продлены до конца 2029 года; саммит снова отложил кредит Украине",
+        "effect": "Давление ЕС на РФ растёт, но решения о финансировании Украины нет — покрытие прежнее.",
+        "url": "https://ieu-monitoring.com/editorial/eu-extends-economic-sanctions-on-russia-to-2029-in-22nd-sanctions-package/1256883/"
+      },
+      {
+        "side": "eu",
+        "date": "2026-12-17",
         "title": "Зеленский в Брюсселе обсудил с Коштой и фон дер Ляйен финансирование Украины, условия помощи и вступление в ЕС",
         "effect": "Новых решений о финансировании нет — покрытие потребностей Украины прежнее.",
         "url": "https://censor.net/en/news/4039216/von-der-leyen-and-costa-discuss-with-zelenskyy-fulfillment-of-conditions-for-receiving-eu-financial"
@@ -519,11 +542,18 @@
         "url": "https://piqmarkets.com/story/eu-leaders-back-opening-ukraine-and-moldova-accession-clusters-by-end-of-2026"
       },
       {
-        "side": "eu",
-        "date": "2026-12-16",
-        "title": "Макрон призвал к непрерывному перемирию с 24.12 по 08.01 и пообещал добиваться его превращения в прекращение огня",
-        "effect": "Позиция Европы; решений сторон нет — входные данные модели не меняет.",
-        "url": "https://aa.com.tr/en/world/france-to-work-toward-turning-ukraine-ceasefire-into-armistice-macron/4160642"
+        "side": "an",
+        "date": "2026-12-21",
+        "title": "Brent 21 декабря закрылся на $90,61 — четвёртый день роста на фоне атак на танкеры у Омана",
+        "effect": "Нефть 86 → 91 $: доходы бюджета РФ выше — прогноз чуть отдаляется.",
+        "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
+      },
+      {
+        "side": "an",
+        "date": "2026-12-19",
+        "title": "ISW: подтверждённый прирост территории РФ в 2026 году — около 106 км² против заявленных Минобороны РФ 8350 км²",
+        "effect": "Подтверждает отсутствие успехов РФ на фронте в 2026 году (уже учтено в front_months).",
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026"
       },
       {
         "side": "an",
@@ -531,74 +561,60 @@
         "title": "Brent 16 декабря вырос на 3,6% до $86,18 после неожиданного сокращения запасов в США и атак на танкеры в Заливе",
         "effect": "Нефть 83 → 86 $; немного улучшает доходы бюджета РФ.",
         "url": "https://globaleye24.com/news/oil-jumps-more-than-3-pct-with-brent-at-86-18-5723"
-      },
-      {
-        "side": "an",
-        "date": "2026-12-15",
-        "title": "Brent 15 декабря закрылся на $83,17 (−1,9%) — минимум за четыре месяца на опасениях избытка предложения",
-        "effect": "Нефть 85 → 83 $; снижает доходы бюджета РФ.",
-        "url": "https://globaleye24.com/news/oil-settles-lower-as-brent-drops-to-83-17-5565"
-      },
-      {
-        "side": "an",
-        "date": "2026-12-11",
-        "title": "Brent 11 декабря упал на 6% до $84,77 — минимум с августа; за неделю −7,5% на надеждах на деэскалацию с Ираном",
-        "effect": "Нефть 90 → 85 $; снижает доходы бюджета РФ.",
-        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
       }
     ]
   },
   "latest": {
-    "updated": "2026-12-17T19:02:00Z",
-    "summary": "За сутки: Кремль исключил Чёрное море из праздничных перемирий, Зеленский провёл переговоры в Брюсселе, нефть подорожала до $86; медиана без изменений — 06.2029",
+    "updated": "2026-12-22T07:02:00Z",
+    "summary": "За сутки: Кремль подтвердил три праздничных перемирия и переговоры после Нового года, нефть подорожала до $91; медиана 06.2029 → 05.2029",
     "items": [
       {
-        "time": "2026-12-17",
+        "time": "2026-12-21",
         "side": "ru",
-        "title": "Песков: праздничные перемирия не распространяются на Чёрное море; переговоров с США и ЕС о морской безопасности нет",
-        "effect": "Рамки праздничных перемирий; сигнал по Чёрному морю уже учтён — без изменений.",
-        "dir": "flat",
-        "url": "https://english.nv.ua/nation/russia-ukraine-holiday-truce-will-not-apply-to-black-sea-peskov-50668921.html"
+        "title": "Песков: Кремль исходит из трёх сессий праздничного перемирия, включая 24–26.12; надеется на трёхсторонние переговоры после Нового года",
+        "effect": "Новый сигнал Кремля P — готовность Кремля к перемирию в модели выше.",
+        "dir": "up",
+        "url": "https://iz.ru/2223185/2026-12-21/v-kremle-vyrazili-nadezhdu-na-prodolzhenie-trekhstoronnikh-peregovorov-posle-prazdnikov"
       },
       {
-        "time": "2026-12-17",
-        "side": "eu",
-        "title": "Зеленский в Брюсселе обсудил с Коштой и фон дер Ляйен финансирование Украины, условия помощи и вступление в ЕС",
-        "effect": "Решений о новом финансировании нет — покрытие потребностей Украины прежнее.",
+        "time": "2026-12-21",
+        "side": "ru",
+        "title": "Песков: Кремлю неизвестно о просьбе Зеленского продлить праздничное перемирие",
+        "effect": "Риторика; входные данные модели не меняет.",
         "dir": "flat",
-        "url": "https://censor.net/en/news/4039216/von-der-leyen-and-costa-discuss-with-zelenskyy-fulfillment-of-conditions-for-receiving-eu-financial"
+        "url": "https://iz.ru/2223240/peskov-kremliu-neizvestno-o-prosbe-zelenskogo-o-peremirii-izi"
       },
       {
-        "time": "2026-12-17",
+        "time": "2026-12-21",
+        "side": "ru",
+        "title": "Рябков: дата и место нового раунда трёхсторонних переговоров не определены",
+        "effect": "Переговоры не приостановлены — talks_active прежний.",
+        "dir": "flat",
+        "url": "https://www.pnp.ru/politics/kreml-rf-rasschityvaet-na-prodolzhenie-trekhstoronnikh-peregovorov-posle-novogo-goda.html"
+      },
+      {
+        "time": "2026-12-21",
         "side": "ua",
-        "title": "Зеленский в Брюсселе встретился с генсеком НАТО Рютте, премьером Индии Моди и премьером Ирландии Мартином",
-        "effect": "Дипломатия Киева; входные данные модели не меняет.",
+        "title": "Зеленский предупредил о подготовке Россией новых ракетных ударов перед праздничным перемирием",
+        "effect": "Позиция Киева; входные данные модели не меняет.",
         "dir": "flat",
-        "url": "https://en.interfax.com.ua/news/general/1253754.html"
+        "url": "https://www.kyivpost.com/post/93606"
       },
       {
-        "time": "2026-12-17",
+        "time": "2026-12-21",
         "side": "ua",
-        "title": "Россия ударила по Запорожью и Харькову, Украина атаковала дронами Рязань",
+        "title": "ВСУ сообщили об ударе по Ильскому НПЗ в Краснодарском крае; движение по Крымскому мосту остановлено",
         "effect": "Боевые действия продолжаются; входные данные модели не меняет.",
         "dir": "flat",
-        "url": "https://euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks"
+        "url": "https://empr.media/news/war/russia-ukraine-war-updates-key-developments-as-of-december-21-2026/"
       },
       {
-        "time": "2026-12-16",
-        "side": "us",
-        "title": "Уиткофф и Кушнер в Беларуси наблюдали завершение крупнейшего обмена пленными; США хотят сразу провести новый раунд переговоров",
-        "effect": "Переговоры идут (уже учтено); курс США прежний (65%).",
-        "dir": "flat",
-        "url": "https://wtop.com/world/2026/12/witkoff-and-kushner-expected-in-belarus-for-final-stage-of-major-russia-ukraine-prisoner-exchange/"
-      },
-      {
-        "time": "2026-12-16",
+        "time": "2026-12-21",
         "side": "an",
-        "title": "Brent 16 декабря вырос на 3,6% до $86,18 после неожиданного сокращения запасов в США и атак на танкеры в Заливе",
-        "effect": "Нефть 83 → 86 $: доходы бюджета РФ немного выше — прогноз чуть отдаляется.",
+        "title": "Brent закрылся на $90,61 — четвёртый день роста на фоне атак на танкеры у Омана",
+        "effect": "Нефть 86 → 91 $: доходы бюджета РФ выше — прогноз чуть отдаляется.",
         "dir": "down",
-        "url": "https://globaleye24.com/news/oil-jumps-more-than-3-pct-with-brent-at-86-18-5723"
+        "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
       }
     ]
   }
