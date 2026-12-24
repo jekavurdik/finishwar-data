@@ -470,6 +470,13 @@
       {
         "side": "ua",
         "date": "2026-12-24",
+        "title": "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта",
+        "effect": "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.",
+        "url": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect"
+      },
+      {
+        "side": "ua",
+        "date": "2026-12-24",
         "title": "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными",
         "effect": "Краткое праздничное перемирие (уже учтено как сигнал P); всеобщим прекращением огня не считается.",
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks"
@@ -482,11 +489,11 @@
         "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
       },
       {
-        "side": "ua",
-        "date": "2026-12-22",
-        "title": "Зеленский 23 декабря проведёт разговор с Трампом о поэтапном праздничном перемирии и ПВО; Киев предлагает продлить тишину",
-        "effect": "Позиция Киева; официальных решений нет — входные данные модели не меняет.",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068896/"
+        "side": "ru",
+        "date": "2026-12-24",
+        "title": "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными",
+        "effect": "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.",
+        "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
       },
       {
         "side": "ru",
@@ -501,13 +508,6 @@
         "title": "Кремль: договорённость о праздничном перемирии остаётся в силе; Москва называет целью ударов ВПК Украины",
         "effect": "Подтверждение уже учтённого сигнала P — данные не меняет.",
         "url": "https://www.rte.ie/news/ukraine/2026/1223/1603864-ukraine-russia-world/"
-      },
-      {
-        "side": "ru",
-        "date": "2026-12-22",
-        "title": "Песков: праздничное перемирие остаётся в силе, несмотря на удары по Крымскому мосту",
-        "effect": "Подтверждение уже учтённого сигнала P (21.12) — данные не меняет.",
-        "url": "https://english.nv.ua/nation/moscow-says-new-year-s-ceasefire-plans-hold-after-strike-50670181.html"
       },
       {
         "side": "us",
@@ -575,30 +575,38 @@
     ]
   },
   "latest": {
-    "updated": "2026-12-24T07:02:00Z",
-    "summary": "За сутки: праздничное перемирие вступило в силу после массированных ударов РФ, нефть Brent ~$91; медиана без изменений — 05.2029",
+    "updated": "2026-12-24T19:02:00Z",
+    "summary": "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029",
     "items": [
+      {
+        "time": "2026-12-24",
+        "side": "ua",
+        "title": "Зеленский: с начала перемирия ракетных и массированных дронных ударов нет, но ВСУ насчитали более 100 нарушений (FPV, артиллерия)",
+        "effect": "Краткая праздничная пауза в целом держится; всеобщим перемирием не считается.",
+        "dir": "flat",
+        "url": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect"
+      },
+      {
+        "time": "2026-12-24",
+        "side": "ru",
+        "title": "Минобороны РФ обвинило ВСУ в нарушениях и заявило о «строгом соблюдении» перемирия; Путин назвал нарушения незначительными",
+        "effect": "Подтверждение уже учтённого сигнала P; данные не меняет.",
+        "dir": "flat",
+        "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+      },
+      {
+        "time": "2026-12-24",
+        "side": "ua",
+        "title": "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев",
+        "effect": "Локальные нарушения паузы; входные данные модели не меняет.",
+        "dir": "flat",
+        "url": "https://kyivpost.com/post/93854"
+      },
       {
         "time": "2026-12-23T21:01Z",
         "side": "ua",
         "title": "Рождественское перемирие вступило в силу (23:01 по Киеву 23.12) после почти суток массированных ударов РФ по Украине",
         "effect": "Краткая праздничная пауза, уже учтена как сигнал Кремля P; всеобщим перемирием не считается.",
-        "dir": "flat",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks"
-      },
-      {
-        "time": "2026-12-23",
-        "side": "ua",
-        "title": "Удары РФ по Киеву накануне перемирия: 7 погибших и 30 раненых в столице, пожары и отключения света",
-        "effect": "Боевые действия до начала перемирия; входные данные модели не меняет.",
-        "dir": "flat",
-        "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
-      },
-      {
-        "time": "2026-12-23",
-        "side": "ru",
-        "title": "Песков: в случае нарушения перемирия Киевом последует «массированный» ответ",
-        "effect": "Подтверждение уже учтённого сигнала P; данные не меняет.",
         "dir": "flat",
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks"
       },
