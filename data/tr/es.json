@@ -162,7 +162,6 @@
  "Подтверждение уже учтённого сигнала P с условием — данные не меняет.": "Confirmación de una señal P condicional ya contabilizada — no cambia los datos.",
  "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными": "La tregua de Navidad entró en vigor a última hora del 23 de diciembre tras casi un día de ataques rusos masivos; Kyiv pide que las pausas sean permanentes",
  "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев": "Kyiv Post: ataques rusos contra Kramatorsk y Zaporiyia durante la tregua navideña; Moscú culpa a Kyiv",
- "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029": "Últimas 24 h: la tregua navideña se mantiene en general pese a acusaciones mutuas de violaciones; mediana sin cambios — 05.2029",
  "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта": "Zelensky: desde el inicio de la tregua no hay ataques con misiles ni ataques masivos con drones, pero las fuerzas ucranianas registraron más de 100 violaciones en la línea del frente",
  "Зеленский: с начала перемирия ракетных и массированных дронных ударов нет, но ВСУ насчитали более 100 нарушений (FPV, артиллерия)": "Zelensky: desde el inicio de la tregua no hay ataques con misiles ni ataques masivos con drones, pero las fuerzas ucranianas contaron más de 100 violaciones (FPV, artillería)",
  "Краткая праздничная пауза в целом держится; всеобщим перемирием не считается.": "La breve pausa festiva se mantiene en general; no se considera un alto el fuego general.",
@@ -172,5 +171,6 @@
  "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Confirmación de la señal P ya contabilizada — no cambia los datos de entrada del modelo.",
  "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "La pausa festiva se respeta en general; no se considera un alto el fuego general — no cambia los datos.",
  "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря": "PBS: ambas partes afirman que la tregua navideña de dos días se mantiene en general; expira a las 23:01 del 25 de diciembre",
- "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Breve pausa festiva, no un alto el fuego general: no cambia los datos de entrada del modelo."
+ "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Breve pausa festiva, no un alto el fuego general: no cambia los datos de entrada del modelo.",
+ "За сутки: рождественское перемирие держится до вечера 25.12, новых решений и сигналов нет; медиана без изменений — 05.2029": "Últimas 24 horas: la tregua navideña se mantiene hasta la noche del 25.12, sin nuevas decisiones ni señales; mediana sin cambios — 05.2029"
 }

@@ -162,7 +162,6 @@
  "Подтверждение уже учтённого сигнала P с условием — данные не меняет.": "Confirmation of an already counted conditional signal P — does not change the data.",
  "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными": "The Christmas ceasefire took effect late on December 23 after almost a day of massive Russian strikes; Kyiv calls for making the pauses permanent",
  "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев": "Kyiv Post: Russian strikes on Kramatorsk and Zaporizhzhia during the Christmas truce; Moscow blames Kyiv",
- "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029": "Past 24h: the Christmas truce is broadly holding amid mutual accusations of violations; median unchanged — 05.2029",
  "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта": "Zelensky: no missile or massive drone strikes since the truce began, but Ukraine's forces recorded over 100 violations along the front line",
  "Зеленский: с начала перемирия ракетных и массированных дронных ударов нет, но ВСУ насчитали более 100 нарушений (FPV, артиллерия)": "Zelensky: no missile or massive drone strikes since the truce began, but Ukraine's forces counted over 100 violations (FPV, artillery)",
  "Краткая праздничная пауза в целом держится; всеобщим перемирием не считается.": "The short holiday pause is broadly holding; it does not count as a comprehensive ceasefire.",
@@ -172,5 +171,6 @@
  "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Confirms the already counted P signal — does not change the model inputs.",
  "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "The holiday pause is broadly being observed; it does not count as a comprehensive ceasefire — does not change the data.",
  "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря": "PBS: both sides say the two-day Christmas ceasefire is largely holding; it expires at 23:01 on 25 December",
- "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "A short holiday pause, not a general ceasefire — does not change the model inputs."
+ "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "A short holiday pause, not a general ceasefire — does not change the model inputs.",
+ "За сутки: рождественское перемирие держится до вечера 25.12, новых решений и сигналов нет; медиана без изменений — 05.2029": "Past 24 hours: the Christmas ceasefire holds until the evening of 25.12, no new decisions or signals; median unchanged — 05.2029"
 }

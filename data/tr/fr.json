@@ -162,7 +162,6 @@
  "Подтверждение уже учтённого сигнала P с условием — данные не меняет.": "Confirmation d'un signal P conditionnel déjà pris en compte — ne modifie pas les données.",
  "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными": "La trêve de Noël est entrée en vigueur tard le 23 décembre après près d'une journée de frappes russes massives ; Kyiv appelle à rendre les pauses permanentes",
  "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев": "Kyiv Post : frappes russes sur Kramatorsk et Zaporijia pendant la trêve de Noël ; Moscou accuse Kyiv",
- "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029": "Dernières 24 h : la trêve de Noël tient globalement malgré des accusations mutuelles de violations ; médiane inchangée — 05.2029",
  "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта": "Zelensky : aucune frappe de missiles ni attaque massive de drones depuis le début de la trêve, mais les forces ukrainiennes ont relevé plus de 100 violations sur la ligne de front",
  "Зеленский: с начала перемирия ракетных и массированных дронных ударов нет, но ВСУ насчитали более 100 нарушений (FPV, артиллерия)": "Zelensky : aucune frappe de missiles ni attaque massive de drones depuis le début de la trêve, mais les forces ukrainiennes ont compté plus de 100 violations (FPV, artillerie)",
  "Краткая праздничная пауза в целом держится; всеобщим перемирием не считается.": "La courte pause des fêtes tient globalement ; elle ne compte pas comme un cessez-le-feu général.",
@@ -172,5 +171,6 @@
  "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Confirmation du signal P déjà pris en compte — ne modifie pas les données d'entrée du modèle.",
  "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "La pause des fêtes est globalement respectée ; elle ne compte pas comme un cessez-le-feu général — ne modifie pas les données.",
  "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря": "PBS : les deux parties affirment que la trêve de Noël de deux jours est globalement respectée ; elle expire le 25 décembre à 23 h 01",
- "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Courte pause des fêtes, pas un cessez-le-feu général — ne modifie pas les données d'entrée du modèle."
+ "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Courte pause des fêtes, pas un cessez-le-feu général — ne modifie pas les données d'entrée du modèle.",
+ "За сутки: рождественское перемирие держится до вечера 25.12, новых решений и сигналов нет; медиана без изменений — 05.2029": "Dernières 24 heures : la trêve de Noël tient jusqu'au soir du 25.12, aucune nouvelle décision ni aucun nouveau signal ; médiane inchangée — 05.2029"
 }

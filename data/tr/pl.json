@@ -162,7 +162,6 @@
  "Подтверждение уже учтённого сигнала P с условием — данные не меняет.": "Potwierdzenie już uwzględnionego warunkowego sygnału P — nie zmienia danych.",
  "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными": "Bożonarodzeniowy rozejm wszedł w życie późnym wieczorem 23 grudnia po niemal dobie zmasowanych ataków Rosji; Kijów wzywa do uczynienia przerw stałymi",
  "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев": "Kyiv Post: rosyjskie ataki na Kramatorsk i Zaporoże podczas bożonarodzeniowego rozejmu; Moskwa obwinia Kijów",
- "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029": "Ostatnia doba: bożonarodzeniowy rozejm w zasadzie się utrzymuje przy wzajemnych oskarżeniach o naruszenia; mediana bez zmian — 05.2029",
  "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта": "Zełenski: od początku rozejmu brak ataków rakietowych i zmasowanych ataków dronów, ale siły Ukrainy odnotowały ponad 100 naruszeń na linii frontu",
  "Зеленский: с начала перемирия ракетных и массированных дронных ударов нет, но ВСУ насчитали более 100 нарушений (FPV, артиллерия)": "Zełenski: od początku rozejmu brak ataków rakietowych i zmasowanych ataków dronów, ale siły Ukrainy naliczyły ponad 100 naruszeń (FPV, artyleria)",
  "Краткая праздничная пауза в целом держится; всеобщим перемирием не считается.": "Krótka świąteczna pauza w zasadzie się utrzymuje; nie jest uznawana za powszechny rozejm.",
@@ -172,5 +171,6 @@
  "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Potwierdzenie już uwzględnionego sygnału P — nie zmienia danych wejściowych modelu.",
  "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "Świąteczna pauza jest w zasadzie przestrzegana; nie jest uznawana za powszechny rozejm — nie zmienia danych.",
  "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря": "PBS: obie strony twierdzą, że dwudniowy rozejm świąteczny w zasadzie jest przestrzegany; wygasa o 23:01 25 grudnia",
- "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Krótka przerwa świąteczna, nie powszechny rozejm — nie zmienia danych wejściowych modelu."
+ "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Krótka przerwa świąteczna, nie powszechny rozejm — nie zmienia danych wejściowych modelu.",
+ "За сутки: рождественское перемирие держится до вечера 25.12, новых решений и сигналов нет; медиана без изменений — 05.2029": "Ostatnia doba: rozejm bożonarodzeniowy obowiązuje do wieczora 25.12, brak nowych decyzji i sygnałów; mediana bez zmian — 05.2029"
 }
