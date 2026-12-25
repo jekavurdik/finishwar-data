@@ -155,16 +155,12 @@
  "Подтверждение уже учтённого сигнала P; данные не меняет.": "Potwierdzenie już uwzględnionego sygnału P; nie zmienia danych.",
  "Факты: ликвидная часть ФНБ 3,58 трлн ₽ (01.11) → 3,48 трлн ₽ (01.12.2026); в % ВВП без изменений — 1,5%.": "Fakty: płynna część FDN 3,58 bln ₽ (01.11) → 3,48 bln ₽ (01.12.2026); w % PKB bez zmian — 1,5%.",
  "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану": "Brent spadł 23 grudnia o 3,5% do 90,65 USD po słowach Trumpa o braku planów natychmiastowego ataku na Iran",
- "Brent упал на 3,5% до $90,65 после слов Трампа, что США не планируют немедленный удар по Ирану": "Brent spadł o 3,5% do 90,65 USD po słowach Trumpa, że USA nie planują natychmiastowego ataku na Iran",
- "Краткая праздничная пауза, уже учтена как сигнал Кремля P; всеобщим перемирием не считается.": "Krótka świąteczna przerwa, już uwzględniona jako sygnał Kremla P; nie jest uznawana za ogólny rozejm.",
  "Краткое праздничное перемирие (уже учтено как сигнал P); всеобщим прекращением огня не считается.": "Krótki świąteczny rozejm (już uwzględniony jako sygnał P); nie jest uznawany za ogólne zawieszenie broni.",
  "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.": "Ropa Brent: 91 → 91 USD za baryłkę (23 grudnia — 90,65 USD, −3,5% po słowach Trumpa o braku planów natychmiastowego ataku na Iran); zaktualizowano datę.",
  "Нефть около 91 $ — без изменений в модели.": "Ropa około 91 USD — bez zmian w modelu.",
  "Песков пригрозил «массированным» ответом, если Киев нарушит праздничное перемирие": "Pieskow zagroził „zmasowaną” odpowiedzią, jeśli Kijów naruszy świąteczny rozejm",
  "Подтверждение уже учтённого сигнала P с условием — данные не меняет.": "Potwierdzenie już uwzględnionego warunkowego sygnału P — nie zmienia danych.",
- "Рождественское перемирие вступило в силу (23:01 по Киеву 23.12) после почти суток массированных ударов РФ по Украине": "Bożonarodzeniowy rozejm wszedł w życie (23:01 czasu kijowskiego 23.12) po niemal dobie zmasowanych ataków Rosji na Ukrainę",
  "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными": "Bożonarodzeniowy rozejm wszedł w życie późnym wieczorem 23 grudnia po niemal dobie zmasowanych ataków Rosji; Kijów wzywa do uczynienia przerw stałymi",
- "Цена нефти в модели прежняя — около 91 $.": "Cena ropy w modelu bez zmian — około 91 USD.",
  "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев": "Kyiv Post: rosyjskie ataki na Kramatorsk i Zaporoże podczas bożonarodzeniowego rozejmu; Moskwa obwinia Kijów",
  "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029": "Ostatnia doba: bożonarodzeniowy rozejm w zasadzie się utrzymuje przy wzajemnych oskarżeniach o naruszenia; mediana bez zmian — 05.2029",
  "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта": "Zełenski: od początku rozejmu brak ataków rakietowych i zmasowanych ataków dronów, ale siły Ukrainy odnotowały ponad 100 naruszeń na linii frontu",
@@ -174,5 +170,7 @@
  "Минобороны РФ обвинило ВСУ в нарушениях и заявило о «строгом соблюдении» перемирия; Путин назвал нарушения незначительными": "Ministerstwo Obrony Rosji oskarżyło siły Ukrainy o naruszenia i oświadczyło, że „ściśle przestrzega” rozejmu; Putin nazwał naruszenia nieistotnymi",
  "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными": "Ministerstwo Obrony Rosji oskarżyło Ukrainę o naruszanie rozejmu i oświadczyło, że Rosja „ściśle go przestrzega”; Putin nazwał naruszenia nieistotnymi",
  "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Potwierdzenie już uwzględnionego sygnału P — nie zmienia danych wejściowych modelu.",
- "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "Świąteczna pauza jest w zasadzie przestrzegana; nie jest uznawana za powszechny rozejm — nie zmienia danych."
+ "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "Świąteczna pauza jest w zasadzie przestrzegana; nie jest uznawana za powszechny rozejm — nie zmienia danych.",
+ "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря": "PBS: obie strony twierdzą, że dwudniowy rozejm świąteczny w zasadzie jest przestrzegany; wygasa o 23:01 25 grudnia",
+ "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Krótka przerwa świąteczna, nie powszechny rozejm — nie zmienia danych wejściowych modelu."
 }

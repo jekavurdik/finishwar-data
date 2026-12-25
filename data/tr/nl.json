@@ -155,16 +155,12 @@
  "Подтверждение уже учтённого сигнала P; данные не меняет.": "Bevestiging van een reeds meegeteld P-signaal; verandert de gegevens niet.",
  "Факты: ликвидная часть ФНБ 3,58 трлн ₽ (01.11) → 3,48 трлн ₽ (01.12.2026); в % ВВП без изменений — 1,5%.": "Feiten: liquide deel van het NWF ₽3,58 biljoen (01.11) → ₽3,48 biljoen (01.12.2026); in % van het bbp ongewijzigd — 1,5%.",
  "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану": "Brent daalde op 23 december met 3,5% naar $90,65 nadat Trump zei dat er geen plannen waren voor een onmiddellijke aanval op Iran",
- "Brent упал на 3,5% до $90,65 после слов Трампа, что США не планируют немедленный удар по Ирану": "Brent daalde met 3,5% naar $90,65 nadat Trump zei dat de VS geen onmiddellijke aanval op Iran plannen",
- "Краткая праздничная пауза, уже учтена как сигнал Кремля P; всеобщим перемирием не считается.": "Korte feestdagenpauze, al meegenomen als Kremlin-signaal P; geldt niet als algemeen bestand.",
  "Краткое праздничное перемирие (уже учтено как сигнал P); всеобщим прекращением огня не считается.": "Kort feestdagenbestand (al meegenomen als signaal P); geldt niet als algemeen staakt-het-vuren.",
  "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.": "Brent-olie: $91 → $91 per vat (23 december — $90,65, −3,5% nadat Trump zei dat er geen plannen waren voor een onmiddellijke aanval op Iran); datum bijgewerkt.",
  "Нефть около 91 $ — без изменений в модели.": "Olie rond $91 — geen wijziging in het model.",
  "Песков пригрозил «массированным» ответом, если Киев нарушит праздничное перемирие": "Peskov dreigde met een „massaal” antwoord als Kyiv het feestdagenbestand schendt",
  "Подтверждение уже учтённого сигнала P с условием — данные не меняет.": "Bevestiging van een al meegenomen voorwaardelijk signaal P — verandert de gegevens niet.",
- "Рождественское перемирие вступило в силу (23:01 по Киеву 23.12) после почти суток массированных ударов РФ по Украине": "Het kerstbestand ging in (23:01 Kyivse tijd, 23.12) na bijna een etmaal massale Russische aanvallen op Oekraïne",
  "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными": "Het kerstbestand ging laat op 23 december in na bijna een etmaal massale Russische aanvallen; Kyiv roept op de pauzes permanent te maken",
- "Цена нефти в модели прежняя — около 91 $.": "Olieprijs in het model ongewijzigd — rond $91.",
  "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев": "Kyiv Post: Russische aanvallen op Kramatorsk en Zaporizja tijdens het kerstbestand; Moskou beschuldigt Kyiv",
  "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029": "Afgelopen 24 uur: het kerstbestand houdt grotendeels stand ondanks wederzijdse beschuldigingen van schendingen; mediaan ongewijzigd — 05.2029",
  "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта": "Zelensky: sinds het begin van het bestand geen raket- en massale droneaanvallen, maar de Oekraïense strijdkrachten registreerden meer dan 100 schendingen aan de frontlinie",
@@ -174,5 +170,7 @@
  "Минобороны РФ обвинило ВСУ в нарушениях и заявило о «строгом соблюдении» перемирия; Путин назвал нарушения незначительными": "Het Russische ministerie van Defensie beschuldigde de Oekraïense strijdkrachten van schendingen en zei het bestand „strikt na te leven”; Poetin noemde de schendingen gering",
  "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными": "Het Russische ministerie van Defensie beschuldigde Oekraïne van schending van het bestand en zei dat Rusland het „strikt naleeft”; Poetin noemde de schendingen gering",
  "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Bevestiging van het al meegerekende P-signaal — verandert de modelinvoer niet.",
- "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "De feestdagenpauze wordt grotendeels nageleefd; zij geldt niet als een algemeen staakt-het-vuren — verandert de gegevens niet."
+ "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "De feestdagenpauze wordt grotendeels nageleefd; zij geldt niet als een algemeen staakt-het-vuren — verandert de gegevens niet.",
+ "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря": "PBS: beide partijen zeggen dat het tweedaagse kerstbestand grotendeels standhoudt; het loopt af op 25 december om 23:01",
+ "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Korte feestdagenpauze, geen algemeen staakt-het-vuren — wijzigt de modelinvoer niet."
 }

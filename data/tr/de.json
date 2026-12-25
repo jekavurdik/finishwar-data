@@ -155,16 +155,12 @@
  "Подтверждение уже учтённого сигнала P; данные не меняет.": "Bestätigung eines bereits berücksichtigten P-Signals; ändert die Daten nicht.",
  "Факты: ликвидная часть ФНБ 3,58 трлн ₽ (01.11) → 3,48 трлн ₽ (01.12.2026); в % ВВП без изменений — 1,5%.": "Fakten: liquider Teil des NWF 3,58 Bio. ₽ (01.11) → 3,48 Bio. ₽ (01.12.2026); in % des BIP unverändert — 1,5 %.",
  "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану": "Brent fiel am 23. Dezember um 3,5 % auf 90,65 $, nachdem Trump erklärte, es gebe keine Pläne für einen sofortigen Angriff auf Iran",
- "Brent упал на 3,5% до $90,65 после слов Трампа, что США не планируют немедленный удар по Ирану": "Brent fiel um 3,5 % auf 90,65 $, nachdem Trump erklärte, die USA planten keinen sofortigen Angriff auf Iran",
- "Краткая праздничная пауза, уже учтена как сигнал Кремля P; всеобщим перемирием не считается.": "Kurze Feiertagspause, bereits als Kreml-Signal P berücksichtigt; gilt nicht als allgemeine Waffenruhe.",
  "Краткое праздничное перемирие (уже учтено как сигнал P); всеобщим прекращением огня не считается.": "Kurze Feiertagswaffenruhe (bereits als Signal P berücksichtigt); gilt nicht als allgemeine Feuerpause.",
  "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.": "Brent-Öl: 91 → 91 $ je Barrel (23. Dezember — 90,65 $, −3,5 % nach Trumps Aussage, es gebe keine Pläne für einen sofortigen Angriff auf Iran); Datum aktualisiert.",
  "Нефть около 91 $ — без изменений в модели.": "Öl bei rund 91 $ — keine Änderung im Modell.",
  "Песков пригрозил «массированным» ответом, если Киев нарушит праздничное перемирие": "Peskow drohte mit einer „massiven“ Antwort, falls Kyjiw die Feiertagswaffenruhe verletzt",
  "Подтверждение уже учтённого сигнала P с условием — данные не меняет.": "Bestätigung des bereits berücksichtigten bedingten Signals P — ändert die Daten nicht.",
- "Рождественское перемирие вступило в силу (23:01 по Киеву 23.12) после почти суток массированных ударов РФ по Украине": "Die Weihnachtswaffenruhe trat in Kraft (23:01 Kyjiwer Zeit, 23.12) nach fast einem Tag massiver russischer Angriffe auf die Ukraine",
  "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными": "Die Weihnachtswaffenruhe trat am späten Abend des 23. Dezember nach fast einem Tag massiver russischer Angriffe in Kraft; Kyjiw fordert, die Pausen dauerhaft zu machen",
- "Цена нефти в модели прежняя — около 91 $.": "Ölpreis im Modell unverändert — rund 91 $.",
  "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев": "Kyiv Post: Russische Angriffe auf Kramatorsk und Saporischschja während der Weihnachtswaffenruhe; Moskau beschuldigt Kiew",
  "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029": "Letzte 24 Stunden: Die Weihnachtswaffenruhe hält im Großen und Ganzen trotz gegenseitiger Vorwürfe von Verstößen; Median unverändert — 05.2029",
  "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта": "Selenskyj: Seit Beginn der Waffenruhe keine Raketen- und massiven Drohnenangriffe, doch die ukrainischen Streitkräfte verzeichneten über 100 Verstöße an der Front",
@@ -174,5 +170,7 @@
  "Минобороны РФ обвинило ВСУ в нарушениях и заявило о «строгом соблюдении» перемирия; Путин назвал нарушения незначительными": "Russlands Verteidigungsministerium warf den ukrainischen Streitkräften Verstöße vor und erklärte, die Waffenruhe „strikt einzuhalten“; Putin nannte die Verstöße geringfügig",
  "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными": "Russlands Verteidigungsministerium warf der Ukraine Verstöße gegen die Waffenruhe vor und erklärte, Russland halte sie „strikt ein“; Putin nannte die Verstöße geringfügig",
  "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Bestätigung des bereits berücksichtigten P-Signals — ändert die Modelleingaben nicht.",
- "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "Die Feiertagspause wird im Großen und Ganzen eingehalten; sie gilt nicht als umfassende Waffenruhe — ändert die Daten nicht."
+ "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "Die Feiertagspause wird im Großen und Ganzen eingehalten; sie gilt nicht als umfassende Waffenruhe — ändert die Daten nicht.",
+ "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря": "PBS: Beide Seiten sagen, die zweitägige Weihnachtswaffenruhe halte weitgehend; sie läuft am 25. Dezember um 23:01 aus",
+ "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "Kurze Feiertagspause, keine allgemeine Waffenruhe — ändert die Modelleingaben nicht."
 }

@@ -155,16 +155,12 @@
  "Подтверждение уже учтённого сигнала P; данные не меняет.": "Confirms an already counted P signal; does not change the data.",
  "Факты: ликвидная часть ФНБ 3,58 трлн ₽ (01.11) → 3,48 трлн ₽ (01.12.2026); в % ВВП без изменений — 1,5%.": "Facts: NWF liquid assets ₽3.58 trillion (01.11) → ₽3.48 trillion (01.12.2026); as % of GDP unchanged — 1.5%.",
  "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану": "Brent fell 3.5% to $90.65 on December 23 after Trump said there were no plans for an immediate strike on Iran",
- "Brent упал на 3,5% до $90,65 после слов Трампа, что США не планируют немедленный удар по Ирану": "Brent fell 3.5% to $90.65 after Trump said the US is not planning an immediate strike on Iran",
- "Краткая праздничная пауза, уже учтена как сигнал Кремля P; всеобщим перемирием не считается.": "A short holiday pause, already counted as Kremlin signal P; not considered a general ceasefire.",
  "Краткое праздничное перемирие (уже учтено как сигнал P); всеобщим прекращением огня не считается.": "A short holiday ceasefire (already counted as signal P); not considered a general ceasefire.",
  "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.": "Brent oil: $91 → $91 per barrel (December 23 — $90.65, −3.5% after Trump said there were no plans for an immediate strike on Iran); date updated.",
  "Нефть около 91 $ — без изменений в модели.": "Oil around $91 — no change in the model.",
  "Песков пригрозил «массированным» ответом, если Киев нарушит праздничное перемирие": "Peskov threatened a \"massive\" response if Kyiv violates the holiday ceasefire",
  "Подтверждение уже учтённого сигнала P с условием — данные не меняет.": "Confirmation of an already counted conditional signal P — does not change the data.",
- "Рождественское перемирие вступило в силу (23:01 по Киеву 23.12) после почти суток массированных ударов РФ по Украине": "The Christmas ceasefire took effect (23:01 Kyiv time, 23.12) after almost a day of massive Russian strikes on Ukraine",
  "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными": "The Christmas ceasefire took effect late on December 23 after almost a day of massive Russian strikes; Kyiv calls for making the pauses permanent",
- "Цена нефти в модели прежняя — около 91 $.": "Oil price in the model unchanged — around $91.",
  "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев": "Kyiv Post: Russian strikes on Kramatorsk and Zaporizhzhia during the Christmas truce; Moscow blames Kyiv",
  "За сутки: рождественское перемирие в целом держится при взаимных обвинениях в нарушениях; медиана без изменений — 05.2029": "Past 24h: the Christmas truce is broadly holding amid mutual accusations of violations; median unchanged — 05.2029",
  "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта": "Zelensky: no missile or massive drone strikes since the truce began, but Ukraine's forces recorded over 100 violations along the front line",
@@ -174,5 +170,7 @@
  "Минобороны РФ обвинило ВСУ в нарушениях и заявило о «строгом соблюдении» перемирия; Путин назвал нарушения незначительными": "Russia's Defence Ministry accused Ukraine's forces of violations and said it was \"strictly observing\" the truce; Putin called the violations minor",
  "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными": "Russia's Defence Ministry accused Ukraine of violating the truce and said Russia was \"strictly observing\" it; Putin called the violations minor",
  "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Confirms the already counted P signal — does not change the model inputs.",
- "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "The holiday pause is broadly being observed; it does not count as a comprehensive ceasefire — does not change the data."
+ "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.": "The holiday pause is broadly being observed; it does not count as a comprehensive ceasefire — does not change the data.",
+ "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря": "PBS: both sides say the two-day Christmas ceasefire is largely holding; it expires at 23:01 on 25 December",
+ "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.": "A short holiday pause, not a general ceasefire — does not change the model inputs."
 }
