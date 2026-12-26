@@ -475,9 +475,9 @@
       {
         "side": "ua",
         "date": "2026-12-26",
-        "title": "После окончания 48-часового рождественского перемирия (23:01 25.12 по Киеву) РФ возобновила ракетные и дронные удары, в т.ч. по Киеву",
-        "effect": "Праздничная пауза завершилась по графику; всеобщим перемирием не была — данные не меняет.",
-        "url": "https://www.usnews.com/news/world/articles/2026-12-25/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire"
+        "title": "После окончания перемирия РФ ударила по энергетике Киева (1 погибший, 13 раненых); атакам подверглись 10 областей",
+        "effect": "Возобновление ударов после праздничной паузы ожидалось — данные не меняет.",
+        "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
       },
       {
         "side": "ua",
@@ -580,9 +580,17 @@
     ]
   },
   "latest": {
-    "updated": "2026-12-26T07:02:00Z",
-    "summary": "За сутки: рождественское перемирие истекло по графику, РФ возобновила удары по Киеву, новых сигналов нет; медиана без изменений — 05.2029",
+    "updated": "2026-12-26T19:03:23Z",
+    "summary": "За сутки: праздничное перемирие истекло, РФ возобновила удары по Киеву и 10 областям, новых сигналов нет; медиана без изменений — 05.2029",
     "items": [
+      {
+        "time": "2026-12-26",
+        "side": "ua",
+        "title": "После перемирия РФ ударила по энергетике Киева: 1 погибший, 13 раненых; Сибига — атакам подверглись 10 областей",
+        "effect": "Возобновление ударов после праздничной паузы ожидалось; входные данные не меняет.",
+        "dir": "flat",
+        "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+      },
       {
         "time": "2026-12-25T22:01Z",
         "side": "ua",
@@ -590,30 +598,6 @@
         "effect": "Праздничная пауза завершилась по графику; всеобщим перемирием не была — входные данные не меняет.",
         "dir": "flat",
         "url": "https://www.usnews.com/news/world/articles/2026-12-25/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire"
-      },
-      {
-        "time": "2026-12-25",
-        "side": "ua",
-        "title": "Генштаб ВСУ: за сутки перемирия 101 атака РФ на позиции ВСУ; дальних ракетных и дронных ударов во время паузы не было",
-        "effect": "Локальные нарушения праздничной паузы; данные не меняет.",
-        "dir": "flat",
-        "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
-      },
-      {
-        "time": "2026-12-25",
-        "side": "ru",
-        "title": "Минобороны РФ: 3210 нарушений перемирия со стороны ВСУ за сутки; Песков заявил, что перемирие соблюдается",
-        "effect": "Подтверждение уже учтённого сигнала P; данные не меняет.",
-        "dir": "flat",
-        "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
-      },
-      {
-        "time": "2026-12-25",
-        "side": "an",
-        "title": "ABC/AP: удар РФ убил двоих, стороны обвиняют друг друга в нарушениях; следующая пауза — 31.12–02.01",
-        "effect": "Краткие праздничные паузы уже учтены; входные данные не меняет.",
-        "dir": "flat",
-        "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234"
       }
     ]
   }
