@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-25",
+  "asof": "2026-12-26",
   "war_start": "2022-02-24",
   "talks_active": true,
   "ceasefire": {
@@ -20,7 +20,7 @@
   },
   "oil": {
     "brent_usd": 91,
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "ukraine": {
     "coverage_low": 0.78,
@@ -308,9 +308,9 @@
     {
       "group": "Нефть",
       "label": "Brent",
-      "value": "~$85 (11 декабря 2026)",
-      "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
-      "src": "EnergyNow"
+      "value": "~$91 (24 декабря 2026)",
+      "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain",
+      "src": "Khaleej Times / Reuters"
     },
     {
       "group": "Украина",
@@ -363,6 +363,11 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-26",
+      "text": "Нефть Brent: 91 → 91 $ за баррель (24 декабря — $90,53 днём); обновлена дата.",
+      "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain"
+    },
     {
       "date": "2026-12-24",
       "text": "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.",
@@ -465,8 +470,22 @@
     }
   ],
   "news": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "items": [
+      {
+        "side": "ua",
+        "date": "2026-12-26",
+        "title": "После окончания 48-часового рождественского перемирия (23:01 25.12 по Киеву) РФ возобновила ракетные и дронные удары, в т.ч. по Киеву",
+        "effect": "Праздничная пауза завершилась по графику; всеобщим перемирием не была — данные не меняет.",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-25/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire"
+      },
+      {
+        "side": "ua",
+        "date": "2026-12-25",
+        "title": "Генштаб ВСУ: за сутки перемирия РФ 101 раз атаковала позиции ВСУ; дальних ударов во время паузы не было",
+        "effect": "Локальные нарушения праздничной паузы — входные данные модели не меняет.",
+        "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
+      },
       {
         "side": "ua",
         "date": "2026-12-24",
@@ -475,18 +494,18 @@
         "url": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect"
       },
       {
-        "side": "ua",
-        "date": "2026-12-24",
-        "title": "Рождественское перемирие вступило в силу поздно вечером 23 декабря после почти суток массированных ударов РФ; Киев призывает сделать паузы постоянными",
-        "effect": "Краткое праздничное перемирие (уже учтено как сигнал P); всеобщим прекращением огня не считается.",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks"
+        "side": "ru",
+        "date": "2026-12-25",
+        "title": "Минобороны РФ заявило о 3210 нарушениях перемирия ВСУ за сутки; Песков: перемирие соблюдается",
+        "effect": "Подтверждение уже учтённого сигнала P — данные не меняет.",
+        "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
       },
       {
-        "side": "ua",
-        "date": "2026-12-23",
-        "title": "Массированный удар РФ накануне рождественского перемирия: не менее 17–19 погибших; по словам Зеленского, целью была и плотина Киевской ГЭС",
-        "effect": "Боевые действия до начала перемирия; входные данные модели не меняет.",
-        "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+        "side": "ru",
+        "date": "2026-12-24",
+        "title": "Песков: согласованы только три перемирия, продление до православного Рождества не обсуждалось; Путин: других просьб не поступало",
+        "effect": "Отказ объединять паузы, но график перемирий сохранён — нового сигнала нет.",
+        "url": "https://meduza.io/en/news/2026/12/24/putin-says-christmas-ceasefire-with-ukraine-is-generally-holding-and-denies-receiving-proposal-to-combine-three-short-holiday-truces-into-one"
       },
       {
         "side": "ru",
@@ -494,20 +513,6 @@
         "title": "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными",
         "effect": "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.",
         "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
-      },
-      {
-        "side": "ru",
-        "date": "2026-12-23",
-        "title": "Песков пригрозил «массированным» ответом, если Киев нарушит праздничное перемирие",
-        "effect": "Подтверждение уже учтённого сигнала P с условием — данные не меняет.",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks"
-      },
-      {
-        "side": "ru",
-        "date": "2026-12-23",
-        "title": "Кремль: договорённость о праздничном перемирии остаётся в силе; Москва называет целью ударов ВПК Украины",
-        "effect": "Подтверждение уже учтённого сигнала P — данные не меняет.",
-        "url": "https://www.rte.ie/news/ukraine/2026/1223/1603864-ukraine-russia-world/"
       },
       {
         "side": "us",
@@ -553,6 +558,13 @@
       },
       {
         "side": "an",
+        "date": "2026-12-24",
+        "title": "Brent 24 декабря около $90,5 после падения более чем на 3% накануне на фоне слов Трампа об Иране",
+        "effect": "Нефть около 91 $ — без изменений в модели.",
+        "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain"
+      },
+      {
+        "side": "an",
         "date": "2026-12-23",
         "title": "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану",
         "effect": "Нефть около 91 $ — без изменений в модели.",
@@ -564,51 +576,44 @@
         "title": "Brent 21 декабря закрылся на $90,61 — четвёртый день роста на фоне атак на танкеры у Омана",
         "effect": "Нефть 86 → 91 $: доходы бюджета РФ выше — прогноз чуть отдаляется.",
         "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
-      },
-      {
-        "side": "an",
-        "date": "2026-12-19",
-        "title": "ISW: подтверждённый прирост территории РФ в 2026 году — около 106 км² против заявленных Минобороны РФ 8350 км²",
-        "effect": "Подтверждает отсутствие успехов РФ на фронте в 2026 году (уже учтено в front_months).",
-        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026"
       }
     ]
   },
   "latest": {
-    "updated": "2026-12-25T19:02:00Z",
-    "summary": "За сутки: рождественское перемирие держится до вечера 25.12, новых решений и сигналов нет; медиана без изменений — 05.2029",
+    "updated": "2026-12-26T07:02:00Z",
+    "summary": "За сутки: рождественское перемирие истекло по графику, РФ возобновила удары по Киеву, новых сигналов нет; медиана без изменений — 05.2029",
     "items": [
       {
-        "time": "2026-12-24",
-        "side": "an",
-        "title": "PBS: обе стороны говорят, что двухдневное рождественское перемирие в целом держится; срок истекает в 23:01 25 декабря",
-        "effect": "Краткая праздничная пауза, не всеобщее перемирие — входные данные модели не меняет.",
-        "dir": "flat",
-        "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
-      },
-      {
-        "time": "2026-12-24",
+        "time": "2026-12-25T22:01Z",
         "side": "ua",
-        "title": "Зеленский: с начала перемирия ракетных и массированных дронных ударов нет, но ВСУ насчитали более 100 нарушений (FPV, артиллерия)",
-        "effect": "Краткая праздничная пауза в целом держится; всеобщим перемирием не считается.",
+        "title": "Рождественское перемирие истекло в 23:01 по Киеву 25.12; вскоре РФ нанесла ракетный удар по Киеву и возобновила дальние атаки",
+        "effect": "Праздничная пауза завершилась по графику; всеобщим перемирием не была — входные данные не меняет.",
         "dir": "flat",
-        "url": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect"
+        "url": "https://www.usnews.com/news/world/articles/2026-12-25/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire"
       },
       {
-        "time": "2026-12-24",
+        "time": "2026-12-25",
+        "side": "ua",
+        "title": "Генштаб ВСУ: за сутки перемирия 101 атака РФ на позиции ВСУ; дальних ракетных и дронных ударов во время паузы не было",
+        "effect": "Локальные нарушения праздничной паузы; данные не меняет.",
+        "dir": "flat",
+        "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
+      },
+      {
+        "time": "2026-12-25",
         "side": "ru",
-        "title": "Минобороны РФ обвинило ВСУ в нарушениях и заявило о «строгом соблюдении» перемирия; Путин назвал нарушения незначительными",
+        "title": "Минобороны РФ: 3210 нарушений перемирия со стороны ВСУ за сутки; Песков заявил, что перемирие соблюдается",
         "effect": "Подтверждение уже учтённого сигнала P; данные не меняет.",
         "dir": "flat",
-        "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
       },
       {
-        "time": "2026-12-24",
-        "side": "ua",
-        "title": "Kyiv Post: удары РФ по Краматорску и Запорожью во время рождественского перемирия; Москва обвиняет Киев",
-        "effect": "Локальные нарушения паузы; входные данные модели не меняет.",
+        "time": "2026-12-25",
+        "side": "an",
+        "title": "ABC/AP: удар РФ убил двоих, стороны обвиняют друг друга в нарушениях; следующая пауза — 31.12–02.01",
+        "effect": "Краткие праздничные паузы уже учтены; входные данные не меняет.",
         "dir": "flat",
-        "url": "https://kyivpost.com/post/93854"
+        "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234"
       }
     ]
   }
