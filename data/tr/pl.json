@@ -162,11 +162,9 @@
  "Нефть Brent: 91 → 91 $ за баррель (24 декабря — $90,53 днём); обновлена дата.": "Ropa Brent: 91 → 91 $ za baryłkę (24 grudnia — $90,53 w ciągu dnia); zaktualizowano datę.",
  "Отказ объединять паузы, но график перемирий сохранён — нового сигнала нет.": "Odmowa połączenia przerw, ale harmonogram rozejmów utrzymany — brak nowego sygnału.",
  "Песков: согласованы только три перемирия, продление до православного Рождества не обсуждалось; Путин: других просьб не поступало": "Pieskow: uzgodniono tylko trzy rozejmy, przedłużenia do prawosławnego Bożego Narodzenia nie omawiano; Putin: innych próśb nie było",
- "Праздничная пауза завершилась по графику; всеобщим перемирием не была — входные данные не меняет.": "Przerwa świąteczna zakończyła się zgodnie z planem; nie była ogólnym rozejmem — nie zmienia danych wejściowych.",
- "Рождественское перемирие истекло в 23:01 по Киеву 25.12; вскоре РФ нанесла ракетный удар по Киеву и возобновила дальние атаки": "Rozejm bożonarodzeniowy wygasł o 23:01 czasu kijowskiego 25.12; wkrótce Rosja przeprowadziła atak rakietowy na Kijów i wznowiła dalekie ataki",
  "Возобновление ударов после праздничной паузы ожидалось — данные не меняет.": "Wznowienie ataków po świątecznej przerwie było oczekiwane — nie zmienia danych.",
  "Возобновление ударов после праздничной паузы ожидалось; входные данные не меняет.": "Wznowienie ataków po świątecznej przerwie było oczekiwane; nie zmienia danych wejściowych.",
- "За сутки: праздничное перемирие истекло, РФ возобновила удары по Киеву и 10 областям, новых сигналов нет; медиана без изменений — 05.2029": "W ciągu doby: świąteczny rozejm wygasł, Rosja wznowiła ataki na Kijów i 10 obwodów, brak nowych sygnałów; mediana bez zmian — 05.2029",
  "После окончания перемирия РФ ударила по энергетике Киева (1 погибший, 13 раненых); атакам подверглись 10 областей": "Po zakończeniu rozejmu Rosja uderzyła w energetykę Kijowa (1 zabity, 13 rannych); zaatakowano 10 obwodów",
- "После перемирия РФ ударила по энергетике Киева: 1 погибший, 13 раненых; Сибига — атакам подверглись 10 областей": "Po rozejmie Rosja uderzyła w energetykę Kijowa: 1 zabity, 13 rannych; Sybiha — zaatakowano 10 obwodów"
+ "После перемирия РФ ударила по энергетике Киева: 1 погибший, 13 раненых; Сибига — атакам подверглись 10 областей": "Po rozejmie Rosja uderzyła w energetykę Kijowa: 1 zabity, 13 rannych; Sybiha — zaatakowano 10 obwodów",
+ "За сутки: после окончания рождественского перемирия РФ возобновила удары, новых сигналов и решений нет; медиана без изменений — 05.2029": "W ciągu doby: po zakończeniu bożonarodzeniowego rozejmu Rosja wznowiła ataki, brak nowych sygnałów i decyzji; mediana bez zmian — 05.2029"
 }

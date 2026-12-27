@@ -162,11 +162,9 @@
  "Нефть Brent: 91 → 91 $ за баррель (24 декабря — $90,53 днём); обновлена дата.": "Brent oil: 91 → 91 $ per barrel (24 December — $90.53 intraday); date updated.",
  "Отказ объединять паузы, но график перемирий сохранён — нового сигнала нет.": "Refusal to merge the pauses, but the truce schedule is kept — no new signal.",
  "Песков: согласованы только три перемирия, продление до православного Рождества не обсуждалось; Путин: других просьб не поступало": "Peskov: only three truces agreed, extension to Orthodox Christmas not discussed; Putin: no other requests received",
- "Праздничная пауза завершилась по графику; всеобщим перемирием не была — входные данные не меняет.": "The holiday pause ended on schedule; it was not a general ceasefire — does not change the inputs.",
- "Рождественское перемирие истекло в 23:01 по Киеву 25.12; вскоре РФ нанесла ракетный удар по Киеву и возобновила дальние атаки": "Christmas truce expired at 23:01 Kyiv time on 25.12; soon after, Russia launched a missile strike on Kyiv and resumed long-range attacks",
  "Возобновление ударов после праздничной паузы ожидалось — данные не меняет.": "The resumption of strikes after the holiday pause was expected — does not change the data.",
  "Возобновление ударов после праздничной паузы ожидалось; входные данные не меняет.": "The resumption of strikes after the holiday pause was expected; does not change the inputs.",
- "За сутки: праздничное перемирие истекло, РФ возобновила удары по Киеву и 10 областям, новых сигналов нет; медиана без изменений — 05.2029": "Past 24 hours: the holiday truce expired, Russia resumed strikes on Kyiv and 10 regions, no new signals; median unchanged — 05.2029",
  "После окончания перемирия РФ ударила по энергетике Киева (1 погибший, 13 раненых); атакам подверглись 10 областей": "After the truce ended, Russia struck Kyiv's energy infrastructure (1 killed, 13 injured); 10 regions came under attack",
- "После перемирия РФ ударила по энергетике Киева: 1 погибший, 13 раненых; Сибига — атакам подверглись 10 областей": "After the truce, Russia struck Kyiv's energy infrastructure: 1 killed, 13 injured; Sybiha says 10 regions were attacked"
+ "После перемирия РФ ударила по энергетике Киева: 1 погибший, 13 раненых; Сибига — атакам подверглись 10 областей": "After the truce, Russia struck Kyiv's energy infrastructure: 1 killed, 13 injured; Sybiha says 10 regions were attacked",
+ "За сутки: после окончания рождественского перемирия РФ возобновила удары, новых сигналов и решений нет; медиана без изменений — 05.2029": "Past 24 hours: after the Christmas ceasefire ended, Russia resumed strikes; no new signals or decisions; median unchanged — 05.2029"
 }
