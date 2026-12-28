@@ -163,8 +163,6 @@
  "Отказ объединять паузы, но график перемирий сохранён — нового сигнала нет.": "Odmowa połączenia przerw, ale harmonogram rozejmów utrzymany — brak nowego sygnału.",
  "Песков: согласованы только три перемирия, продление до православного Рождества не обсуждалось; Путин: других просьб не поступало": "Pieskow: uzgodniono tylko trzy rozejmy, przedłużenia do prawosławnego Bożego Narodzenia nie omawiano; Putin: innych próśb nie było",
  "Возобновление ударов после праздничной паузы ожидалось — данные не меняет.": "Wznowienie ataków po świątecznej przerwie było oczekiwane — nie zmienia danych.",
- "Возобновление ударов после праздничной паузы ожидалось; входные данные не меняет.": "Wznowienie ataków po świątecznej przerwie było oczekiwane; nie zmienia danych wejściowych.",
  "После окончания перемирия РФ ударила по энергетике Киева (1 погибший, 13 раненых); атакам подверглись 10 областей": "Po zakończeniu rozejmu Rosja uderzyła w energetykę Kijowa (1 zabity, 13 rannych); zaatakowano 10 obwodów",
- "После перемирия РФ ударила по энергетике Киева: 1 погибший, 13 раненых; Сибига — атакам подверглись 10 областей": "Po rozejmie Rosja uderzyła w energetykę Kijowa: 1 zabity, 13 rannych; Sybiha — zaatakowano 10 obwodów",
- "За сутки: после окончания рождественского перемирия РФ возобновила удары, новых сигналов и решений нет; медиана без изменений — 05.2029": "W ciągu doby: po zakończeniu bożonarodzeniowego rozejmu Rosja wznowiła ataki, brak nowych sygnałów i decyzji; mediana bez zmian — 05.2029"
+ "За сутки значимых новых событий и сигналов не было, входные данные прежние; медиана без изменений — 05.2029": "W ciągu doby nie było istotnych nowych wydarzeń ani sygnałów, dane wejściowe bez zmian; mediana bez zmian — 05.2029"
 }

@@ -163,8 +163,6 @@
  "Отказ объединять паузы, но график перемирий сохранён — нового сигнала нет.": "Refus de fusionner les pauses, mais le calendrier des trêves est maintenu — pas de nouveau signal.",
  "Песков: согласованы только три перемирия, продление до православного Рождества не обсуждалось; Путин: других просьб не поступало": "Peskov : seules trois trêves ont été convenues, une prolongation jusqu'au Noël orthodoxe n'a pas été discutée ; Poutine : aucune autre demande reçue",
  "Возобновление ударов после праздничной паузы ожидалось — данные не меняет.": "La reprise des frappes après la trêve des fêtes était attendue — ne modifie pas les données.",
- "Возобновление ударов после праздничной паузы ожидалось; входные данные не меняет.": "La reprise des frappes après la trêve des fêtes était attendue ; ne modifie pas les données d'entrée.",
  "После окончания перемирия РФ ударила по энергетике Киева (1 погибший, 13 раненых); атакам подверглись 10 областей": "Après la fin de la trêve, la Russie a frappé l'énergie de Kyiv (1 mort, 13 blessés) ; 10 régions ont été attaquées",
- "После перемирия РФ ударила по энергетике Киева: 1 погибший, 13 раненых; Сибига — атакам подверглись 10 областей": "Après la trêve, la Russie a frappé l'énergie de Kyiv : 1 mort, 13 blessés ; Sybiha — 10 régions attaquées",
- "За сутки: после окончания рождественского перемирия РФ возобновила удары, новых сигналов и решений нет; медиана без изменений — 05.2029": "Dernières 24 heures : après la fin de la trêve de Noël, la Russie a repris ses frappes, aucun nouveau signal ni décision ; médiane inchangée — 05.2029"
+ "За сутки значимых новых событий и сигналов не было, входные данные прежние; медиана без изменений — 05.2029": "Aucun nouvel événement ni signal significatif en 24 heures, données d'entrée inchangées ; médiane inchangée — 05.2029"
 }
