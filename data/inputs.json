@@ -20,7 +20,7 @@
   },
   "oil": {
     "brent_usd": 91,
-    "date": "2026-12-24"
+    "date": "2026-12-28"
   },
   "ukraine": {
     "coverage_low": 0.78,
@@ -364,6 +364,11 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-28",
+      "text": "Нефть Brent: 91 → 91 $ за баррель (28 декабря — около $90,7–91,1); обновлена дата.",
+      "url": "https://www.zeebiz.com/markets/commodities/news-crude-oil-prices-today-brent-near-91-wti-around-81-amid-us-iran-tensions-what-is-driving-prices-407728"
+    },
+    {
       "date": "2026-12-26",
       "text": "Нефть Brent: 91 → 91 $ за баррель (24 декабря — $90,53 днём); обновлена дата.",
       "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain"
@@ -474,6 +479,13 @@
     "items": [
       {
         "side": "ua",
+        "date": "2026-12-28",
+        "title": "Зеленский: РФ готовит удар примерно 70 ракетами по энергетике и водоснабжению; поручил связаться с США и Европой",
+        "effect": "Предупреждение об ударах, а не изменение позиций по перемирию — данные не меняет.",
+        "url": "https://lb.ua/news/2026/12/28/791502_zelenskiy_pislya_rozmovi_stubbom.html"
+      },
+      {
+        "side": "ua",
         "date": "2026-12-26",
         "title": "После окончания перемирия РФ ударила по энергетике Киева (1 погибший, 13 раненых); атакам подверглись 10 областей",
         "effect": "Возобновление ударов после праздничной паузы ожидалось — данные не меняет.",
@@ -485,13 +497,6 @@
         "title": "Генштаб ВСУ: за сутки перемирия РФ 101 раз атаковала позиции ВСУ; дальних ударов во время паузы не было",
         "effect": "Локальные нарушения праздничной паузы — входные данные модели не меняет.",
         "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
-      },
-      {
-        "side": "ua",
-        "date": "2026-12-24",
-        "title": "Зеленский: с начала перемирия нет ракетных и массированных дронных ударов, но ВСУ зафиксировали более 100 нарушений на линии фронта",
-        "effect": "Праздничная пауза в целом соблюдается; всеобщим перемирием не считается — данные не меняет.",
-        "url": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect"
       },
       {
         "side": "ru",
@@ -558,6 +563,13 @@
       },
       {
         "side": "an",
+        "date": "2026-12-28",
+        "title": "Brent 28 декабря около $90,7–91 — почти без изменений: надежды на переговоры США–Иран против атак на танкеры",
+        "effect": "Обновлена дата цены нефти; значение 91 $ прежнее.",
+        "url": "https://www.zeebiz.com/markets/commodities/news-crude-oil-prices-today-brent-near-91-wti-around-81-amid-us-iran-tensions-what-is-driving-prices-407728"
+      },
+      {
+        "side": "an",
         "date": "2026-12-24",
         "title": "Brent 24 декабря около $90,5 после падения более чем на 3% накануне на фоне слов Трампа об Иране",
         "effect": "Нефть около 91 $ — без изменений в модели.",
@@ -569,19 +581,29 @@
         "title": "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану",
         "effect": "Нефть около 91 $ — без изменений в модели.",
         "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
-      },
-      {
-        "side": "an",
-        "date": "2026-12-21",
-        "title": "Brent 21 декабря закрылся на $90,61 — четвёртый день роста на фоне атак на танкеры у Омана",
-        "effect": "Нефть 86 → 91 $: доходы бюджета РФ выше — прогноз чуть отдаляется.",
-        "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
       }
     ]
   },
   "latest": {
-    "updated": "2026-12-28T07:02:58Z",
-    "summary": "За сутки значимых новых событий и сигналов не было, входные данные прежние; медиана без изменений — 05.2029",
-    "items": []
+    "updated": "2026-12-28T19:02:00Z",
+    "summary": "За сутки: Зеленский предупредил о подготовке удара ~70 ракетами, Brent около $91; входные данные прежние, медиана без изменений — 05.2029",
+    "items": [
+      {
+        "time": "2026-12-28",
+        "side": "ua",
+        "title": "Зеленский: РФ готовит удар примерно 70 ракетами по энергетике и водоснабжению; поручил связаться с США и Европой",
+        "effect": "Позиции сторон по перемирию не меняет — входные данные прежние.",
+        "dir": "flat",
+        "url": "https://lb.ua/news/2026/12/28/791502_zelenskiy_pislya_rozmovi_stubbom.html"
+      },
+      {
+        "time": "2026-12-28T05:10Z",
+        "side": "an",
+        "title": "Brent около $90,7 за баррель (−0,1%): рынок ждёт переговоров США–Иран, атаки на танкеры сдерживают снижение",
+        "effect": "Цена нефти прежняя (91 $) — фактор бюджета РФ без изменений.",
+        "dir": "flat",
+        "url": "https://www.zeebiz.com/markets/commodities/news-crude-oil-prices-today-brent-near-91-wti-around-81-amid-us-iran-tensions-what-is-driving-prices-407728"
+      }
+    ]
   }
 }
