@@ -106,7 +106,6 @@
  "Нефть Brent: 90 → 92 $ за баррель (1 декабря: рост на фоне атак на танкеры в Ормузском проливе).": "Brent: 90 → 92 $ por barril (1 de diciembre: subida tras ataques a petroleros en el estrecho de Ormuz).",
  "Polymarket: перемирие до 31.12.2027 — 44% → 40%, до 31.03.2027 — 17,5% → 16%, до 31.12.2026 — 9,5% → 4,2%.": "Polymarket: alto el fuego antes del 31.12.2027 — 44% → 40%, antes del 31.03.2027 — 17,5% → 16%, antes del 31.12.2026 — 9,5% → 4,2%.",
  "Нефть Brent: 92 → 95 $ за баррель (2 декабря: подрывы танкеров на минах у Ормузского пролива).": "Brent: 92 → 95 $ por barril (2 de diciembre: petroleros chocaron con minas cerca del estrecho de Ormuz).",
- "Посредничество США продолжается — курс США в модели прежний (65%).": "La mediación de EE. UU. continúa — política de EE. UU. en el modelo sin cambios (65%).",
  "Polymarket: перемирие до 31.12.2027 — 40% → 39%, до 31.03.2027 — 16% → 14%, до 31.12.2026 — 4,2% → 2,8%.": "Polymarket: alto el fuego antes del 31.12.2027 — 40% → 39%, antes del 31.03.2027 — 16% → 14%, antes del 31.12.2026 — 4,2% → 2,8%.",
  "МИД РФ (Захарова): отказ от перемирия на Чёрном море — «никакого перемирия не будет»": "Ministerio de Exteriores ruso (Zajárova): rechazo de un alto el fuego en el mar Negro — «no habrá ningún alto el fuego»",
  "Месяц «успешен» для РФ, если чистый прирост территории больше 150 км². 2025: в среднем 442 км² в месяц; 2026: 117 км² за январь–октябрь (ISW), ноябрь — менее 20 км² (AFP по данным ISW).": "Un mes es «exitoso» para Rusia si su ganancia territorial neta supera los 150 km². 2025: 442 km² al mes de media; 2026: 117 km² en enero–octubre (ISW), noviembre — menos de 20 km² (AFP con datos del ISW).",
@@ -123,7 +122,6 @@
  "Нефть Brent: 91 → 90 $ за баррель (9 декабря — $89,70, рост запасов нефти в США).": "Petróleo Brent: 91 → 90 $ por barril (9 de diciembre — 89,70 $, aumento de las reservas de crudo en EE. UU.).",
  "Путин предложил перемирия 31.12–02.01 и 06–08.01 и обмен 1702 на 1702 (Ушаков, 11.12)": "Putin propuso treguas el 31.12–02.01 y el 06–08.01 y un canje de 1702 por 1702 (Ushakov, 11.12)",
  "Сигнал Кремля P (декабрь 2026): Путин в разговоре с Трампом 11.12 предложил праздничные перемирия 31.12–02.01 и 06–08.01 и обмен пленными 1702 на 1702 (по Ушакову).": "Señal del Kremlin P (diciembre de 2026): en una llamada con Trump el 11.12 Putin propuso treguas festivas el 31.12–02.01 y el 06–08.01 y un canje de prisioneros de 1702 por 1702 (según Ushakov).",
- "Трамп: Путин согласился на праздничные перемирия и обмен 3404 пленными; Axios — разговор с Зеленским был напряжённым": "Trump: Putin aceptó treguas festivas y un canje de 3404 prisioneros; Axios — la llamada con Zelenski fue tensa",
  "Краткое праздничное перемирие; данные Кремля и Минобороны РФ о 24–26.12 расходятся — входные данные не меняет.": "Breve alto el fuego festivo; los datos del Kremlin y del Ministerio de Defensa ruso sobre el 24–26.12 difieren — no cambia los datos del modelo.",
  "Нефть Brent: 90 → 85 $ за баррель (11 декабря — $84,77, минимум с августа на надеждах на деэскалацию с Ираном).": "Petróleo Brent: 90 → 85 $ por barril (11 de diciembre — 84,77 $, mínimo desde agosto por esperanzas de desescalada con Irán).",
  "Трамп на открытии G20: Путин согласился на «полное перемирие» 24–26 декабря в дополнение к новогоднему и рождественскому": "Trump en la apertura del G20: Putin aceptó un «alto el fuego total» del 24 al 26 de diciembre, además de los de Año Nuevo y Navidad",
@@ -164,7 +162,9 @@
  "Зеленский: РФ готовит удар примерно 70 ракетами по энергетике и водоснабжению; поручил связаться с США и Европой": "Zelenski: Rusia prepara un ataque con unos 70 misiles contra la energía y el suministro de agua; ordenó contactar con EE. UU. y Europa",
  "Нефть Brent: 91 → 91 $ за баррель (28 декабря — около $90,7–91,1); обновлена дата.": "Petróleo Brent: 91 → 91 $ por barril (28 de diciembre — en torno a $90,7–91,1); fecha actualizada.",
  "Обновлена дата цены нефти; значение 91 $ прежнее.": "Fecha del precio del petróleo actualizada; valor de 91 $ sin cambios.",
- "Позиции сторон по перемирию не меняет — входные данные прежние.": "No cambia las posiciones de las partes sobre un alto el fuego — datos de entrada sin cambios.",
  "Предупреждение об ударах, а не изменение позиций по перемирию — данные не меняет.": "Una advertencia de ataques, no un cambio de posiciones sobre un alto el fuego — no cambia los datos.",
- "За сутки: новых решений по перемирию нет, следующая праздничная пауза — 31.12–02.01; входные данные прежние, медиана без изменений — 05.2029": "Últimas 24 horas: sin nuevas decisiones sobre el alto el fuego, próxima pausa festiva — 31.12–02.01; datos de entrada sin cambios, mediana sin cambios — 05.2029"
+ "За сутки: подтверждённых новых решений нет, новогодняя пауза 31.12–02.01 в силе; медиана без изменений — 05.2029": "Últimas 24 h: sin nuevas decisiones confirmadas, la pausa de Año Nuevo 31.12–02.01 sigue vigente; mediana sin cambios — 05.2029",
+ "Праздничная пауза уже учтена; входные данные модели не меняет.": "La pausa festiva ya está incorporada; no cambia los datos de entrada del modelo.",
+ "Трамп ожидает, что Россия и Украина будут соблюдать новогоднее перемирие с 00:01 мск 31 декабря": "Trump espera que Rusia y Ucrania respeten la tregua de Año Nuevo desde las 00:01 hora de Moscú del 31 de diciembre",
+ "Уже учтённая праздничная пауза; курс посредничества США прежний (65%).": "Pausa festiva ya incorporada; la línea de mediación de EE. UU. no cambia (65 %)."
 }
