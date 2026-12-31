@@ -146,8 +146,6 @@
  "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану": "Brent spadł 23 grudnia o 3,5% do 90,65 USD po słowach Trumpa o braku planów natychmiastowego ataku na Iran",
  "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.": "Ropa Brent: 91 → 91 USD za baryłkę (23 grudnia — 90,65 USD, −3,5% po słowach Trumpa o braku planów natychmiastowego ataku na Iran); zaktualizowano datę.",
  "Нефть около 91 $ — без изменений в модели.": "Ropa około 91 USD — bez zmian w modelu.",
- "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными": "Ministerstwo Obrony Rosji oskarżyło Ukrainę o naruszanie rozejmu i oświadczyło, że Rosja „ściśle go przestrzega”; Putin nazwał naruszenia nieistotnymi",
- "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Potwierdzenie już uwzględnionego sygnału P — nie zmienia danych wejściowych modelu.",
  "Brent 24 декабря около $90,5 после падения более чем на 3% накануне на фоне слов Трампа об Иране": "Brent 24 grudnia ok. $90,5 po spadku o ponad 3% dzień wcześniej na tle słów Trumpa o Iranie",
  "~$91 (24 декабря 2026)": "~$91 (24 grudnia 2026)",
  "Генштаб ВСУ: за сутки перемирия РФ 101 раз атаковала позиции ВСУ; дальних ударов во время паузы не было": "Sztab Generalny SZU: w ciągu doby rozejmu Rosja 101 razy zaatakowała pozycje SZU; podczas przerwy nie było dalekich uderzeń",
@@ -163,8 +161,12 @@
  "Нефть Brent: 91 → 91 $ за баррель (28 декабря — около $90,7–91,1); обновлена дата.": "Ropa Brent: 91 → 91 $ za baryłkę (28 grudnia — około $90,7–91,1); zaktualizowano datę.",
  "Обновлена дата цены нефти; значение 91 $ прежнее.": "Zaktualizowano datę ceny ropy; wartość 91 $ bez zmian.",
  "Предупреждение об ударах, а не изменение позиций по перемирию — данные не меняет.": "Ostrzeżenie przed uderzeniami, a nie zmiana stanowisk w sprawie rozejmu — nie zmienia danych.",
- "Праздничная пауза уже учтена; входные данные модели не меняет.": "Przerwa świąteczna jest już uwzględniona; nie zmienia danych wejściowych modelu.",
  "Трамп ожидает, что Россия и Украина будут соблюдать новогоднее перемирие с 00:01 мск 31 декабря": "Trump oczekuje, że Rosja i Ukraina będą przestrzegać noworocznego rozejmu od 00:01 czasu moskiewskiego 31 grudnia",
  "Уже учтённая праздничная пауза; курс посредничества США прежний (65%).": "Przerwa świąteczna już uwzględniona; kurs mediacji USA bez zmian (65%).",
- "За сутки: подтверждённых новых решений нет, новогодняя пауза с 31.12 в силе; медиана без изменений — 05.2029": "W ciągu doby: brak potwierdzonych nowych decyzji, noworoczna przerwa od 31.12 obowiązuje; mediana bez zmian — 05.2029"
+ "Вступило в силу объявленное Россией новогоднее перемирие: с 00:01 мск 31.12 до 00:01 мск 02.01": "Weszło w życie ogłoszone przez Rosję noworoczne zawieszenie broni: od 00:01 czasu moskiewskiego 31.12 do 00:01 czasu moskiewskiego 02.01",
+ "Гуманитарный шаг в рамках уже учтённых переговоров — входные данные модели не меняет.": "Krok humanitarny w ramach już uwzględnionych negocjacji — nie zmienia danych wejściowych modelu.",
+ "За сутки: началось новогоднее перемирие (31.12–02.01), идёт обмен пленными 700 на 700; медиана без изменений — 05.2029": "W ciągu doby: rozpoczęło się noworoczne zawieszenie broni (31.12–02.01), trwa wymiana jeńców 700 za 700; mediana bez zmian — 05.2029",
+ "Краткая праздничная пауза уже учтена; всеобщим перемирием не считается — данные не меняет.": "Krótka świąteczna przerwa jest już uwzględniona; nie jest uznawana za powszechne zawieszenie broni — dane bez zmian.",
+ "Мединский: Россия и Украина 30–31 декабря проводят обмен пленными «700 на 700» по договорённостям в Абу-Даби": "Miedinski: Rosja i Ukraina przeprowadzają 30–31 grudnia wymianę jeńców „700 za 700” zgodnie z ustaleniami z Abu Zabi",
+ "Мединский: обмен пленными «700 на 700» проходит 30–31 декабря по договорённостям в Абу-Даби": "Miedinski: wymiana jeńców „700 za 700” odbywa się 30–31 grudnia zgodnie z ustaleniami z Abu Zabi"
 }

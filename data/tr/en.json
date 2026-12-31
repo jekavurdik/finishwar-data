@@ -146,8 +146,6 @@
  "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану": "Brent fell 3.5% to $90.65 on December 23 after Trump said there were no plans for an immediate strike on Iran",
  "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.": "Brent oil: $91 → $91 per barrel (December 23 — $90.65, −3.5% after Trump said there were no plans for an immediate strike on Iran); date updated.",
  "Нефть около 91 $ — без изменений в модели.": "Oil around $91 — no change in the model.",
- "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными": "Russia's Defence Ministry accused Ukraine of violating the truce and said Russia was \"strictly observing\" it; Putin called the violations minor",
- "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Confirms the already counted P signal — does not change the model inputs.",
  "Brent 24 декабря около $90,5 после падения более чем на 3% накануне на фоне слов Трампа об Иране": "Brent around $90.5 on 24 December after falling more than 3% the day before on Trump's remarks about Iran",
  "~$91 (24 декабря 2026)": "~$91 (24 December 2026)",
  "Генштаб ВСУ: за сутки перемирия РФ 101 раз атаковала позиции ВСУ; дальних ударов во время паузы не было": "Ukraine's General Staff: Russia attacked Ukrainian positions 101 times during one day of the truce; no long-range strikes during the pause",
@@ -163,8 +161,12 @@
  "Нефть Brent: 91 → 91 $ за баррель (28 декабря — около $90,7–91,1); обновлена дата.": "Brent oil: 91 → 91 $ per barrel (28 December — around $90.7–91.1); date updated.",
  "Обновлена дата цены нефти; значение 91 $ прежнее.": "Oil price date updated; value of 91 $ unchanged.",
  "Предупреждение об ударах, а не изменение позиций по перемирию — данные не меняет.": "A warning of strikes, not a change in positions on a ceasefire — does not change the data.",
- "Праздничная пауза уже учтена; входные данные модели не меняет.": "The holiday pause is already accounted for; model inputs unchanged.",
  "Трамп ожидает, что Россия и Украина будут соблюдать новогоднее перемирие с 00:01 мск 31 декабря": "Trump expects Russia and Ukraine to observe the New Year ceasefire from 00:01 Moscow time on 31 December",
  "Уже учтённая праздничная пауза; курс посредничества США прежний (65%).": "Holiday pause already accounted for; US mediation course unchanged (65%).",
- "За сутки: подтверждённых новых решений нет, новогодняя пауза с 31.12 в силе; медиана без изменений — 05.2029": "Past 24 hours: no confirmed new decisions, the New Year pause from 31.12 stands; median unchanged — 05.2029"
+ "Вступило в силу объявленное Россией новогоднее перемирие: с 00:01 мск 31.12 до 00:01 мск 02.01": "The New Year ceasefire announced by Russia has taken effect: from 00:01 Moscow time on 31.12 to 00:01 Moscow time on 02.01",
+ "Гуманитарный шаг в рамках уже учтённых переговоров — входные данные модели не меняет.": "A humanitarian step within talks already accounted for — does not change the model inputs.",
+ "За сутки: началось новогоднее перемирие (31.12–02.01), идёт обмен пленными 700 на 700; медиана без изменений — 05.2029": "Past 24 hours: the New Year ceasefire (31.12–02.01) began, a 700-for-700 prisoner exchange is under way; median unchanged — 05.2029",
+ "Краткая праздничная пауза уже учтена; всеобщим перемирием не считается — данные не меняет.": "The short holiday pause is already accounted for; it does not count as a general ceasefire — data unchanged.",
+ "Мединский: Россия и Украина 30–31 декабря проводят обмен пленными «700 на 700» по договорённостям в Абу-Даби": "Medinsky: Russia and Ukraine are holding a “700 for 700” prisoner exchange on 30–31 December under the Abu Dhabi agreements",
+ "Мединский: обмен пленными «700 на 700» проходит 30–31 декабря по договорённостям в Абу-Даби": "Medinsky: the “700 for 700” prisoner exchange is taking place on 30–31 December under the Abu Dhabi agreements"
 }

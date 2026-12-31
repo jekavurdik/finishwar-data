@@ -146,8 +146,6 @@
  "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану": "Brent fiel am 23. Dezember um 3,5 % auf 90,65 $, nachdem Trump erklärte, es gebe keine Pläne für einen sofortigen Angriff auf Iran",
  "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.": "Brent-Öl: 91 → 91 $ je Barrel (23. Dezember — 90,65 $, −3,5 % nach Trumps Aussage, es gebe keine Pläne für einen sofortigen Angriff auf Iran); Datum aktualisiert.",
  "Нефть около 91 $ — без изменений в модели.": "Öl bei rund 91 $ — keine Änderung im Modell.",
- "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными": "Russlands Verteidigungsministerium warf der Ukraine Verstöße gegen die Waffenruhe vor und erklärte, Russland halte sie „strikt ein“; Putin nannte die Verstöße geringfügig",
- "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Bestätigung des bereits berücksichtigten P-Signals — ändert die Modelleingaben nicht.",
  "Brent 24 декабря около $90,5 после падения более чем на 3% накануне на фоне слов Трампа об Иране": "Brent am 24. Dezember bei rund $90,5, nachdem der Preis am Vortag nach Trumps Äußerungen zu Iran um mehr als 3% gefallen war",
  "~$91 (24 декабря 2026)": "~$91 (24. Dezember 2026)",
  "Генштаб ВСУ: за сутки перемирия РФ 101 раз атаковала позиции ВСУ; дальних ударов во время паузы не было": "Ukrainischer Generalstab: Russland griff an einem Tag der Waffenruhe 101-mal ukrainische Stellungen an; keine Langstreckenangriffe während der Pause",
@@ -163,8 +161,12 @@
  "Нефть Brent: 91 → 91 $ за баррель (28 декабря — около $90,7–91,1); обновлена дата.": "Brent-Öl: 91 → 91 $ je Barrel (28. Dezember — etwa $90,7–91,1); Datum aktualisiert.",
  "Обновлена дата цены нефти; значение 91 $ прежнее.": "Datum des Ölpreises aktualisiert; Wert von 91 $ unverändert.",
  "Предупреждение об ударах, а не изменение позиций по перемирию — данные не меняет.": "Eine Warnung vor Angriffen, keine Änderung der Positionen zur Waffenruhe — ändert die Daten nicht.",
- "Праздничная пауза уже учтена; входные данные модели не меняет.": "Die Feiertagspause ist bereits berücksichtigt; Modelleingaben unverändert.",
  "Трамп ожидает, что Россия и Украина будут соблюдать новогоднее перемирие с 00:01 мск 31 декабря": "Trump erwartet, dass Russland und die Ukraine die Neujahrswaffenruhe ab 00:01 Moskauer Zeit am 31. Dezember einhalten",
  "Уже учтённая праздничная пауза; курс посредничества США прежний (65%).": "Feiertagspause bereits berücksichtigt; US-Vermittlungskurs unverändert (65%).",
- "За сутки: подтверждённых новых решений нет, новогодняя пауза с 31.12 в силе; медиана без изменений — 05.2029": "In den letzten 24 Stunden: keine bestätigten neuen Entscheidungen, die Neujahrspause ab 31.12 gilt; Median unverändert — 05.2029"
+ "Вступило в силу объявленное Россией новогоднее перемирие: с 00:01 мск 31.12 до 00:01 мск 02.01": "Die von Russland verkündete Neujahrswaffenruhe ist in Kraft getreten: von 00:01 Moskauer Zeit am 31.12 bis 00:01 Moskauer Zeit am 02.01",
+ "Гуманитарный шаг в рамках уже учтённых переговоров — входные данные модели не меняет.": "Ein humanitärer Schritt im Rahmen bereits berücksichtigter Verhandlungen — ändert die Modelleingaben nicht.",
+ "За сутки: началось новогоднее перемирие (31.12–02.01), идёт обмен пленными 700 на 700; медиана без изменений — 05.2029": "In den letzten 24 Stunden: Die Neujahrswaffenruhe (31.12–02.01) hat begonnen, ein Gefangenenaustausch 700 gegen 700 läuft; Median unverändert — 05.2029",
+ "Краткая праздничная пауза уже учтена; всеобщим перемирием не считается — данные не меняет.": "Die kurze Feiertagspause ist bereits berücksichtigt; sie gilt nicht als allgemeine Waffenruhe — Daten unverändert.",
+ "Мединский: Россия и Украина 30–31 декабря проводят обмен пленными «700 на 700» по договорённостям в Абу-Даби": "Medinski: Russland und die Ukraine führen am 30.–31. Dezember einen Gefangenenaustausch „700 gegen 700“ gemäß den Vereinbarungen von Abu Dhabi durch",
+ "Мединский: обмен пленными «700 на 700» проходит 30–31 декабря по договорённостям в Абу-Даби": "Medinski: Der Gefangenenaustausch „700 gegen 700“ findet am 30.–31. Dezember gemäß den Vereinbarungen von Abu Dhabi statt"
 }

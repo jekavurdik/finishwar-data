@@ -146,8 +146,6 @@
  "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану": "Brent daalde op 23 december met 3,5% naar $90,65 nadat Trump zei dat er geen plannen waren voor een onmiddellijke aanval op Iran",
  "Нефть Brent: 91 → 91 $ за баррель (23 декабря — $90,65, −3,5% после слов Трампа об отсутствии планов немедленного удара по Ирану); обновлена дата.": "Brent-olie: $91 → $91 per vat (23 december — $90,65, −3,5% nadat Trump zei dat er geen plannen waren voor een onmiddellijke aanval op Iran); datum bijgewerkt.",
  "Нефть около 91 $ — без изменений в модели.": "Olie rond $91 — geen wijziging in het model.",
- "Минобороны РФ обвинило Украину в нарушениях перемирия и заявило, что Россия его «строго соблюдает»; Путин назвал нарушения незначительными": "Het Russische ministerie van Defensie beschuldigde Oekraïne van schending van het bestand en zei dat Rusland het „strikt naleeft”; Poetin noemde de schendingen gering",
- "Подтверждение уже учтённого сигнала P — входные данные модели не меняет.": "Bevestiging van het al meegerekende P-signaal — verandert de modelinvoer niet.",
  "Brent 24 декабря около $90,5 после падения более чем на 3% накануне на фоне слов Трампа об Иране": "Brent op 24 december rond $90,5 na een daling van meer dan 3% de dag ervoor door Trumps uitspraken over Iran",
  "~$91 (24 декабря 2026)": "~$91 (24 december 2026)",
  "Генштаб ВСУ: за сутки перемирия РФ 101 раз атаковала позиции ВСУ; дальних ударов во время паузы не было": "Oekraïense Generale Staf: Rusland viel op één dag van het bestand 101 keer Oekraïense posities aan; geen langeafstandsaanvallen tijdens de pauze",
@@ -163,8 +161,12 @@
  "Нефть Brent: 91 → 91 $ за баррель (28 декабря — около $90,7–91,1); обновлена дата.": "Brent-olie: 91 → 91 $ per vat (28 december — rond $90,7–91,1); datum bijgewerkt.",
  "Обновлена дата цены нефти; значение 91 $ прежнее.": "Datum van de olieprijs bijgewerkt; waarde van 91 $ ongewijzigd.",
  "Предупреждение об ударах, а не изменение позиций по перемирию — данные не меняет.": "Een waarschuwing voor aanvallen, geen wijziging van standpunten over een staakt-het-vuren — verandert de gegevens niet.",
- "Праздничная пауза уже учтена; входные данные модели не меняет.": "De feestdagenpauze is al verwerkt; modelinvoer ongewijzigd.",
  "Трамп ожидает, что Россия и Украина будут соблюдать новогоднее перемирие с 00:01 мск 31 декабря": "Trump verwacht dat Rusland en Oekraïne het nieuwjaarsbestand vanaf 00:01 Moskouse tijd op 31 december naleven",
  "Уже учтённая праздничная пауза; курс посредничества США прежний (65%).": "Feestdagenpauze al verwerkt; Amerikaanse bemiddelingskoers ongewijzigd (65%).",
- "За сутки: подтверждённых новых решений нет, новогодняя пауза с 31.12 в силе; медиана без изменений — 05.2029": "Afgelopen etmaal: geen bevestigde nieuwe besluiten, de nieuwjaarspauze vanaf 31.12 blijft gelden; mediaan ongewijzigd — 05.2029"
+ "Вступило в силу объявленное Россией новогоднее перемирие: с 00:01 мск 31.12 до 00:01 мск 02.01": "Het door Rusland aangekondigde nieuwjaarsbestand is van kracht: van 00:01 Moskouse tijd op 31.12 tot 00:01 Moskouse tijd op 02.01",
+ "Гуманитарный шаг в рамках уже учтённых переговоров — входные данные модели не меняет.": "Een humanitaire stap binnen al meegenomen onderhandelingen — verandert de modelinvoer niet.",
+ "За сутки: началось новогоднее перемирие (31.12–02.01), идёт обмен пленными 700 на 700; медиана без изменений — 05.2029": "Afgelopen etmaal: het nieuwjaarsbestand (31.12–02.01) is begonnen, een gevangenenruil 700 voor 700 is gaande; mediaan ongewijzigd — 05.2029",
+ "Краткая праздничная пауза уже учтена; всеобщим перемирием не считается — данные не меняет.": "De korte feestdagenpauze is al meegenomen; geldt niet als algemeen staakt-het-vuren — gegevens ongewijzigd.",
+ "Мединский: Россия и Украина 30–31 декабря проводят обмен пленными «700 на 700» по договорённостям в Абу-Даби": "Medinski: Rusland en Oekraïne voeren op 30–31 december een gevangenenruil „700 voor 700” uit volgens de afspraken in Abu Dhabi",
+ "Мединский: обмен пленными «700 на 700» проходит 30–31 декабря по договорённостям в Абу-Даби": "Medinski: de gevangenenruil „700 voor 700” vindt plaats op 30–31 december volgens de afspraken in Abu Dhabi"
 }
