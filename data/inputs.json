@@ -482,6 +482,13 @@
     "items": [
       {
         "side": "ua",
+        "date": "2027-01-01",
+        "title": "Генштаб ВСУ: за 33 часа новогоднего перемирия РФ нарушила его 5 726 раз; 6 мирных жителей погибли",
+        "effect": "Нарушения праздничной паузы — входные данные модели не меняет.",
+        "url": "https://hromadske.ua/en/war/276829-russia-violates-new-years-ceasefire-over-5700-times-ukraines-military-says"
+      },
+      {
+        "side": "ua",
         "date": "2026-12-28",
         "title": "Зеленский: РФ готовит удар примерно 70 ракетами по энергетике и водоснабжению; поручил связаться с США и Европой",
         "effect": "Предупреждение об ударах, а не изменение позиций по перемирию — данные не меняет.",
@@ -495,11 +502,11 @@
         "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
       },
       {
-        "side": "ua",
-        "date": "2026-12-25",
-        "title": "Генштаб ВСУ: за сутки перемирия РФ 101 раз атаковала позиции ВСУ; дальних ударов во время паузы не было",
-        "effect": "Локальные нарушения праздничной паузы — входные данные модели не меняет.",
-        "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
+        "side": "ru",
+        "date": "2026-12-30",
+        "title": "Ушаков: новый раунд трёхсторонних переговоров, вероятно, пройдёт в Абу-Даби в январе",
+        "effect": "Переговоры продолжаются (talks_active уже true) — данные не меняет.",
+        "url": "https://ru.themoscowtimes.com/2026/12/30/kreml-soobshchil-o-vozmozhnosti-novogo-raunda-peregovorov-s-ukrainoy-v-yanvare-v-a815276"
       },
       {
         "side": "ru",
@@ -514,13 +521,6 @@
         "title": "Минобороны РФ заявило о 3210 нарушениях перемирия ВСУ за сутки; Песков: перемирие соблюдается",
         "effect": "Подтверждение уже учтённого сигнала P — данные не меняет.",
         "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
-      },
-      {
-        "side": "ru",
-        "date": "2026-12-24",
-        "title": "Песков: согласованы только три перемирия, продление до православного Рождества не обсуждалось; Путин: других просьб не поступало",
-        "effect": "Отказ объединять паузы, но график перемирий сохранён — нового сигнала нет.",
-        "url": "https://meduza.io/en/news/2026/12/24/putin-says-christmas-ceasefire-with-ukraine-is-generally-holding-and-denies-receiving-proposal-to-combine-three-short-holiday-truces-into-one"
       },
       {
         "side": "us",
@@ -545,6 +545,13 @@
       },
       {
         "side": "eu",
+        "date": "2027-01-01",
+        "title": "Литва приняла председательство в Совете ЕС: поддержка Украины и санкции против РФ — среди приоритетов",
+        "effect": "Решений о финансировании нет — покрытие потребностей Украины прежнее.",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+      },
+      {
+        "side": "eu",
         "date": "2026-12-17",
         "title": "Совет ЕС принял 22-й пакет санкций против РФ, экономические санкции продлены до конца 2029 года; саммит снова отложил кредит Украине",
         "effect": "Давление ЕС на РФ растёт, но решения о финансировании Украины нет — покрытие прежнее.",
@@ -556,13 +563,6 @@
         "title": "Зеленский в Брюсселе обсудил с Коштой и фон дер Ляйен финансирование Украины, условия помощи и вступление в ЕС",
         "effect": "Новых решений о финансировании нет — покрытие потребностей Украины прежнее.",
         "url": "https://censor.net/en/news/4039216/von-der-leyen-and-costa-discuss-with-zelenskyy-fulfillment-of-conditions-for-receiving-eu-financial"
-      },
-      {
-        "side": "eu",
-        "date": "2026-12-16",
-        "title": "Саммит лидеров ЕС по Украине поддержал открытие оставшихся двух переговорных кластеров для Украины и Молдовы до конца 2026 года",
-        "effect": "Политическая поддержка Киева; решений о финансировании нет — входные данные модели не меняет.",
-        "url": "https://piqmarkets.com/story/eu-leaders-back-opening-ukraine-and-moldova-accession-clusters-by-end-of-2026"
       },
       {
         "side": "an",
@@ -588,8 +588,49 @@
     ]
   },
   "latest": {
-    "updated": "2027-01-01T07:02:00Z",
-    "summary": "За сутки: продолжается новогоднее перемирие, нефть Brent подешевела до 86 $, рынок Polymarket на 2026 год разрешился; медиана 05.2029 → 07.2029",
-    "items": []
+    "updated": "2027-01-01T19:02:00Z",
+    "summary": "За сутки: новогоднее перемирие с взаимными обвинениями в нарушениях, завершён обмен 700 на 700; медиана без изменений — 07.2029",
+    "items": [
+      {
+        "time": "2027-01-01",
+        "side": "ua",
+        "title": "Генштаб ВСУ: за первые 33 часа новогоднего перемирия РФ нарушила его 5 726 раз; погибли 6 мирных жителей, 15 ранены",
+        "effect": "Нарушения краткой праздничной паузы — входные данные модели не меняет.",
+        "dir": "flat",
+        "url": "https://hromadske.ua/en/war/276829-russia-violates-new-years-ceasefire-over-5700-times-ukraines-military-says"
+      },
+      {
+        "time": "2027-01-01",
+        "side": "ru",
+        "title": "Минобороны РФ обвинило ВСУ в 420 нарушениях новогоднего перемирия",
+        "effect": "Взаимные обвинения при сохранении паузы — нового сигнала Кремля нет.",
+        "dir": "flat",
+        "url": "https://www.thebrief.news/en/standard/article/54010/ukraines-army-says-russia-violated-new-year-ceasefire-5276-times"
+      },
+      {
+        "time": "2027-01-01",
+        "side": "us",
+        "title": "Мониторинговый механизм под эгидой США сообщил о «периодах активности» на линии соприкосновения во время перемирия",
+        "effect": "Паузу контролируют США; курс посредничества прежний (65%).",
+        "dir": "flat",
+        "url": "https://hromadske.ua/en/war/276829-russia-violates-new-years-ceasefire-over-5700-times-ukraines-military-says"
+      },
+      {
+        "time": "2027-01-01",
+        "side": "an",
+        "title": "Россия и Украина завершили двухдневный обмен пленными «700 на 700» на фоне новогоднего перемирия",
+        "effect": "Гуманитарный шаг в рамках уже учтённых переговоров — данные не меняет.",
+        "dir": "flat",
+        "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+      },
+      {
+        "time": "2027-01-01",
+        "side": "eu",
+        "title": "Литва приняла председательство в Совете ЕС; приоритеты — поддержка Украины, ужесточение санкций против РФ и Беларуси",
+        "effect": "Политический курс, решений о финансировании нет — покрытие Украины прежнее.",
+        "dir": "flat",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+      }
+    ]
   }
 }
