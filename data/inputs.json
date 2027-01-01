@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-31",
+  "asof": "2027-01-01",
   "war_start": "2022-02-24",
   "talks_active": true,
   "ceasefire": {
@@ -19,8 +19,8 @@
     "deficit_ref": 2.9
   },
   "oil": {
-    "brent_usd": 91,
-    "date": "2026-12-28"
+    "brent_usd": 86,
+    "date": "2026-12-30"
   },
   "ukraine": {
     "coverage_low": 0.78,
@@ -228,8 +228,8 @@
   "markets": [
     {
       "key": "ceasefire_this_year",
-      "name": "Polymarket: перемирие до 31.12.2026",
-      "p": 0.028,
+      "name": "Polymarket: перемирие до 31.12.2027",
+      "p": 0.39,
       "date": "2026-12-03",
       "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
     },
@@ -237,13 +237,6 @@
       "key": "ceasefire_by_mar",
       "name": "Polymarket: перемирие до 31.03.2027",
       "p": 0.14,
-      "date": "2026-12-03",
-      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
-    },
-    {
-      "key": "ceasefire_by_next_year",
-      "name": "Polymarket: перемирие до 31.12.2027",
-      "p": 0.39,
       "date": "2026-12-03",
       "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
     }
@@ -308,9 +301,9 @@
     {
       "group": "Нефть",
       "label": "Brent",
-      "value": "~$91 (24 декабря 2026)",
-      "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain",
-      "src": "Khaleej Times / Reuters"
+      "value": "~$86 (30 декабря 2026)",
+      "url": "https://report.az/en/energy/brent-crude-oil-futures-fall-below-86-per-barrel-for-first-time-since-december-16",
+      "src": "Report.az / ICE"
     },
     {
       "group": "Украина",
@@ -363,6 +356,16 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2027-01-01",
+      "text": "Нефть Brent: 91 → 86 $ за баррель (30 декабря фьючерс на ICE опускался до $85,99); обновлена дата.",
+      "url": "https://report.az/en/energy/brent-crude-oil-futures-fall-below-86-per-barrel-for-first-time-since-december-16"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Смена года на рынках Polymarket: рынок «перемирие до 31.12.2026» разрешился и удалён; «до 31.12.2027» (39%) переназначен на ключ текущего года; котировка рынка до 31.12.2028 не найдена — рыночный якорь модели на следующий год отсутствует.",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
+    },
     {
       "date": "2026-12-28",
       "text": "Нефть Brent: 91 → 91 $ за баррель (28 декабря — около $90,7–91,1); обновлена дата.",
@@ -475,7 +478,7 @@
     }
   ],
   "news": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "items": [
       {
         "side": "ua",
@@ -563,6 +566,13 @@
       },
       {
         "side": "an",
+        "date": "2026-12-30",
+        "title": "Brent 30 декабря опустилась ниже $86 за баррель впервые с 16 декабря (фьючерс на ICE −1,36%, до $85,99)",
+        "effect": "Цена нефти в модели снижена: 91 → 86 $ — немного ослабляет бюджет РФ.",
+        "url": "https://report.az/en/energy/brent-crude-oil-futures-fall-below-86-per-barrel-for-first-time-since-december-16"
+      },
+      {
+        "side": "an",
         "date": "2026-12-28",
         "title": "Brent 28 декабря около $90,7–91 — почти без изменений: надежды на переговоры США–Иран против атак на танкеры",
         "effect": "Обновлена дата цены нефти; значение 91 $ прежнее.",
@@ -574,36 +584,12 @@
         "title": "Brent 24 декабря около $90,5 после падения более чем на 3% накануне на фоне слов Трампа об Иране",
         "effect": "Нефть около 91 $ — без изменений в модели.",
         "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain"
-      },
-      {
-        "side": "an",
-        "date": "2026-12-23",
-        "title": "Brent 23 декабря упал на 3,5% до $90,65 после слов Трампа об отсутствии планов немедленного удара по Ирану",
-        "effect": "Нефть около 91 $ — без изменений в модели.",
-        "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
       }
     ]
   },
   "latest": {
-    "updated": "2026-12-31T19:02:00Z",
-    "summary": "За сутки: началось новогоднее перемирие (31.12–02.01), идёт обмен пленными 700 на 700; медиана без изменений — 05.2029",
-    "items": [
-      {
-        "time": "2026-12-30T21:01Z",
-        "side": "ru",
-        "title": "Вступило в силу объявленное Россией новогоднее перемирие: с 00:01 мск 31.12 до 00:01 мск 02.01",
-        "effect": "Краткая праздничная пауза уже учтена; всеобщим перемирием не считается — данные не меняет.",
-        "dir": "flat",
-        "url": "https://fakty.com.ua/ru/ukraine/20261214-novorichne-peremyr-ya-rosiyi-ta-ukrayiny-koly-ta-yak-bude-diyaty/"
-      },
-      {
-        "time": "2026-12-30",
-        "side": "ru",
-        "title": "Мединский: обмен пленными «700 на 700» проходит 30–31 декабря по договорённостям в Абу-Даби",
-        "effect": "Гуманитарный шаг в рамках уже учтённых переговоров — входные данные модели не меняет.",
-        "dir": "flat",
-        "url": "https://www.svoboda.org/a/obmen-voennoplennymi-mezhdu-ukrainoy-i-rossiey-proydet-30-31-dekabrya/33930119.html"
-      }
-    ]
+    "updated": "2027-01-01T07:02:00Z",
+    "summary": "За сутки: продолжается новогоднее перемирие, нефть Brent подешевела до 86 $, рынок Polymarket на 2026 год разрешился; медиана 05.2029 → 07.2029",
+    "items": []
   }
 }
