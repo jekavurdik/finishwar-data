@@ -459,6 +459,9 @@ def main():
     ASOF = dt.date.fromisoformat(inp["asof"])
     y0 = ASOF.year
     years = list(range(y0, y0 + 10))
+    # Первый «показательный» год: текущий, а в последнем квартале (с октября) — следующий.
+    # Так же считает страница сайта (yS в index.html), поэтому годы в таблицах и карточках совпадают.
+    ys = y0 + (1 if ASOF.month >= 10 else 0)
 
     r = run(inp, args.n, SEED, record=True)
     tB, tA, tC, tE = r["tB"], r["tA"], r["tC"], r["tE"]
@@ -508,7 +511,7 @@ def main():
     ts = terms_share(r)
     terms = {"freeze": ts[0], "ru_terms": ts[1], "ua_collapse": ts[2], "ru_collapse": ts[3]}
 
-    sens_year = y0 + 2
+    sens_year = ys + 1
     hit = (tB <= sens_year * 12 + 11)
     tBf = np.minimum(tB, (END_YEAR + 1) * 12).astype(np.float64)
     sens = []
@@ -526,7 +529,7 @@ def main():
     nwf_zero = mstr(int(nz)) if nz < 10 ** 6 else "> %d" % END_YEAR
 
     variants = []
-    vy = [y0 + 2, y0 + 4]
+    vy = [ys + 1, ys + 3]
     for i, (name, opts) in enumerate(VARIANTS):
         v = run(inp, args.nvar, SEED + 7919 * (i + 1), opts)
         variants.append({"name": name, "median_B": quant_month(v["tB"], 0.5),
