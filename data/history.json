@@ -248,5 +248,15 @@
   "p_E_next": 0.551588,
   "pF": 0.1744,
   "market_next": null
+ },
+ {
+  "date": "2027-01-02",
+  "median_B": "07.2029",
+  "median_B_dec": 2029.542,
+  "p_B_next": 0.41905,
+  "p_B_y2": 0.569179,
+  "p_E_next": 0.551029,
+  "pF": 0.1744,
+  "market_next": null
  }
 ]
